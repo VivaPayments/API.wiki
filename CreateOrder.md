@@ -52,7 +52,7 @@
 ## Response Information
 ### Sample Response
 <pre>{
-  "OrderCode": 1,
+  "OrderCode": 175936509216,
   "ErrorCode": 1,
   "ErrorText": "sample string 2",
   "TimeStamp": "2012-12-24T15:23:21.6871106+02:00"
