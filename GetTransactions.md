@@ -33,7 +33,7 @@
         "FullName": "sample string 6",
         "SourceCode": "sample string 7",
         "Order": {
-          "OrderCode": 1,
+          "OrderCode": 175936509216,
           "ChannelId": "93b1a083-2594-4383-a0e2-7d391b746237",
           "SourceCode": "sample string 3",
           "Tags": [
