@@ -12,6 +12,7 @@
 **Password** -  
 **ActionUser** - 
 ### Sample Request
+`/api/transactions/101f4704-8464-42cc-ba9a-5399d142b9b8?merchantId=5a0ca17d-5dfa-46ae-ae39-6f8f8cb5eede&password=foo&amount=100`
 ## Response Information
 ### Sample Response
 <pre>{
