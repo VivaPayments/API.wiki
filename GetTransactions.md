@@ -7,6 +7,7 @@
 **Password** -  
 **ActionUser** -  
 ### Sample Request
+`/api/transactions/?ordercode=175936509216&merchantId=5a0ca17d-5dfa-46ae-ae39-6f8f8cb5eede&password=foo`
 ## Response Information
 ### Sample Response
 <pre>{
