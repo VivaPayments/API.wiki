@@ -1,8 +1,8 @@
 ## Orders
-POST /api/Orders - Create Order.  
-DELETE /api/Orders/{id} - Cancel Order.  
+POST [/api/orders](CreateOrder) - Create Order.  
+DELETE [/api/orders/{id}](CancelOrder) - Cancel Order.  
 
 ## Transactions
-GET /api/Transactions - Get Transactions.  
-POST /api/Transactions/{id} - Create a recurring transaction.  
-DELETE /api/Transactions/{id} - Cancel or refund a transaction.  
+GET [/api/transactions](GetTransactions) - Get Transactions.  
+POST [/api/transactions/{id}](CreateRecurringTransaction) - Create a recurring transaction.  
+DELETE [/api/transactions/{id}](CancelTransaction) - Cancel or refund a transaction.  
