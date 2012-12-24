@@ -35,7 +35,6 @@
 <pre>{
   "TransactionId": "bd5390a9-5870-4d8d-abea-7f5a94f9cecc",
   "StatusId": "sample string 1",
-  "ResponseData": "sample string 2",
   "ErrorCode": 3,
   "ErrorText": "sample string 4",
   "TimeStamp": "2012-12-24T15:23:38.5157933+02:00"
