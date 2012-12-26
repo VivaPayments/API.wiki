@@ -1,3 +1,8 @@
+Viva provides a simple and easy to use RESTful API for integrating with an e-commerce website.
+
+
+
+
 ## Orders
 POST [/api/orders](wiki/CreateOrder) - Create Order.  
 DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel Order.  
