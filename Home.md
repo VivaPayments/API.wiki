@@ -2,14 +2,19 @@
 
 Viva provides a simple and easy to use RESTful API for integrating with an e-commerce website.
 
+To work with it, it is important to familiarize yourself with two fundamental terms:
+
+- The Payment Order: A payment order is created everytime you want to tell Viva that you require a certain amount of money from one of your customers. Think of it as a utility bill. You give Viva an order to issue a bill on your behalf. The bill is then sent to your customer and they have to pay a specific amount within a given period of time. Each Payment Order has a unique 12digit ID also refered to as the 'Payment Code'.
+
+- The Payment: Once a Payment Order is created, your customers can use the Payment Code and complete the payment. 
 
 
+## Payment Order
+POST [/api/orders](wiki/CreateOrder) - Create a Payment Order.  
+DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel an existing Payment Order.  
 
-## Orders
-POST [/api/orders](wiki/CreateOrder) - Create Order.  
-DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel Order.  
 
-## Transactions
-GET [/api/transactions](wiki/GetTransactions) - Get Transactions.  
-POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Create a recurring transaction.  
-DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a transaction.  
+## Payments
+GET [/api/transactions](wiki/GetTransactions) - Get all details for a specific transaction.  
+POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring transaction.  
+DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
