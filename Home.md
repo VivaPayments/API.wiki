@@ -23,6 +23,6 @@ Viva provides a simple and easy to use RESTful API for integrating with an e-com
 Only two very simple steps are required in order to integrate Viva with your e-shop: 
 
 
-* Step 1: [Creating a Payment Order](wiki/CreateOrder)
+* Step 1: [Create a Payment Order](wiki/CreateOrder)
 
 * Step 2: [Redirect the user to the secure payment page](https://github.com/VivaPayments/API/wiki/Redirection)  
