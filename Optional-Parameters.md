@@ -27,7 +27,7 @@ _Note: Acceptable values `1` to `48`_
 _Note 1_: Value is in seconds and can be either smaller or greater than 300 secs.  
 _Note 2_: Use value `-1` if you want your Payment Order to never expire.
 
-* **AllowRecurring** ( _boolean_ ): If this parameter is passed with value `1`, the payment form asks the cardholder to optionally accept recurring payments from the merchant. Default value is `0`.   
+* **AllowRecurring** ( _boolean_ ): If this parameter is passed with value `true`, the payment form asks the cardholder to optionally accept recurring payments from the merchant. Default value is `false`.   
 _Note_: Cardholder's consent is required in order to be able to perform Recurring Payments.
 
 * **Tags** ( _string array_ ): You can add several tags to a transaction that will help in grouping and filtering from your merchant profile.  
