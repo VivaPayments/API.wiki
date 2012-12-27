@@ -34,7 +34,7 @@ Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Optiona
   "Email": "customer@domain.com",
   "Phone": "2117604000",
   "FullName": "Customer Name",
-  "PaymentTimeOut": 5,
+  "PaymentTimeOut": 86400,
   "RequestLang": "en-US",
   "MaxInstallments": 12,
   "AllowRecurring": true,
@@ -44,7 +44,6 @@ Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Optiona
   "CustomerTrns": "Description that the customer sees",
   "MerchantId": "5a0ca17d-5dfa-46ae-ae39-6f8f8cb5eede",
   "Password": "yourpassword",
-  "ActionUser": "sample string 20"
 }</pre>
 
 ### Sample Response
