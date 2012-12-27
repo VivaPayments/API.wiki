@@ -33,3 +33,5 @@ _Note_: Cardholder's consent is required in order to be able to perform Recurrin
 * **Tags** ( _string array_ ): You can add several tags to a transaction that will help in grouping and filtering from your merchant profile.  
 
 * **AllowTaxCard** ( _boolean_ ): A value of `false` will not display the TaxCard (Κάρτα Αποδείξεων) option to the cardholder. Default value is `true`.  
+
+* **ActionUser** ( _string_ ): The username that initiated this action, used optionally for your own logging purposes.  
