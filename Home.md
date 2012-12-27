@@ -20,7 +20,7 @@ Viva provides a simple and easy to use RESTful API for integrating with an e-com
 
 ## Required Steps for making a payment
 
-Only two very simple steps are required in order to integrate Hellas Pay with your e-shop: 
+Only two very simple steps are required in order to integrate Viva with your e-shop: 
 
 
 * Step 1: [Creating a Payment Order](wiki/CreateOrder)
