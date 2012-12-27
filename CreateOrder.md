@@ -11,7 +11,7 @@ _Note: For the demo environment, use the Password %^&YHNmju_
 * **Amount** ( _int64_ ): The amount requested in cents (amount in euros x 100).   
 _Note: If you want to create a payment for 100,37 €, you need to pass the value 10037_  
 
-Several **[Optional Parameters](https://github.com/Hellas-Pay/API-Examples/wiki/Payment-Order-optional-parameters)** are also supported.  
+Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Optional-Parameters)** are also supported.  
 
 ## Response Information
 
