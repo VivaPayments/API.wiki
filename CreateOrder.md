@@ -1,4 +1,4 @@
-Every payment in the Viva platform, requires the existence of a valid **Payment Order**. A Payment Order is represented by a unique 12 digit number.  On the production environment, calls are only accepted from **a predefined single IP addresses** (or a list of IP addresses also referred to as _Sources_). Sources can be defined from the merchant profile section of the website.  
+Every payment in the Viva platform, requires the existence of a valid **Payment Order**. A Payment Order is represented by a unique 12 digit number.  On the production environment, calls are only accepted from **a predefined single IP address** (or a list of IP addresses also referred to as _Sources_). Sources can be defined from the merchant profile section of the website.  
 
 ## Request Information
 
