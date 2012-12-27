@@ -32,7 +32,7 @@ Several **[Optional Parameters](https://github.com/Hellas-Pay/API-Examples/wiki/
     "sample string 3"
   ],
   "Email": "customer@domain.com",
-  "Phone": "sample string 2",
+  "Phone": "2117604000",
   "FullName": "Customer Name",
   "PaymentTimeOut": 5,
   "RequestLang": "en-US",
