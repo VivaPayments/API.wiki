@@ -25,4 +25,4 @@ Only two very simple steps are required in order to integrate Hellas Pay with yo
 
 * Step 1: [Creating a Payment Order](wiki/CreateOrder)
 
-* Step 2: [Redirect the user to our secure payment page](https://github.com/Hellas-Pay/API-Examples/wiki/Payment)  
+* Step 2: [Redirect the user to our secure payment page](https://github.com/VivaPayments/API/wiki/Redirection)  
