@@ -1,3 +1,5 @@
+![Viva](https://www.vivapayments.com/App_Themes/HellasPay/email/hr.gif)
+
 Viva provides a simple and easy to use RESTful API for integrating with an e-commerce website.
 
 
