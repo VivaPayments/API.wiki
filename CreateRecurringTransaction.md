@@ -7,12 +7,6 @@ This API call allows you to make a new payment by either commiting an already au
 ## Request Information  
 ### Parameters  
 
-**SourceCode** -  
-**MerchantTrns** -  
-**CustomerTrns** -  
-**ActionUser** -  
-
-
 * **MerchantId** ( _guid_ ): Your unique merchant ID accessible from your profile.  
 _Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDCB0266B86_  
 
@@ -29,20 +23,16 @@ _Note: Acceptable values `1` to `48`_
 
 ### Sample Request
 `/api/transactions/252b950e-27f2-4300-ada1-4dedd7c17904`
+
 <pre>{
-  "TimeOut": 2,
-  "Installments": 5,
-  "TaxCardNumber": "sample string 7",
-  "ServiceId": 8,
-  "Amount": 9,
-  "SourceCode": "sample string 10",
-  "ResellerSourceCode": "sample string 11",
-  "MerchantTrns": "sample string 12",
-  "CustomerTrns": "sample string 13",
+  "Installments": 0,
+  "TaxCardNumber": "0200555505",
+  "Amount": 500,
+  "MerchantTrns": "Your Reference",
+  "CustomerTrns": "Description for the customer receipt",
   "MerchantId": "b1038eee-735d-49c8-b196-8b165afd1c54",
-  "ResellerId": "0ba60359-44e7-4f85-9215-1684e635cdee",
-  "Password": "sample string 15",
-  "ActionUser": "sample string 16"
+  "Password": "your password",
+  "ActionUser": "user that initiated the call"
 }</pre>
 
 ## Response Information
