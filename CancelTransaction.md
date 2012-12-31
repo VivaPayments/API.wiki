@@ -10,7 +10,7 @@ This method allows you to:
 * **MerchantId** ( _guid_ ): Your unique merchant ID accessible from your profile.  
 _Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDCB0266B86_  
 
-* **Password** ( _string_ ): Your transaction password, defined in your profile. This is different from the password you use to access your account from the Hellas Pay website.  
+* **Password** ( _string_ ): Your transaction password, defined in your profile. This is different from the password you use to access your account from the Viva website.  
 _Note: For the demo environment, use the Password %^&YHNmju_  
 
 * **Amount** ( _int64_ ): The amount that will be refunded in cents (amount in euros x 100). It should not exceed the of the original payment.
