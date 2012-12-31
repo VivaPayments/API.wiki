@@ -16,7 +16,7 @@ _Note: For the demo environment, use the Password %^&YHNmju_
 * **Amount** ( _int64_ ): The amount that will be refunded in cents (amount in euros x 100). It should not exceed the of the original payment.
 _Note: If you want to create a payment for 100,37 €, you need to pass the value 10037_  
 
-**ActionUser** ( _string_ ): The username that initiated this action, used optionally for your own logging purposes. 
+* **ActionUser** ( _string_ ): The username that initiated this action, used optionally for your own logging purposes. 
 
 
 ### Sample Request
