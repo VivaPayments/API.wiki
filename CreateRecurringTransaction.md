@@ -43,7 +43,16 @@ Method Output: `TransactionResult` object with the following documented attribut
 
 * **TransactionId** ( _guid_ ): The unique id for the new transaction.
 
-* **StatusId** ( _string_ ): The current status of the transaction (see the [list of available statuses](https://github.com/Hellas-Pay/API-Examples/wiki/Transaction-object))
+* **StatusId** ( _string_ ): The current status of this transaction. It can have one of the following values:  
+
+        E - The transaction was not completed because of an error
+        A - The transaction is in progress
+        M - The cardholder has disputed the transaction with the issuing Bank
+        U - A disputed transaction has been refunded
+        X - The transaction was cancelled by the merchant
+        R - The transaction has been fully or partially refunded
+        F - The transaction has been completed successfully  
+
 
 * **ErrorCode** ( _int_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
 
@@ -52,8 +61,8 @@ Method Output: `TransactionResult` object with the following documented attribut
 ### Sample Response
 <pre>{
   "TransactionId": "bd5390a9-5870-4d8d-abea-7f5a94f9cecc",
-  "StatusId": "sample string 1",
-  "ErrorCode": 3,
-  "ErrorText": "sample string 4",
+  "StatusId": "F",
+  "ErrorCode": 0,
+  "ErrorText": "Error Message",
   "TimeStamp": "2012-12-24T15:23:38.5157933+02:00"
 }</pre>
