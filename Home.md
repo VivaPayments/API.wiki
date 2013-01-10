@@ -17,8 +17,8 @@ Viva provides a simple and easy to use RESTful API for integrating with an e-com
 
 <BR/>
 
-**Demo** environment: http://demo.vivapayments.com/web<BR/>
-**Production** environment: https://www.vivapayments.com/web
+**Demo** environment: http://demo.vivapayments.com<BR/>
+**Production** environment: https://www.vivapayments.com
 
 <BR/>
 ***
