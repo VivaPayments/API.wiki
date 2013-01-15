@@ -41,6 +41,7 @@ _Note: For the demo environment, use the Password %^&YHNmju_
       "Amount": 10.0,
       "Commission": 2.0,
       "MerchantTrns": "Your Ref",
+      "CustomerTrns": "Description provided by the customer",
       "CreatedBy": "username",
       "ClearanceDate": "2012-12-24T15:21:44.3243753+02:00",
       "InsDate": "2012-12-24T15:21:44.3243753+02:00",
@@ -55,6 +56,7 @@ _Note: For the demo environment, use the Password %^&YHNmju_
           "OrderCode": 175936509216,
           "ChannelId": "93b1a083-2594-4383-a0e2-7d391b746237",
           "SourceCode": "default",
+          "RequestLang": "en-US",
           "Tags": [
             "sample string 1",
             "sample string 2",
