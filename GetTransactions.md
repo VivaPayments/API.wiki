@@ -20,7 +20,7 @@ Gettransactions allows you to obtain:
 
 * **ErrorText**: If the _ErrorCode_ is not `0`, a descriptive error message is returned.  
 
-* **TimeStamp**: The server date and time that the Payment Order creation was completed.  
+* **TimeStamp**: The server date and time that the Payment Order creation was completed in ISO 8601 format.  
   
 
 ### Sample Response
