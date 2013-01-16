@@ -9,13 +9,13 @@ Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Optiona
 
 ## Response Information
 
-* **OrderCode** ( _long_ ): The _OrderCode_ is your unique Payment Order ID. This is now all that is required by Viva in order for the payment to be completed.  
+* **OrderCode** ( _int64_ ): The _OrderCode_ is your unique Payment Order ID. This is now all that is required by Viva in order for the payment to be completed.  
 
-* **ErrorCode** ( _int_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
+* **ErrorCode** ( _int32_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
 
 * **ErrorText** ( _string_ ): If the _ErrorCode_ is not 0, a descriptive error message is returned.  
 
-* **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed.  
+* **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed in ISO 8601 format.  
 
  
 ### Sample Request
