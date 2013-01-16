@@ -2,12 +2,6 @@ Every payment in the Viva platform, requires the existence of a valid **Payment 
 
 ## Request Information
 
-* **MerchantId** ( _guid_ ): Your unique merchant ID accessible from your profile.  
-_Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDCB0266B86_  
-
-* **Password** ( _string_ ): Your transaction password, defined in your profile. This is different from the password you use to access your account from the Hellas Pay website.  
-_Note: For the demo environment, use the Password %^&YHNmju_  
-
 * **Amount** ( _int64_ ): The amount requested in cents (amount in euros x 100).   
 _Note: If you want to create a payment for 100,37 €, you need to pass the value 10037_  
 
