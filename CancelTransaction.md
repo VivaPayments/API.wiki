@@ -18,7 +18,7 @@ _Note: If you want to create a payment for 100,37 €, you need to pass the valu
 
 ## Response Information
 
-* **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed.  
+* **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed in ISO 8601 format.  
 
 * **TransactionId** ( _uuid_ ): The unique id for the new transaction.
 
