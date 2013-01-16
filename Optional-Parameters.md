@@ -3,7 +3,7 @@ A number of optional parameters to the Payment Order creation are also supported
 * **IsPreAuth** ( _boolean_ ): A value of `true` will perform a _PreAuth_ transaction. This will hold the selected amount as unavailable (without the customer being charged) for a period of time. Default value is `false`.  
 _Note: PreAuth transactions done with a debit card or credit card, hold the balance as unavailable either until the merchant clears the transaction, or the hold "falls off." In the case of debit cards, authorization holds can fall off the account (thus rendering the balance available again) anywhere from 1–5 days after the transaction date depending on the bank's policy; in the case of credit cards, holds may last as long as 30 days, depending on the issuing bank._  
 
-* **ServiceId** ( _int_ ): If you wish to create a Payment Order without redirecting the customer to the payment page, use this parameter with value `4`.  The system will automatically send your customer an e-mail notification. This is equivalent to the Payment Notification option from the merchant environment.
+* **ServiceId** ( _int32_ ): If you wish to create a Payment Order without redirecting the customer to the payment page, use this parameter with value `4`.  The system will automatically send your customer an e-mail notification. This is equivalent to the Payment Notification option from the merchant environment.
 
 * **RequestLang** ( _string_ ): The language (in ISO format) that the payment form is displayed. This parameter is also included in the target URL the application uses to redirect the user after the successful/unsuccessful completion of a payment.  
 _Note: If no parameter is passed, the system assumes `el-GR`. The payment form is currently displayed in the English language for all values other than `el-GR`._  
@@ -23,7 +23,7 @@ _Note: Acceptable values `1` to `48`_
 
 * **SourceCode** ( _string_ ): Sources can be created and managed from the merchant's profile. A source is used for grouping and filtering transactions (ie a merchant may have more than one websites, or different product categories).  
 
-* **PaymentTimeOut** ( _int_ ): By default, the life span of every Payment Order is `300` seconds (5 minutes). This is the time given to the cardholder to complete an online payment. If the cardholder does not complete the payment within the given time frame, the Payment Order is automatically cancelled. By using this parameter, you can define a different life span for your Payment Order.  
+* **PaymentTimeOut** ( _int32_ ): By default, the life span of every Payment Order is `300` seconds (5 minutes). This is the time given to the cardholder to complete an online payment. If the cardholder does not complete the payment within the given time frame, the Payment Order is automatically cancelled. By using this parameter, you can define a different life span for your Payment Order.  
 _Note 1_: Value is in seconds and can be either smaller or greater than 300 secs.  
 _Note 2_: Use value `-1` if you want your Payment Order to never expire.
 
