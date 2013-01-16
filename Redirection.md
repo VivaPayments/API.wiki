@@ -14,6 +14,6 @@ Upon completion of the payment process, the user is redirected back to the merch
 
 The redirection uses the HTTP GET method and always appends the following parameters in the URL:  
 
-* **s** ( _long_ ): The Payment Order unique 12 digit ID    
+* **s** ( _int64_ ): The Payment Order unique 12 digit ID    
 
 * **Lang** ( _string_ ): The language of the destination page in ISO format (ie `el-GR` for Greek, `en-US` for English etc)  
