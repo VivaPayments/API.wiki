@@ -7,16 +7,11 @@ This API call allows you to make a new payment by either commiting an already au
 ## Request Information  
 ### Parameters  
 
-* **MerchantId** ( _guid_ ): Your unique merchant ID accessible from your profile.  
-_Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDCB0266B86_  
-
-* **Password** ( _string_ ): Your transaction password, defined in your profile. This is different from the password you use to access your account from the Viva website.  
-_Note: For the demo environment, use the Password %^&YHNmju_  
 
 * **Amount** ( _int64_ ): The amount requested in cents (amount in euros x 100). For capturing athorized transactions, it should not exceed the amount entered in the original PreAuth.
 _Note: If you want to create a payment for 100,37 €, you need to pass the value 10037_  
 
-* **Installments** ( _int_ ): This Optional parameter defines the number of installmens for the payment.
+* **Installments** ( _int32_ ): This Optional parameter defines the number of installmens for the payment.
 _Note: Acceptable values `1` to `48`_  
 
 * **TaxCardNumber** ( _string_ ): This Optional parameter is the 10 digit unique Tax Card (Κάρτα Αποδείξεων) number of the cardholder.
@@ -41,7 +36,7 @@ Method Output: `TransactionResult` object with the following documented attribut
 
 * **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed.  
 
-* **TransactionId** ( _guid_ ): The unique id for the new transaction.
+* **TransactionId** ( _uuid_ ): The unique id for the new transaction.
 
 * **StatusId** ( _string_ ): The current status of this transaction. It can have one of the following values:  
 
@@ -56,7 +51,7 @@ Method Output: `TransactionResult` object with the following documented attribut
 
 * **ErrorCode** ( _int_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
 
-* **ErrorText** ( _string_ ): If the _ErrorCode_ is not 0, a descriptive error message is returned.  
+* **ErrorText** ( _string_ ): If the _ErrorCode_ is not `0`, a descriptive error message is returned.  
 
 ### Sample Response
 <pre>{
