@@ -49,7 +49,7 @@ Method Output: `TransactionResult` object with the following documented attribut
         F - The transaction has been completed successfully  
 
 
-* **ErrorCode** ( _int_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
+* **ErrorCode** ( _int32_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
 
 * **ErrorText** ( _string_ ): If the _ErrorCode_ is not `0`, a descriptive error message is returned.  
 
