@@ -7,18 +7,12 @@ Gettransactions allows you to obtain:
 ## Request Information  
 ### Parameters  
 
-* **MerchantId** ( _guid_ ): Your unique merchant ID accessible from your profile.  
-_Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDCB0266B86_  
-
-* **Password** ( _string_ ): Your transaction password, defined in your profile. This is different from the password you use to access your account from the Hellas Pay website.  
-_Note: For the demo environment, use the Password %^&YHNmju_  
-
 * **Date** ( _date_ ): A given day for which all transactions will be returned  
 
-* **OrderCode** ( _long_ ): A valid 12 digit Payment Order code  
+* **OrderCode** ( _int64_ ): A valid 12 digit Payment Order code  
 
 ### Sample Request
-`/api/transactions/?ordercode=175936509216&merchantId=5a0ca17d-5dfa-46ae-ae39-6f8f8cb5eede&password=foo`
+`/api/transactions/?ordercode=175936509216`
 
 ## Response Information
 
