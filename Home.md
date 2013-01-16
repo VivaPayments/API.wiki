@@ -22,6 +22,16 @@ Viva provides a simple and easy to use RESTful API for integrating with an e-com
 
 <BR/>
 ***
+## Authentication
+
+The API uses basic HTTP Authentication over SSL, every request should include a standard Authorization header with the following:
+
+
+* **Username** : Your unique MerchantId accessible from your profile.  
+_Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDCB0266B86_  
+
+* **Password** : Your transaction password, defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
+_Note: For the demo environment, use the Password %^&YHNmju_ 
 
 ## Required Steps for making a payment
 
