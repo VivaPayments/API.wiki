@@ -13,7 +13,7 @@ Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Optiona
 
 * **ErrorCode** ( _int32_ ): If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
 
-* **ErrorText** ( _string_ ): If the _ErrorCode_ is not 0, a descriptive error message is returned.  
+* **ErrorText** ( _string_ ): If the _ErrorCode_ is not `0`, a descriptive error message is returned.  
 
 * **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed in ISO 8601 format.  
 
