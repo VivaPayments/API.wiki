@@ -18,7 +18,7 @@ Gettransactions allows you to obtain:
 
 * **ErrorCode**: If the call is not successful, an error code is generated. For successful calls the value `0` is returned.  
 
-* **ErrorText**: If the _ErrorCode_ is not 0, a descriptive error message is returned.  
+* **ErrorText**: If the _ErrorCode_ is not `0`, a descriptive error message is returned.  
 
 * **TimeStamp**: The server date and time that the Payment Order creation was completed.  
   
