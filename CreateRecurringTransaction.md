@@ -34,7 +34,7 @@ _Note: Acceptable values `1` to `48`_
 
 Method Output: `TransactionResult` object with the following documented attributes:  
 
-* **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed.  
+* **TimeStamp** ( _datetime_ ): The server date and time that the Payment Order creation was completed in ISO 8601 format.  
 
 * **TransactionId** ( _uuid_ ): The unique id for the new transaction.
 
