@@ -41,7 +41,7 @@ _Note: For the demo environment, use the Password %^&YHNmju_
       "Amount": 10.0,
       "Commission": 2.0,
       "MerchantTrns": "Your Ref",
-      "CustomerTrns": "Description provided by the customer",
+      "CustomerTrns": "Description that the customer sees",
       "CreatedBy": "username",
       "ClearanceDate": "2012-12-24T15:21:44.3243753+02:00",
       "InsDate": "2012-12-24T15:21:44.3243753+02:00",
