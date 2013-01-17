@@ -25,8 +25,6 @@ _Note: Acceptable values `1` to `48`_
   "Amount": 500,
   "MerchantTrns": "Your Reference",
   "CustomerTrns": "Description for the customer receipt",
-  "MerchantId": "b1038eee-735d-49c8-b196-8b165afd1c54",
-  "Password": "your password",
   "ActionUser": "user that initiated the call"
 }</pre>
 
