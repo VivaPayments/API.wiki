@@ -33,6 +33,7 @@ _Note: For the demo environment, use the MerchantId 0B586B1C-84AE-4259-8C93-DCDC
 * **Password** : Your transaction password, defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
 _Note: For the demo environment, use the Password %^&YHNmju_ 
 
+<BR/>
 ## Required Steps for making a payment
 
 Only two very simple steps are required in order to integrate Viva with your e-shop: 
