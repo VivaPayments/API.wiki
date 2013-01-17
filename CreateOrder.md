@@ -36,8 +36,6 @@ Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Optiona
   "Amount": 1000,
   "MerchantTrns": "Your reference",
   "CustomerTrns": "Description that the customer sees",
-  "MerchantId": "5a0ca17d-5dfa-46ae-ae39-6f8f8cb5eede",
-  "Password": "yourpassword",
 }</pre>
 
 ### Sample Response
