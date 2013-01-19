@@ -39,24 +39,24 @@ Gettransactions allows you to obtain:
       "CreatedBy": "username",
       "ClearanceDate": "2012-12-24T15:21:44.3243753+02:00",
       "InsDate": "2012-12-24T15:21:44.3243753+02:00",
+      "Order": {
+        "OrderCode": 175936509216,
+        "ChannelId": "93b1a083-2594-4383-a0e2-7d391b746237",
+        "SourceCode": "default",
+        "RequestLang": "en-US",
+        "Tags": [
+          "sample string 1",
+          "sample string 2",
+          "sample string 3"
+        ]
+      },
       "Payment": {
         "ChannelId": "cdbc3eb0-7f51-49dc-b447-a6e38b68a438",
         "RecurringSupport": true,
         "Installments": 4,
         "Email": "customer@domain.com",
         "FullName": "Customer Name",
-        "SourceCode": "default",
-        "Order": {
-          "OrderCode": 175936509216,
-          "ChannelId": "93b1a083-2594-4383-a0e2-7d391b746237",
-          "SourceCode": "default",
-          "RequestLang": "en-US",
-          "Tags": [
-            "sample string 1",
-            "sample string 2",
-            "sample string 3"
-          ]
-        }
+        "SourceCode": "default",        
       },
       "CreditCard": {
         "CardHolderName": "Cardholder Name",
