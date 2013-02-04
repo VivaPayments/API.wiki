@@ -29,6 +29,7 @@ Gettransactions allows you to obtain:
     {
       "TransactionId": "b1a3067c-321b-4ec6-bc9d-1778aef2a19d",
       "MerchantId": "21192b18-78cc-4643-b8ae-e796318dbb38",
+      "ResellerId": null,
       "StatusId": "F",
       "ParentId": "ce5de8be-bed6-494c-8988-f07841221ba8",
       "Fee": 1.0,
@@ -37,12 +38,16 @@ Gettransactions allows you to obtain:
       "MerchantTrns": "Your Ref",
       "CustomerTrns": "Description that the customer sees",
       "CreatedBy": "username",
+      "SourceCode": "default",
+      "ResellerSourceCode": null,
       "ClearanceDate": "2012-12-24T15:21:44.3243753+02:00",
       "InsDate": "2012-12-24T15:21:44.3243753+02:00",
       "Order": {
         "OrderCode": 175936509216,
         "ChannelId": "93b1a083-2594-4383-a0e2-7d391b746237",
+        "ResellerId": null,
         "SourceCode": "default",
+        "ResellerSourceCode": null,
         "RequestLang": "en-US",
         "Tags": [
           "sample string 1",
@@ -55,8 +60,7 @@ Gettransactions allows you to obtain:
         "RecurringSupport": true,
         "Installments": 4,
         "Email": "customer@domain.com",
-        "FullName": "Customer Name",
-        "SourceCode": "default",        
+        "FullName": "Customer Name",     
       },
       "CreditCard": {
         "CardHolderName": "Cardholder Name",
