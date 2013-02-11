@@ -28,7 +28,7 @@ A Payment Order is created every time you want to tell Viva, that you require a 
 Upon the creation of the payment order, redirect the customer to the Viva checkout page:<br />
 > /web/newtransaction.aspx?ref={OrderCode}<br />
 
-where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where s/he will enter their name card number and all other necessary information to complete the transaction.<br />
+where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where s/he can enter their name card number and all other necessary information to complete the transaction.<br />
 
 Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and CVV2<br />
 
