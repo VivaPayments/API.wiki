@@ -1,27 +1,50 @@
 ![Viva](https://www.vivapayments.com/App_Themes/HellasPay/HomeNew/LogoNewViva.png)
 
-Viva provides a simple and easy to use RESTful API for integrating with an e-commerce website. To work with it, it is important to familiarize yourself with two fundamental terms:
-<BR/><BR/>
-- The **Payment Order**: A Payment Order is created everytime you want to tell Viva, that you require a certain amount of money from one of your customers. Think of it as a utility bill. You give Viva an order to issue a bill on your behalf. The bill is then sent to your customer and they have to pay a specific amount within a given period of time. Each Payment Order has a unique 12digit ID also refered to as the Payment Code.
-<BR/><BR/>
+
+
+Viva provides a simple and easy to use **RESTful API** for integrating with an e-commerce website. The following three steps outline the process required to integrate your e-commerce website with the viva payments gateway:<br /><br />
+&nbsp;&nbsp;&nbsp;&nbsp;1. **Creation** of the payment order<br />
+&nbsp;&nbsp;&nbsp;&nbsp;2. **Completion** of the payment details<br />
+&nbsp;&nbsp;&nbsp;&nbsp;3. **Confirmation** of the transaction<br />
+<br />
+Lets first get familiarized with the work environments. 
+* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments or emails are made or sent from this environment. A successful tranasction can be simulated with the card number 4111 1111 1111 1111 with any valid date and CVV. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a valid email address.
+
+* https://www.vivapayments.com - The live environment is where actual transactions are executed. 
+
+To use any of the API methods simply append the method to the work environment domain you are working in (e.g. http&#58;//demo.vivapayments.com<b>/api/orders</b>).
+<BR/>
+<BR/>
+<BR/>
+Now that we know the work environments we can take a closer look at the three steps:
+<BR/>
+### 1. Creation of the Payment Order
+A Payment Order is created every time you want to tell Viva, that you require a certain amount of money from one of your customers. Think of it as a utility bill. You give Viva an order to issue a bill on your behalf. The bill is then sent to your customer and they have to pay a specific amount within a given period of time. Each Payment Order has a unique 12 digit ID also referred to as the Payment Code.
+<BR/>
 > POST [/api/orders](wiki/CreateOrder) - Create a Payment Order.  
 > DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel an existing Payment Order.  
 
-<BR/>
+### 2. Completion of the Payment Details
+Upon the creation of the payment order, redirect the customer to the Viva checkout page:<br />
+> /web/newtransaction.aspx?ref={OrderCode}<br />
 
-- The **Payment**: Once a Payment Order is created, your customers can use the Payment Code and complete the payment. Every Payment is a Transaction, however not all Transactions are Payments. For example, a full or partial Refund is also a Transaction. 
-<BR/><BR/>
+where {OrderCode} is a valid unique Payment Order code for the transaction. Here the customer will see the checkout form where s/he will enter their name card number and all other necessary information to complete the transaction.<br />
+
+Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and CVV2<br />
+
+### 3. Confirmation of the Transaction
+Upon completion of the payment process, the user is redirected back to the merchant's website. The redirection URLs are defined in the merchant's profile under the Sources section.
+The redirection uses the HTTP GET method and always appends the following parameters to the URL:
+*  **s** (int64): The payment order unique 12 digit ID
+* **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br />
+
+
 > GET [/api/transactions](wiki/GetTransactions) - Get all details for a specific transaction.  
 > POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring transaction.  
 > DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
 
 <BR/>
 
-**Demo** environment: http://demo.vivapayments.com<BR/>
-**Production** environment: https://www.vivapayments.com
-
-<BR/>
-***
 ## Authentication
 
 The API uses basic HTTP Authentication over SSL, every request should include a standard Authorization header with the following:
@@ -32,13 +55,3 @@ _Note: For the demo environment, use the MerchantId found in the Security (Ασ�
 
 * **Password** : Your transaction password, defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
 _Note: For the demo environment, you are required to set a new transaction password in your demo profile_ 
-
-<BR/>
-## Required Steps for making a payment
-
-Only two very simple steps are required in order to integrate Viva with your e-shop: 
-
-
-* Step 1: [Create a Payment Order](wiki/CreateOrder)
-
-* Step 2: [Redirect the user to the secure payment page](https://github.com/VivaPayments/API/wiki/Redirection)  
