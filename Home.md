@@ -33,7 +33,7 @@ where {OrderCode} is the payment order created in the previous step. Here the cu
 Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and CVV2<br />
 
 ### 3. Confirmation of the Transaction
-Upon completion of the checkout form, the customer is redirected back to your website. The redirection URLs are defined in the merchant's profile under the Sources section.
+Upon completion of the checkout form, the customer is redirected back to your website. The redirection URLs are defined in your vivapayments.com account under the Sources section.
 The redirection uses the HTTP GET method and always appends the following parameters to the URL:
 *  **s** (int64): The payment order unique 12 digit ID
 * **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br />
