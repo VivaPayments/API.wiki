@@ -38,7 +38,7 @@ The redirection uses the HTTP GET method and always appends the following parame
 *  **s** (int64): The payment order unique 12 digit ID
 * **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br />
 
-
+## Other actions
 > GET [/api/transactions](wiki/GetTransactions) - Get all details for a specific transaction.  
 > POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring transaction.  
 > DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
