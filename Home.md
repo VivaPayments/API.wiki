@@ -38,13 +38,6 @@ The redirection uses the HTTP GET method and always appends the following parame
 *  **s** (int64): The payment order unique 12 digit ID
 * **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br />
 
-## Other actions
-> GET [/api/transactions](wiki/GetTransactions) - Get all details for a specific transaction.  
-> POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring transaction.  
-> DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
-
-<BR/>
-
 ## Authentication
 
 The API uses basic HTTP Authentication over SSL, every request should include a standard Authorization header with the following:
@@ -55,3 +48,11 @@ _Note: For the demo environment, use the MerchantId found in the Security (Ασ�
 
 * **Password** : Your transaction password, defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
 _Note: For the demo environment, you are required to set a new transaction password in your demo profile_ 
+
+<BR/><BR/>
+## Other functions supported via the API
+> GET [/api/transactions](wiki/GetTransactions) - Get all details for a specific transaction.  
+> POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring transaction.  
+> DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
+
+<BR/>
