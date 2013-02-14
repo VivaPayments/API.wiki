@@ -81,3 +81,4 @@ Gettransactions allows you to obtain:
   "ErrorText": "Error",
   "TimeStamp": "2012-12-24T15:21:44.3263755+02:00"
 }</pre>
+How about some info about what these fields mean? How would one go about checking if the transaction was actually successful?
