@@ -81,3 +81,16 @@ Gettransactions allows you to obtain:
   "ErrorText": "Error",
   "TimeStamp": "2012-12-24T15:21:44.3263755+02:00"
 }</pre>
+
+
+The result of the transaction is identified by the **StatusId** parameter. It can have one of the following values:  
+
+        E - The transaction was not completed because of an error
+        A - The transaction is in progress
+        M - The cardholder has disputed the transaction with the issuing Bank
+        U - A disputed transaction has been refunded
+        X - The transaction was cancelled by the merchant
+        R - The transaction has been fully or partially refunded
+        F - The transaction has been completed successfully  
+
+
