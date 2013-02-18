@@ -96,13 +96,13 @@ The result of the transaction is identified by the **StatusId** parameter. It ca
 
 The transaction type is identified by the **TransactionTypeId** parameter and its corresponding **name** parameter. They can have one of the following value pairs:
 
-        TransactionTypeId	Name		Description
-        0	                Capture		Completed preAuthorized transaction
-        1	                PreAuth		Authorization hold
-        3	                UpdateTaxCard	Tax Card recipt transaction
-        4	                RefundCard	Refund transaction
-        5	                ChargeCard	Card payment
-        6	                Installments	Transaction displayed when an instalment is paid
-        7	                Void		A cancelled transaction
-        15	                Dias		Payment made through the DIAS system
-        22	                ReverseTaxCard	Refund previous tax card transaction
+        TransactionTypeId	Name			Description
+        0	                Capture			Completed preAuthorized transaction
+        1	                PreAuth			Authorization hold
+        3	                UpdateTaxCard		Tax Card recipt transaction
+        4	                RefundCard		Refund transaction
+        5	                ChargeCard		Card payment
+        6	                Installments		Transaction displayed when an instalment is paid
+        7	                Void			A cancelled transaction
+        15	                Dias			Payment made through the DIAS system
+        22	                ReverseTaxCard		Refund previous tax card transaction
