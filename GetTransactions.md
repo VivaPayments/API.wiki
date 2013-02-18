@@ -94,3 +94,22 @@ The result of the transaction is identified by the **StatusId** parameter. It ca
         F - The transaction has been completed successfully  
 
 
+The transaction type is identified by the **TransactionTypeId** parameter and its corresponding **name** parameter. They can have one of the following value pairs:
+
+        TransactionTypeId	Name
+        1	                PreAuth
+        3	                UpdateTaxCard
+        4	                RefundCard
+        5	                ChargeCard
+        6	                Installments
+        7	                Void
+        9	                DoSettlement
+        12	                ClaimTransaction
+        13	                RefundClaimedTransaction
+        15	                Dias
+        16	                PaymentFromReseller
+        17	                RefundFromReseller
+        18	                RefundInstallments
+        19	                Clearance
+        22	                ReverseTaxCard
+        23	                GDS
