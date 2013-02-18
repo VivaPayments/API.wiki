@@ -112,4 +112,3 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         18	                RefundInstallments
         19	                Clearance
         22	                ReverseTaxCard
-        23	                GDS
