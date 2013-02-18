@@ -8,7 +8,7 @@ Viva provides a simple and easy to use **RESTful API** for integrating with an e
 &nbsp;&nbsp;&nbsp;&nbsp;3. **Confirmation** of the transaction<br />
 <br />
 Lets first get familiarized with the work environments. 
-* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments or emails are made or sent from this environment. A successful tranasction can be simulated with the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a valid email address.
+* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments or emails are made or sent from this environment. A successful tranasction can be simulated with the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a valid email address.
 
 * https://www.vivapayments.com - The live environment is where actual transactions are executed. 
 
