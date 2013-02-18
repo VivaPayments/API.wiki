@@ -102,7 +102,7 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         3	                UpdateTaxCard	Tax Card receipt transaction
         4	                RefundCard		Refund transaction
         5	                ChargeCard		Card payment
-        6	                Installments	Transaction displayed when an instalment is paid
+        6	                Installments	Instalment paid
         7	                Void			A cancelled transaction
         15	                Dias			Payment made through the DIAS system
         22	                ReverseTaxCard	Refund previous tax card transaction
