@@ -30,7 +30,7 @@ Upon the creation of the payment order, redirect the customer to the Viva checko
 
 where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where s/he can enter their name card number and all other necessary information to complete the transaction.<br />
 
-Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and CVV2<br />
+Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2<br />
 
 ### 3. Confirmation of the Transaction
 Upon completion of the checkout form, the customer is redirected back to your website. The redirection URLs are defined in your vivapayments.com account under the Sources section.
