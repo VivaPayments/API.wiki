@@ -99,7 +99,7 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         TransactionTypeId	Name			Description
         0	                Capture			Completed preAuthorized transaction
         1	                PreAuth			Authorization hold
-        3	                UpdateTaxCard	Tax Card recipt transaction
+        3	                UpdateTaxCard	Tax Card receipt transaction
         4	                RefundCard		Refund transaction
         5	                ChargeCard		Card payment
         6	                Installments	Transaction displayed when an instalment is paid
