@@ -11,7 +11,7 @@ Gettransactions allows you to obtain:
 
 * **OrderCode** ( _int64_ ): A valid 12 digit Payment Order code  
 
-The {id} is optional
+The {id} segment is optional
 
 ### Sample Requests
 `/api/transactions/b1a3067c-321b-4ec6-bc9d-1778aef2a19d`<br />
