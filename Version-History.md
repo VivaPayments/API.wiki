@@ -1,7 +1,7 @@
 **Viva Payments 2.5.2.0**
 
 118: Added `CardCountryCode`, `CardIssuingBank` under Transaction | CreditCard  
-167: Added `t` parameter in the redirection URL 
+167: Added `t` parameter at the redirection URL 
 
 **Viva Payments 2.5.1.0**
 
