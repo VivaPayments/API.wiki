@@ -70,6 +70,8 @@ The {id} segment is optional
         "CardHolderName": "Cardholder Name",
         "Number": "123456XXXXXX1234",
         "Token": "sample string 3",
+        "CountryCode" : "GR",
+        "CardIssuingBank" : "EFG EUROBANK ERGASIAS S.A",        
         "CardType": {
           "CardTypeId": 1,
           "Name": "VISA"
