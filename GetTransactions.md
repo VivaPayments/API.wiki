@@ -63,6 +63,7 @@ The {id} segment is optional
         "RecurringSupport": true,
         "Installments": 4,
         "Email": "customer@domain.com",
+        "Phone": "2131234567"
         "FullName": "Customer Name",     
       },
       "CreditCard": {
