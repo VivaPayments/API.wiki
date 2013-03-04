@@ -38,7 +38,8 @@ Note: To simulate a successful payment on the demo environment, use the card num
 ### 3. Confirmation of the Transaction
 Upon completion of the checkout form, the customer is redirected back to your website. The redirection URLs are defined in your vivapayments.com account under the Sources section.
 The redirection uses the HTTP GET method and always appends the following parameters to the URL:
-*  **s** (int64): The payment order unique 12 digit ID
+*  **s** (int64): The payment order unique 12 digit Id
+*  **t** (uuid): The transaction Id
 * **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br /><BR/>
 
 ## Authentication
