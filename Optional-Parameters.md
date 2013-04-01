@@ -27,6 +27,8 @@ _Note: Acceptable values `1` to `48`_
 _Note 1_: Value is in seconds and can be either smaller or greater than 300 secs.  
 _Note 2_: Use value `-1` if you want your Payment Order to never expire.
 
+* **ExpirationDate** ( _datetime_ ): Same as `PaymentTimeOut` but expressed in absolute datetime. `ExpirationDate` overrides the `PaymentTimeOut` option.
+
 * **AllowRecurring** ( _boolean_ ): If this parameter is passed with value `true`, the payment form asks the cardholder to optionally accept recurring payments from the merchant. Default value is `false`.   
 _Note_: Cardholder's consent is required in order to be able to perform Recurring Payments.
 
