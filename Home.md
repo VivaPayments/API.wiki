@@ -63,10 +63,4 @@ _Note: For the demo environment, you are required to set a new transaction passw
 
 ## Example code
 
-The following examples create an order and then redirect the user to the Viva Payments checkout page (demo environment):
-- [php](https://www.vivapayments.com/el/files/createOrder_PHP.zip)
-- [.net vb/c#](https://www.vivapayments.com/el/files/createOrder_NET.zip)
-- [classic asp](https://www.vivapayments.com/el/files/createOrder_classicASP.zip)
-
-Extended example (demo environment):
-- [php](https://www.vivapayments.com/el/files/phpExample.zip)
+Example code for integrating Viva Payments with your e-commerce site can be found [here](https://github.com/VivaPayments/API)
