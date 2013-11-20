@@ -1,8 +1,8 @@
 Gettransactions allows you to obtain:  
 
-* Details for all successful transactions for a given Payment Order.  
+* Details for all transactions for a given Payment Order.  
 
-* A list of all successful transactions that occurred on a given day.   
+* A list of all transactions that occurred on a given day.   
 
 ## Request Information  
 ### Parameters  
@@ -15,7 +15,8 @@ The {id} segment is optional
 
 ### Sample Requests
 `/api/transactions/b1a3067c-321b-4ec6-bc9d-1778aef2a19d`<br />
-`/api/transactions/?ordercode=175936509216`
+`/api/transactions/?ordercode=175936509216`<br />
+`/api/transactions/?date=2012-12-24`
 
 ## Response Information
 
@@ -103,15 +104,18 @@ The result of the transaction is identified by the **StatusId** parameter. It ca
 The transaction type is identified by the **TransactionTypeId** parameter and its corresponding **name** parameter. They can have one of the following value pairs:
 
         TransactionTypeId	Name			        Description
-        0	                Capture			        Completed preAuthorized transaction
+        0	                Capture			        A Capture event of a preAuthorized transaction
         1	                PreAuth			        Authorization hold
         3	                UpdateTaxCard	        Tax Card receipt transaction
         4	                RefundCard		        Refund transaction
-        5	                ChargeCard		        Card payment
-        6	                Installments	        Installment paid
+        5	                ChargeCard		        Card payment transaction*
+        6	                Installments	        A card payment that will be done with installments
         7	                Void			        A cancelled transaction
         15	                Dias			        Payment made through the DIAS system
-        18	                RefundInstallments      Refunded installment
+        18	                RefundInstallments      A Refunded installment
         19                  Clearance               Clearance of a transactions batch
         22	                ReverseTaxCard	        Refund previous tax card transaction
-        24                  BankTranfer             Bank Transfer command 
+        24                  BankTranfer             Bank Transfer command from the merchant's wallet to their IBAN
+
+
+\* Note that a "Payment with Installments", is always shown as a group, comprising of one initial Type 6 transaction (the initial command) and several Type 5 transactions (the installments), one for every subsequent month. The initial (Type 6) transaction, indicates the total number of monthly installments using the "Installments" parameter. Every installment (Type 5), will always have the "ParentID" of the initial (Type 6) transaction and the parameters "TotalInstallments" and "CurrentInstallment" set accordingly.
