@@ -112,4 +112,6 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         7	                Void			        A cancelled transaction
         15	                Dias			        Payment made through the DIAS system
         18	                RefundInstallments      Refunded installment
+        19                  Clearance               Clearance of a transactions batch
         22	                ReverseTaxCard	        Refund previous tax card transaction
+        24                  BankTranfer             Bank Transfer command 
