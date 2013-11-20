@@ -112,6 +112,7 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         6	                Installments	        A card payment that will be done with installments
         7	                Void			        A cancelled transaction
         15	                Dias			        Payment made through the DIAS system
+        16                  PaymentFromReseller     Cash Payments, through the Viva Payments Authorised Resellers Network
         18	                RefundInstallments      A Refunded installment
         19                  Clearance               Clearance of a transactions batch
         22	                ReverseTaxCard	        Refund previous tax card transaction
