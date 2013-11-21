@@ -42,7 +42,7 @@ Note that the redirection always happens at the 'Source' level. If you have defi
 
 The redirection uses the HTTP GET method and may append the following parameters to the URL:
 *  **s** (int64): The Payment Order unique 12 digit ID
-*  **t** (uuid): The Transaction ID 
+*  **t** (uuid): The Transaction ID (may not be returned for some failed transactions)
 * **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br /><BR/>
 
 ## Authentication
