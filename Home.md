@@ -40,9 +40,9 @@ Upon completion of the checkout form, the customer is redirected back to your we
 
 Note that the redirection always happens at the 'Source' level. If you have defined multiple sources on your profile, you need to use the [optional parameter 'SourceCode'](https://github.com/VivaPayments/API/wiki/Optional-Parameters) when creating the order, so that the system selects the appropriate redirection url.
 
-The redirection uses the HTTP GET method and always appends the following parameters to the URL:
-*  **s** (int64): The payment order unique 12 digit Id
-*  **t** (uuid): The transaction Id
+The redirection uses the HTTP GET method and may append the following parameters to the URL:
+*  **s** (int64): The Payment Order unique 12 digit ID
+*  **t** (uuid): The Transaction ID 
 * **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br /><BR/>
 
 ## Authentication
