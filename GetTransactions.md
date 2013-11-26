@@ -18,7 +18,7 @@ The {id} segment is optional
 ### Sample Requests
 `/api/transactions/b1a3067c-321b-4ec6-bc9d-1778aef2a19d`<br />
 `/api/transactions/?ordercode=175936509216`<br />
-`/api/transactions/?date=2012-12-24`
+`/api/transactions/?date=2012-12-24`<br />
 `/api/transactions/?clearancedate=2012-12-24`
 
 ## Response Information
