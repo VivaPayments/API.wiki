@@ -7,9 +7,11 @@ Gettransactions allows you to obtain:
 ## Request Information  
 ### Parameters  
 
-* **Date** ( _date_ ): A given day for which all transactions will be returned  
+* **date** ( _date_ ): A given day for which all transactions will be returned  
 
-* **OrderCode** ( _int64_ ): A valid 12 digit Payment Order code  
+* **clearanceate** ( _date_ ): If we want to get all transactions that were cleared on a specific date  
+
+* **ordercode** ( _int64_ ): A valid 12 digit Payment Order code  
 
 The {id} segment is optional
 
@@ -17,6 +19,7 @@ The {id} segment is optional
 `/api/transactions/b1a3067c-321b-4ec6-bc9d-1778aef2a19d`<br />
 `/api/transactions/?ordercode=175936509216`<br />
 `/api/transactions/?date=2012-12-24`
+`/api/transactions/?clearancedate=2012-12-24`
 
 ## Response Information
 
