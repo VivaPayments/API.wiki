@@ -18,8 +18,10 @@ _Note: If no parameter is passed, the system assumes `el-GR`. The payment form i
 _Note: Acceptable values `1` to `48`_  
 
 * **MerchantTrns** ( _string_ ):	This can either be an ID or a short description that helps you uniquely identify the transaction. For example, this can be your customer order reference number. 
+_Note: The maximum length of this parameter is limited to 50 characters_  
 
 * **CustomerTrns** ( _string_ ): This optional parameter adds a friendly description to the payment order that you want to display to the cardholder on the payment form. It can either be your customer order code or a short description of items/services purchased.  
+_Note: The maximum length of this parameter is limited to 255 characters_  
 
 * **SourceCode** ( _string_ ): Sources can be created and managed from the merchant's profile. A source is used for grouping and filtering transactions (ie a merchant may have more than one websites, or different product categories).  
 
