@@ -59,7 +59,7 @@ _Note: For the demo environment, you are required to set a new transaction passw
 <BR/>
 ## Other functions supported via the API
 > GET [/api/transactions/{id}](wiki/GetTransactions) - Get all details for a specific transaction, or for all transactions of a given date.  
-> POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring transaction.  
+> POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring payment, or capture an authorised transaction  
 > DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
 
 <BR/>
