@@ -2,9 +2,9 @@ Using a valid Payment Order code, the cardholder is redirected to the secure Viv
 
 The redirect URL is the following:
 
-* Demo environment: http://demo.vivapayments.com/web/newtransaction.aspx?ref={OrderCode}  
+* Demo environment: http://demo.vivapayments.com/web/checkout?ref={OrderCode}  
 
-* Production environment: https://www.vivapayments.com/web/newtransaction.aspx?ref={OrderCode}  
+* Production environment: https://www.vivapayments.com/web/checkout?ref={OrderCode}  
 
 where {OrderCode} is a valid unique Payment Order code for the transaction.
 
