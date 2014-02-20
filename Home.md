@@ -27,11 +27,13 @@ A Payment Order is created every time you want to tell Viva, that you require a 
 > POST [/api/orders](wiki/CreateOrder) - Create a Payment Order.  
 > DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel an existing Payment Order.  
 
-### 2. Completion of the Payment Details
+### 2. Completion of the Payment Details (Redirection)
 Upon the creation of the payment order, redirect the customer to the Viva checkout page:<br />
-> /web/newtransaction.aspx?ref={OrderCode}<br />
+> /web/checkout?ref={OrderCode}<br />
 
-where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where s/he can enter their name card number and all other necessary information to complete the transaction.<br />
+where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where they can enter their name, card number and all other necessary information to complete the transaction.<br />
+
+Use the additional `displaycash=true` parameter, to display the **Cash** and **E-banking/Phone banking** payment options on this page. 
 
 Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2<br />
 
