@@ -1,3 +1,7 @@
+**Viva Payments 2.7.4**
+
+480: Added support for Cash and E-banking/Phone banking payments on the checkout page
+
 **Viva Payments 2.5.2**
 
 118: Added `CardCountryCode`, `CardIssuingBank` under Transaction | CreditCard  
