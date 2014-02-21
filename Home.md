@@ -55,7 +55,7 @@ The API uses basic HTTP Authentication over SSL, every request should include a 
 * **Username** : Your unique MerchantId accessible from your profile.  
 _Note: For the demo environment, use the MerchantId found in the Security (Ασφάλεια) section of your demo account. You can create unlimited demo accounts at [http://demo.vivapayments.com](http://demo.vivapayments.com)_  
 
-* **Password** : Your transaction password, defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
+* **Password** : Your transaction password (also known as API Key), is defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
 _Note: For the demo environment, you are required to set a new transaction password in your demo profile_ 
 
 <BR/>
