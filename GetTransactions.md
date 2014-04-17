@@ -122,4 +122,6 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         24                  BankTranfer             Bank Transfer command from the merchant's wallet to their IBAN
 
 
-\* Note that a "Payment with Installments", is always shown as a group, comprising of one initial Type 6 transaction (the initial command) and several Type 5 transactions (the installments), one for every subsequent month. The initial (Type 6) transaction, indicates the total number of monthly installments using the "Installments" parameter. Every installment (Type 5), will always have the "ParentID" of the initial (Type 6) transaction and the parameters "TotalInstallments" and "CurrentInstallment" set accordingly.
+\* Note that a "Payment with Installments", is always shown as a group, comprising of one initial `Type 6` transaction (the initial command) and several `Type 5` transactions (the installments), one for every subsequent month. The initial (`Type 6`) transaction, indicates the total number of monthly installments using the "Installments" parameter. Every installment (`Type 5`), will always have the "ParentId" of the initial (`Type 6`) transaction and the parameters "TotalInstallments" and "CurrentInstallment" set accordingly.
+
+\*\* The transactions that reverse previous payments have always a negative amount. Those transactions are RefundCard (`Type 4`), Void (`Type 7`) and RefundInstallments (`Type 18`).
