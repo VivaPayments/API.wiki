@@ -20,7 +20,7 @@ curl_setopt($session, CURLOPT_SSL_VERIFYPEER, false);
 
 This line will bypass ssl verification and is not recommended for live environment, but it will verify that the problem is on OpenSSL. 
 
-If after the above addition the call is successful, that means you have to upgrade OpenSSL version.
+If after the above addition the call is successful, that means you have to upgrade the OpenSSL lib.
 
 NOTE! The above addition is proposed exclusively for issue verification purposes and is by no means recommended for live environment as it consists a security risk for the client.
 
