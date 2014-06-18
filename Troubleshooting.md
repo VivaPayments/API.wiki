@@ -1,4 +1,4 @@
-## www.vivapayments.com not responding after using PHP code (Viva Payment CreateOrder method)
+### www.vivapayments.com not responding after using PHP code (Viva Payment CreateOrder method)
 
 In case that the following conditions hold:
 * **1**. PHP sample code provided in GitHub Documentation is used.
