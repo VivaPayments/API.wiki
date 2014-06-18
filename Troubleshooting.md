@@ -7,7 +7,7 @@ In case that the following conditions hold:
 
 then it is highly possible that the problem is the OpenSSL server version that is used for the call (old version of curl OpenSSL lib on server).
 
-The earlier OpenSSL version required is 1.0.1. This version supports TLS v1.2 for API use (this is in order to correctly perform ssl handshake with Viva Payments).
+The earlier OpenSSL version required is __1.0.1__. This version supports TLS v1.2 for API use (this is in order to correctly perform ssl handshake with Viva Payments).
 
 This issue is only present in case https is used (thus demo environment is not affected).
 
