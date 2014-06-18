@@ -12,6 +12,7 @@ The earlier OpenSSL version required is __1.0.1__. This version supports TLS v1.
 This issue is only present in case https is used (thus demo environment is not affected).
 
 In order to verify the existence of this issue, the following procedure is followed.
+
 Enter the following code before CURL Options call. 
 ```php
 curl_setopt($session, CURLOPT_SSL_VERIFYPEER, false); 
