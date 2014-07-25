@@ -99,7 +99,7 @@ The result of the transaction is identified by the **StatusId** parameter. It ca
         A  - The transaction is in progress
         M  - The cardholder has disputed the transaction with the issuing Bank
         MA - Dispute Awaiting Response
-        MI - Dispute In Progress
+        MI - Dispute in Progress
         ML - A disputed transaction has been refunded (Dispute Lost)
         MW - Dispute Won
         MS - Suspected Dispute
