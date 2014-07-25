@@ -95,13 +95,30 @@ The {id} segment is optional
 
 The result of the transaction is identified by the **StatusId** parameter. It can have one of the following values:  
 
-        E - The transaction was not completed because of an error
-        A - The transaction is in progress
-        M - The cardholder has disputed the transaction with the issuing Bank
-        U - A disputed transaction has been refunded
-        X - The transaction was cancelled by the merchant
-        R - The transaction has been fully or partially refunded
-        F - The transaction has been completed successfully  
+        E  - The transaction was not completed because of an error
+        A  - The transaction is in progress
+        M  - The cardholder has disputed the transaction with the issuing Bank
+        MA - Dispute Awaiting Response
+        MI - Dispute In Progress
+        ML - A disputed transaction has been refunded (Dispute Lost)
+        MW - Dispute Won
+        MS - Suspected Dispute
+        X  - The transaction was cancelled by the merchant
+        R  - The transaction has been fully or partially refunded
+        F  - The transaction has been completed successfully
+        A  - ACTIVE
+        E  - ERROR
+        F  - FINISHED
+        
+        
+ 
+
+
+R             REFUNDED
+X             CANCELED
+
+
+
 
 
 The transaction type is identified by the **TransactionTypeId** parameter and its corresponding **name** parameter. They can have one of the following value pairs:
