@@ -7,7 +7,12 @@ In case that the following conditions hold:
 
 then it is highly possible that the problem is the OpenSSL server version that is used for the call (old version of curl OpenSSL lib on server).
 
-The earlier OpenSSL version required is __1.0.1__. This version supports TLS v1.2 for API use (this is in order to correctly perform ssl handshake with Viva Payments).
+The earlier OpenSSL version required is __1.0.1__. 
+
+In order to force the use of tls v1 version, you can add the following line before the curl execution line:
+```php
+curl_setopt($session, CURLOPT_SSL_CIPHER_LIST,'TLSv1');
+```
 
 This issue is only present in case https is used (thus demo environment is not affected).
 
@@ -23,4 +28,3 @@ This line will bypass ssl verification and is not recommended for live environme
 If after the above addition the call is successful, that means you have to upgrade the OpenSSL lib.
 
 __NOTE!__ The above addition is proposed exclusively for issue verification purposes and is by no means recommended for live environment as it consists a security risk for the client.
-
