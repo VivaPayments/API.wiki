@@ -13,8 +13,9 @@ In order to force the use of tls v1 version, you can add the following line befo
 ```php
 curl_setopt($session, CURLOPT_SSL_CIPHER_LIST,'TLSv1');
 ```
-
 This issue is only present in case https is used (thus demo environment is not affected).
+
+__Verification__
 
 In order to verify the existence of this issue, the following procedure is followed.
 
