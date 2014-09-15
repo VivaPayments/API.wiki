@@ -69,3 +69,9 @@ _Note: For the demo environment, you are required to set a new transaction passw
 ## Example code
 
 Example code for integrating Viva Payments with your e-commerce site can be found [here](https://github.com/VivaPayments/API)
+
+<BR/>
+
+## Help & Support
+
+Feel free to browse our knowledge base or post your questions to our online community for developers [here](https://support.vivapayments.com/hc/en-us)
