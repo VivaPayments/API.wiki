@@ -36,13 +36,13 @@ _Note_: Cardholder's consent is required in order to be able to perform Recurrin
 
 * **Tags** ( _string array_ ): You can add several tags to a transaction that will help in grouping and filtering from your merchant profile.  
 
-* **AllowTaxCard** ( _boolean_ ): A value of `false` will not display the TaxCard (Κάρτα Αποδείξεων) option to the cardholder. Default value is `true`.  
+* **AllowTaxCard** ( _boolean_ ): A value of `false` will not display the TaxCard (Κάρτα Αποδείξεων) option to the cardholder. Default value is `false`.  
 
 * **ActionUser** ( _string_ ): The username that initiated this action, used optionally for your own logging purposes.  
+
+* **DisableIVR** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay over the phone (IVR).
 
 * **DisableCash** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay in cash at a Viva Spot, and the checkout page will not display the Cash and E-Banking/Phone banking options. Default value is `false`.   
 _Note_: Even if this option is set and the E-Banking/Phone banking options will not be diplayed, the customer will still be able to make a payment from these channels if they know how to use the Viva Payments Order Code from their e-banking environment. 
 
 * **DisableCard** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay by (credit, debit or prepaid) card, and the checkout page will not display the Card payment option. Default value is `false`.   
-
-
