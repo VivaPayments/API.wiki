@@ -46,3 +46,6 @@ _Note_: Cardholder's consent is required in order to be able to perform Recurrin
 _Note_: Even if this option is set and the E-Banking/Phone banking options will not be diplayed, the customer will still be able to make a payment from these channels if they know how to use the Viva Payments Order Code from their e-banking environment. 
 
 * **DisableCard** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay by (credit, debit or prepaid) card, and the checkout page will not display the Card payment option. Default value is `false`.   
+
+* **DisablePayAtHome** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay using the Pay@Home service.    
+_Note_: In order for the Pay@Home tab to be available the `PaymentTimeOut` option should also be at least two working days.
