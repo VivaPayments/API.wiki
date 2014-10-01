@@ -17,3 +17,6 @@ The redirection uses the HTTP GET method and always appends the following parame
 * **s** ( _int64_ ): The Payment Order unique 12 digit ID    
 
 * **Lang** ( _string_ ): The language of the destination page in ISO format (ie `el-GR` for Greek, `en-US` for English etc)  
+
+_Note: The redirect to your success/failure url should only be handled as a hint of whether a transaction is successful or not.
+It is highly recommended that you verify the transaction status (especially if your success url is called) by using the [GetTransactions](https://github.com/VivaPayments/API/wiki/GetTransactions) method of the API_
