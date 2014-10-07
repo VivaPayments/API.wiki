@@ -109,15 +109,6 @@ The result of the transaction is identified by the **StatusId** parameter. It ca
         
         
  
-
-
-R             REFUNDED
-X             CANCELED
-
-
-
-
-
 The transaction type is identified by the **TransactionTypeId** parameter and its corresponding **name** parameter. They can have one of the following value pairs:
 
         TransactionTypeId	Name			        Description
