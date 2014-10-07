@@ -128,7 +128,7 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         5	                ChargeCard		        Card payment transaction*
         6	                Installments	        A card payment that will be done with installments
         7	                Void			        A cancelled transaction
-        13                      Claim Refund                    Refund transaction for a claimed transaction
+        13                     Claim Refund                    Refund transaction for a claimed transaction
         15	                Dias			        Payment made through the DIAS system
         16                  PaymentFromReseller     Cash Payments, through the Viva Payments Authorised Resellers Network
         18	                RefundInstallments      A Refunded installment
