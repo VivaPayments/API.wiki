@@ -94,7 +94,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 | 15 | Dias Payment |
 | 16 | Cash Payment  |
 
-**_Note_**: For a transaction of type 6 (Charge Card w. Installments) you will only receive a notification for the initial charge, concerting the total amount. You will not receive any notification for the subsequent installments (type 5) at any time. 
+**_Note_**: For a transaction of type 6 (Charge Card w. Installments) you will only receive a notification for the initial charge, concerning the total amount. You will not receive any notification for the subsequent installments (type 5) at any time. 
 #### Cancel/Refund Transaction (EventTypeId: 1797)
 
 ```json 
