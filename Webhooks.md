@@ -144,7 +144,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 Viva Payments will assume you have successfully received a Webhook notification if you respond with http status 200 to the above POST calls. In any other case (e.g. http status 404,401,500) a retry mechanism will start and run once per hour until a status 200 is received or the max retries threshold is reached (72 retries / 3 days).
 
  
-## Webhook Url Verification
+## [Webhook Url Verification](#Webhook-Url-Verification)
 
 In order to use a new Webhook url, Viva Payments needs to verify that the given url is available for immediate use.
 Each time you enter a new Webhook url via the SelfCare environment, you need to verify it (by clicking on the “verify” link next to URL input textbox). This action will start the process of a simple GET http call to your url. Your page should print a json response of the following format
