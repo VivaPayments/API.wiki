@@ -42,7 +42,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 * **TotalFee** ( _decimal_ ): the signed fees that apply to the transaction (e.g. if paid through reseller network)
 * **TotalInstallments** ( _byte_ ): the total installments of the transaction
 * **TransactionId** ( _uuid_ ): the TransactionId of the transaction
-* **TransactionTypeId** ( _int_ ): the type of the transaction. Possible values 0(Capture), 4(RefundCard), 5(ChargeCard), 15(Dias), 16(Cash)
+* **TransactionTypeId** ( _int_ ): the type of the transaction. Possible values explained below
 
 ### Sample json objects
 #### Create Transaction (EventTypeId: 1796)
