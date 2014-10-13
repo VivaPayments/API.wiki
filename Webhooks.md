@@ -1,8 +1,11 @@
 ## Intro
 
 Viva Payments now supports Webhooks, a simple and powerful solution that allows you to receive notifications each time a specific event takes place. The following two events are currently available (more to be added soon):
+
 -Create Transaction
+
 -Cancel/Refund Transaction
+
 You can now be programmatically notified each time a transaction is created or refunded, which is even more useful for offline payment methods (cash, DIAS payments etc).
 To receive Webhook notifications, all you need to do is create a publicly available url resource that can receive (via POST) objects of type **Message**<**TransactionEventData**>. 
 
