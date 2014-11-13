@@ -11,7 +11,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 
 **Message** has the following documented properties
 
-* **EventaData** ( _TransactionEventData_ ): the actual notification, described below
+* **EventData** ( _TransactionEventData_ ): the actual notification, described below
 * **EventTypeId** ( _int_ ): the type of the event that triggered the notification. Possible values 1796(Transaction Created), 1797(Transaction cancelled)
 * **Created** ( _datetime_ ): the date and time the notification was initially created
 
