@@ -179,7 +179,7 @@ The server-side part of your checkout page, should receive the above fields and 
             if ($('#paymentform').length)
                 VivaPayments.cards.setup({
                     publicKey: 'u3a1fcKsxynRZwY8zb++1utUYr1vjdGW6okiEX0pJBc=',
-                    baseURL: 'http://localhost/',
+                    baseURL: 'http://demo.vivapayments.com/',
                     cardTokenHandler: function (response) {
                         if (!response.Error) {
                             $('#hidToken').val(response.Token);
