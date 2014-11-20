@@ -49,7 +49,7 @@ b. __CardOptions__. Passed in Body. You need to pass CardNumber, CVC, Expiration
 {
   "Number": '4111111111111111',
   "CVC": 111,
-  "ExpirationDate": '2017-06',
+  "ExpirationDate": '2017-06-15',
   "CardHolderName": 'Customer Name'
 }
 ```
@@ -95,9 +95,9 @@ b. __Transaction Parameters__. Passed in Body. You can define Token, SourceCode 
 {
   "OrderCode" : 605372972607,
   "SourceCode": 'Default',
+  "Installments": 3,
   "CreditCard" : {
-     "Token": 'aIhwc3yNL9TniTqMqvpoyu3fMnAoSbXxgTmawRxODk0U7Z/xHQ8DwBRlg++6x++dqc5SdE4hfCSJUu/Z52l/sJLYoRI8nVrYwPicRNpsoaUzv4hPyyvjnVA/kYBvY/+GKP7idRlYP6ND5YLmR6VMx/e8yzOIE8JsRr5XqXS3nWLoYYONqJn7bf2KLsF0y+/PKUF5lJ5DCJy7icGfbtPnQ/+aI4fJfeuvs5OhgSRszvMoxYsGrLtMEr4PbPNrdHzG6hFW1nbcaCFvtRfQ5FhJfKnMtT5uiWM396DGUF1nigXr4Yx3IdvbCqWCJnLQfh9kao/VNOghobRHL9FyXkeN0O93g7H9+jGJiFfghKkRDkZYXhZMqmSFqnpsOhAmeFL1e1oumywaIQ4bmLl2qSmLm/v/4FuQRz2WaomK3lJSo4yXiopAjKV+Dw==',
-     "Installments": 3  
+     "Token": 'aIhwc3yNL9TniTqMqvpoyu3fMnAoSbXxgTmawRxODk0U7Z/xHQ8DwBRlg++6x++dqc5SdE4hfCSJUu/Z52l/sJLYoRI8nVrYwPicRNpsoaUzv4hPyyvjnVA/kYBvY/+GKP7idRlYP6ND5YLmR6VMx/e8yzOIE8JsRr5XqXS3nWLoYYONqJn7bf2KLsF0y+/PKUF5lJ5DCJy7icGfbtPnQ/+aI4fJfeuvs5OhgSRszvMoxYsGrLtMEr4PbPNrdHzG6hFW1nbcaCFvtRfQ5FhJfKnMtT5uiWM396DGUF1nigXr4Yx3IdvbCqWCJnLQfh9kao/VNOghobRHL9FyXkeN0O93g7H9+jGJiFfghKkRDkZYXhZMqmSFqnpsOhAmeFL1e1oumywaIQ4bmLl2qSmLm/v/4FuQRz2WaomK3lJSo4yXiopAjKV+Dw=='
   }  
 }
 ```
