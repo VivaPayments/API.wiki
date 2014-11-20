@@ -54,6 +54,11 @@ b. __CardOptions__. Passed in Body. You need to pass CardNumber, CVC, Expiration
 }
 ```
 
+__Note__ ExpirationDate is typed as DateTime. To avoid timezone conversions, you can either pass a full UTC DateTime for the first day of the expiration Month/Year, or use the 15th day of the month for safety (as shown in the example above). For example, for a card expiring on June 2017, the following values are all valid: <br />
+'2017-06-15',<br />
+'2017-06-01T02:00:00.0000000+02:00',<br />
+'2017-06-01T00:00:00.0000000Z'
+
 A successful Tokenization call results in __a response status 200__ along with an object of the following type
 ```c#
 {
