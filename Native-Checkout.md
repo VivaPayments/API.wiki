@@ -6,8 +6,6 @@ __Note__ Native Checkout, only allows you to accept card payments from a custome
 
 This little tutorial will help you understand how Native Checkout works, and guide you through the process of creating your own forms and making successful card charges.
 
-## Client Side
-
 ### Step 1 – Configure your profile for Native Checkout
 Sign in to your merchant profile, navigate to _Settings_ > _API Access_ > _General_ and enable __Native/Simple Checkout__. A public key will be assigned to your account, which will be used later on.
 
@@ -143,7 +141,7 @@ You can handle the form submission in the __cardTokenHandler__ as shown in Step 
 ### Step 8 – Call the API to securely process the payment
 By now, you should have received the form server side, with the generated token along with all the additional clear text fields you added to the form. All you need to do now is call Viva Payments’ API to create an Order and charge the card by passing the token, amount and a secure approved source (created in step 2). If you choose to enable installments, you can pass the user selected installments count to the charge card. A guide and samples are available in section #2 (Server Side).
 
-## Server Side 
+### Full Sample
 
 The server-side part of your checkout page, should receive the above fields and post to Viva Payments’s API the encrypted data as follows (example in asp.net c# webforms)
 
