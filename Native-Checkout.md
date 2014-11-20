@@ -83,7 +83,7 @@ If you do choose to use an online reference, make sure it is securely hosted (ov
 
 ### Step 5 - Add a reference to the Native Checkout script in the <head> section of your site
 ```html
-<script type="text/javascript" src="https://www.vivapayments/web/checkout/js"></script>
+<script type="text/javascript" src="https://www.vivapayments.com/web/checkout/js"></script>
 ```
 
 ### Step 6 - Initialize the process by calling the cards.setup() method once the document is fully loaded (e.g. on $(document).ready())
