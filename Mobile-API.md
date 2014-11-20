@@ -101,7 +101,7 @@ b. __Transaction Parameters__. Passed in Body. You can define Token, SourceCode 
   }  
 }
 ```
-A successful Payment Execution call results in a response 200 along with an object of the following type
+A successful Payment Execution call results in __a response 200__ along with an object of the following type
 ```c#
 {
  	public string StatusId;
