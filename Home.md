@@ -2,76 +2,53 @@
 
 ![Viva](https://www.vivapayments.com/Content/img/Home/logo.svg)
 
+If you have an ecommerce website or a mobile app you can integrate with Viva Payments' **RESTful API** easily through the following available services<br />
 
+1. Website Checkout<br />
+&nbsp;&nbsp;&nbsp;a. Redirect Checkout<br />
+&nbsp;&nbsp;&nbsp;b. Native/Simple Checkout<br />
+2. Mobile Checkout<br />
 
-
-Viva provides a simple and easy to use **RESTful API** for integrating with an e-commerce website. The following three steps outline the process required to integrate your e-commerce website with the viva payments gateway:<br /><br />
-&nbsp;&nbsp;&nbsp;&nbsp;1. **Creation** of the payment order<br />
-&nbsp;&nbsp;&nbsp;&nbsp;2. **Completion** of the payment details<br />
-&nbsp;&nbsp;&nbsp;&nbsp;3. **Confirmation** of the transaction<br />
-<br />
 Lets first get familiarized with the work environments. 
 * http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. A successful transaction can be simulated (in the demo environment only), with the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a mobile phone number.
 
-* https://www.vivapayments.com - The live environment is where actual transactions are executed. 
-
-To use any of the API methods simply append the method to the work environment domain you are working in (e.g. http&#58;//demo.vivapayments.com<b>/api/orders</b>).
-<BR/>
-<BR/>
-<BR/>
-Now that we know the work environments we can take a closer look at the three steps:
-<BR/>
-### 1. Creation of the Payment Order
-A Payment Order is created every time you want to tell Viva, that you require a certain amount of money from one of your customers. Think of it as a utility bill. You give Viva an order to issue a bill on your behalf. The bill is then sent to your customer and they have to pay a specific amount within a given period of time. Each Payment Order has a unique 12 digit ID also referred to as the Payment Code.
-<BR/>
-> POST [/api/orders](wiki/CreateOrder) - Create a Payment Order.  
-> DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel an existing Payment Order.  
-
-### 2. Completion of the Payment Details (Redirection)
-Upon the creation of the payment order, redirect the customer to the Viva checkout page:<br />
-> /web/checkout?ref={OrderCode}<br />
-
-where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where they can enter their name, card number and all other necessary information to complete the transaction.<br />
-
-Use the additional `displaycash=true` parameter, to display the **Cash** and **E-banking/Phone banking** payment options on this page. 
-
-Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2<br />
-
-### 3. Confirmation of the Transaction
-Upon completion of the checkout form, the customer is redirected back to your website. The redirection URLs are defined in your vivapayments.com account under the Sources section.
-
-Note that the redirection always happens at the 'Source' level. If you have defined multiple sources on your profile, you need to use the [optional parameter 'SourceCode'](https://github.com/VivaPayments/API/wiki/Optional-Parameters) when creating the order, so that the system selects the appropriate redirection url.
-
-The redirection uses the HTTP GET method and may append the following parameters to the URL:
-*  **s** (int64): The Payment Order unique 12 digit ID
-*  **t** (uuid): The Transaction ID (may not be returned for some failed transactions)
-* **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br /><BR/>
-
-## Authentication
-
-The API uses basic HTTP Authentication over SSL, every request should include a standard Authorization header with the following:
+* https://www.vivapayments.com - The live environment is where actual transactions are executed. <br />
 
 
-* **Username** : Your unique MerchantId accessible from your profile.  
-_Note: For the demo environment, use the MerchantId found in the Security (Ασφάλεια) section of your demo account. You can create unlimited demo accounts at [http://demo.vivapayments.com](http://demo.vivapayments.com)_  
+##Website Checkout
 
-* **Password** : Your transaction password (also known as API Key), is defined in your profile. This is different from the password you use to access your account from the VivaPayments website.  
-_Note: For the demo environment, you are required to set a new transaction password in your demo profile_ 
+Your checkout process most probably involves a step where the customer needs to pay you. You can choose to either redirect the customer to pay in the Viva Payments secure environment or pay in your website without ever leaving your checkout flow. Both methods offer unique features; choosing the right one merely depends on your needs.
 
-<BR/>
+a. The [__Redirect Checkout__](Redirect-Checkout) service is the most powerful integration method. It involves minimum technical effort from your side and offers the widest variety of payment options. Every new feature Viva Payments will ever release will foremost be available in the Redirect Checkout.<br />
+[__More Info__](Redirect-Checkout).
+
+b. [__Native/Simple Checkout__](Redirect-Checkout), on the other hand, offers a diminished set of payment options to the customer. Card payment is always included so that could be enough to suit your needs. There is a serious advantage over Redirect checkout: the customer never leaves your website/checkout flow. That can be a determining factor for your choice.<br />
+[__More Info__](Native-Checkout).
+
+##Mobile Checkout
+
+It is a typical scenario for a mobile app to offer a checkout form with payment options. If this is the case with your app, Viva Payments offers a powerful set of API Calls that can help you build a payment form easily and securely. 
+The core idea is that you never get your hands on the sensitive card data of your customer. A simple and intuitive process of card tokenization allows you to perform payments without having to store sensitive data in your systems. You then use the generated token to execute the transaction.<br />
+[__More Info__](Mobile-API).
+
 ## Other functions supported via the API
+No matter what your platform may be or which integration method you choose, you may need to perform some additional operations concerning transactions. Examples for such operations are Verifying the successful execution of a payment, Cancellation of an Order or Transaction etc.<br />
+Viva Payments offers some API calls to assist you with these operations:<br />
 > GET [/api/transactions/{id}](wiki/GetTransactions) - Get all details for a specific transaction, or for all transactions of a given date.  
+> DELETE [/api/Orders/{id}](wiki/CancelOrder) - Cancel a previously created order.  
 > POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring payment, or capture an authorised transaction  
 > DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
 
-<BR/>
+## Authentication
+
+To successfully authenticate Viva Payments' API calls please refer to [__this guide__](API Authentication)
+
 
 ## Example code
 
-Example code for integrating Viva Payments with your e-commerce site can be found [here](https://github.com/VivaPayments/API)
+Example code for integrating Viva Payments with your e-commerce site can be found [__here__](https://github.com/VivaPayments/API)
 
-<BR/>
 
 ## Help & Support
 
-Feel free to browse our knowledge base or post your questions to our online community for developers [here](https://support.vivapayments.com/hc/en-us)
+Feel free to browse our knowledge base or post your questions to our online community for developers [__here__](https://support.vivapayments.com/hc/en-us)
