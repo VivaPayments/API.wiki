@@ -8,4 +8,4 @@ _Note_: You can create unlimited demo accounts at [http://demo.vivapayments.com]
 It can be found in the web self care environment by following _Settings_ > _API Access_<br />
 _Note_: For the demo environment, you are required to set a new transaction password in your demo profile
 
-You can view working examples for passing the Authorization header in the [__samples__](../API)
+You can view working examples for passing the Authorization header in the [__samples__](../../)
