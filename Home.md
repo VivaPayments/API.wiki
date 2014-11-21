@@ -22,7 +22,7 @@ Your checkout process most probably involves a step where the customer needs to 
 a. The [__Redirect Checkout__](Redirect-Checkout) service is the most powerful integration method. It involves minimum technical effort from your side and offers the widest variety of payment options. Every new feature Viva Payments will ever release will foremost be available in the Redirect Checkout.<br />
 [__More Info__](Redirect-Checkout).
 
-b. [__Native/Simple Checkout__](Redirect-Checkout), on the other hand, offers a diminished set of payment options to the customer. Card payment is always included so that could be enough to suit your needs. There is a serious advantage over Redirect checkout: the customer never leaves your website/checkout flow. That can be a determining factor for your choice.<br />
+b. [__Native/Simple Checkout__](Native-Checkout), on the other hand, offers a diminished set of payment options to the customer. Card payment is always included so that could be enough to suit your needs. There is a serious advantage over Redirect checkout: the customer never leaves your website/checkout flow. That can be a determining factor for your choice.<br />
 [__More Info__](Native-Checkout).
 
 ##Mobile Checkout
