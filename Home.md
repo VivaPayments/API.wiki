@@ -27,7 +27,7 @@ b. [__Native/Simple Checkout__](Native-Checkout), on the other hand, offers a di
 
 ##Mobile Checkout
 
-It is a typical scenario for a mobile app to offer a checkout form with payment options. If this is the case with your app, Viva Payments offers a powerful set of API Calls that can help you build a payment form easily and securely. 
+It is a typical scenario for a mobile app to offer a checkout form with payment options. If this is the case with your app, Viva Payments offers a powerful set of API Calls that can help you build a payment form easily and securely. <br />
 The core idea is that you never get your hands on the sensitive card data of your customer. A simple and intuitive process of card tokenization allows you to perform payments without having to store sensitive data in your systems. You then use the generated token to execute the transaction.<br />
 [__More Info__](Mobile-API).
 
