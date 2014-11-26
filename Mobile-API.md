@@ -118,3 +118,6 @@ A successful Payment Execution call results in __a response 200__ along with an 
 }
 ```
 If the call is not successful, you will receive a different status response (e.g. 400, 403) along with a full description of the error as a ReasonPhrase.
+
+__Note__ Response status 200 indicates _only_ a successful call to Viva Payments' API. 
+To check the actual outcome of the transaction (whether the user's card was charged or not) you need to check property _ErrorCode_.
