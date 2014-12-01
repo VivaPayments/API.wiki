@@ -138,9 +138,10 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 
 | TypeId | Description |
 | ------------ | ----------------------------- |
-| 4 | Refund Card |
-| 7 | Void |
-| 13 | Refund Card from Claim |
+| 4 | Refund Card Transaction |
+| 7 | Void Card Transaction |
+| 13 | Refund Card Transaction from Claim |
+| 16 | Void Cash |
 
 ### Retry policy
 
@@ -163,3 +164,5 @@ To receive the Webhook Authorization Code, all you need to do is call (via GET) 
 ```
 with standard API authentication headers (Please refer to [Api Wiki](https://github.com/VivaPayments/API/wiki#authentication) and [Code Samples]( https://github.com/VivaPayments/API) for details on Api Authentication). This call will give you the above requested key which you can print to page as is.
 You can always disable a webhook (without deleting it), to temporarily stop receiving notifications.
+
+Detailed usage of webhooks is demonstrated in the [__samples__](https://github.com/VivaPayments/API/tree/master/Webhooks)
