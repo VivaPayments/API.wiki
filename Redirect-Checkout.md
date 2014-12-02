@@ -13,8 +13,6 @@ Upon the creation of the payment order, redirect the customer to the Viva checko
 
 where {OrderCode} is the payment order created in the previous step. Here the customer will see the checkout form where they can enter their name, card number and all other necessary information to complete the transaction.<br />
 
-Use the additional `displaycash=true` parameter, to display the **Cash** and **E-banking/Phone banking** payment options on this page. 
-
 Note: To simulate a successful payment on the demo environment, use the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2<br />
 
 ### 3. Confirmation of the Transaction
