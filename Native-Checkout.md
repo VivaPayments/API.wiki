@@ -13,7 +13,7 @@ Sign in to your merchant profile, navigate to _Settings_ > _API Access_ > _Gener
 Navigate to _Sales_ > _Payment Sources_ and add a new __Website/App source__. Select __Native/Simple Checkout__ for _Integration Method_ and fill in the required fields. Be aware that you can only select the HTTPS protocol for your Native Checkout pages. This means that a valid certificate for your website is required.
 
 __Note__
-Always remember to allow a few hours before using newly created/modified sources on the production environment. This is because every source has to be approved by our team according to security and compliance standards.
+Always remember to allow a few days before using newly created/modified sources on the production environment. This is because every source has to be approved by our team according to security and compliance standards.
 
 ### Step 3 - Build your custom payment form
 The following example is a typical payment form that you can easily build with an HTML editor:
