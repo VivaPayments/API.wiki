@@ -15,7 +15,7 @@ _Note: If no parameter is passed, the system assumes `el-GR`. The payment form i
 * **Phone** ( _string_ ): The cardholder's telephone number, in order to be filled in on the payment form.  
 
 * **MaxInstallments** ( _int_ ): The maximum number of installments that the cardholder can choose for this transaction. If this parameter is omitted, the cardholder will not see an option for selecting number of installments.  
-_Note: Acceptable values `1` to `48`_  
+_Note: Acceptable values `1` to `36`_  
 
 * **MerchantTrns** ( _string_ ):	This can either be an ID or a short description that helps you uniquely identify the transaction. For example, this can be your customer order reference number. 
 _Note: The maximum length of this parameter is limited to 50 characters_  
