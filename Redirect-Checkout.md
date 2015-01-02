@@ -23,4 +23,6 @@ Note that the redirection always happens at the 'Source' level. If you have defi
 The redirection uses the HTTP GET method and may append the following parameters to the URL:
 *  **s** (int64): The Payment Order unique 12 digit ID
 *  **t** (uuid): The Transaction ID (may not be returned for some failed transactions)
-* **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<br /><BR/>
+* **Lang** (string): The language of the destination page in ISO format (i.e. el-GR for Greek, en-US for English etc.)<BR /><BR/>
+
+__NOTE:__ It is highly recommended you always verify the status of a transaction and not blindly depend on whether your success or failure url is called. You can make a [GetTransactions](https://github.com/VivaPayments/API/wiki/GetTransactions) call to verify the status of an Order. To get notified for offline payment methods you can make use of the [Webhooks](https://github.com/VivaPayments/API/wiki/Webhooks) notification service.
