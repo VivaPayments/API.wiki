@@ -34,9 +34,7 @@ _Note 2_: Use value `65535` if you want your Payment Order to never expire.
 * **AllowRecurring** ( _boolean_ ): If this parameter is passed with value `true`, the payment form asks the cardholder to optionally accept recurring payments from the merchant. Default value is `false`.   
 _Note_: Cardholder's consent is required in order to be able to perform Recurring Payments.
 
-* **Tags** ( _string array_ ): You can add several tags to a transaction that will help in grouping and filtering from your merchant profile.  
-
-* **AllowTaxCard** ( _boolean_ ): A value of `false` will not display the TaxCard (Κάρτα Αποδείξεων) option to the cardholder. Default value is `false`.  
+* **Tags** ( _string array_ ): You can add several tags to a transaction that will help in grouping and filtering from your merchant profile.
 
 * **ActionUser** ( _string_ ): The username that initiated this action, used optionally for your own logging purposes.  
 
