@@ -114,7 +114,6 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         TransactionTypeId	Name			        Description
         0	                Capture			        A Capture event of a preAuthorized transaction
         1	                PreAuth			        Authorization hold
-        3	                UpdateTaxCard	        Tax Card receipt transaction
         4	                RefundCard		        Refund transaction
         5	                ChargeCard		        Card payment transaction*
         6	                Installments	        A card payment that will be done with installments
@@ -124,7 +123,6 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         16                  PaymentFromReseller     Cash Payments, through the Viva Payments Authorised Resellers Network
         18	                RefundInstallments      A Refunded installment
         19                  Clearance               Clearance of a transactions batch
-        22	                ReverseTaxCard	        Refund previous tax card transaction
         24                  BankTranfer             Bank Transfer command from the merchant's wallet to their IBAN
 
 
