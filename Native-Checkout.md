@@ -70,7 +70,7 @@ You can add additional fields for your own use, by omitting the __data-vp__ attr
 
 The select field _drpInstallments_ makes use of the Installments functionality that is described later on.
 
-### Step 4 - Add a reference to jQuery in the <head> section of your site
+### Step 4 - Add a reference to jQuery in the ```<head>``` section of your site
 Native Checkout process makes use of a few very basic jQuery commands and so almost any jQuery version is compatible. It is highly recommended though, to always use the latest stable available version, which maximizes browser and platform compatibility.
 
 ```html
