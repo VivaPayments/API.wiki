@@ -2,7 +2,7 @@
 
 Native Checkout allows you to create a custom payment form, so that your customers never leave your page for making a card payment. This process is fully PCI-DSS compliant, as sensitive card data never reach your server.
 
-__Note__ Native Checkout, only allows you to accept card payments from a customer. You are therefore missing out on the Cash, Pay@Home and VivaWallet alternatives. To give additional payment options to your customers, we recommend using the ‘Redirect’ method instead.
+__Note__ Native Checkout, only allows you to accept card payments from a customer. You are therefore missing out on the Cash, Pay@Home and VivaWallet alternatives. To give additional payment options to your customers, we recommend using the ‘[Redirect](Redirect-Checkout)’ method instead.
 
 This little tutorial will help you understand how Native Checkout works, and guide you through the process of creating your own forms and making successful card charges.
 
