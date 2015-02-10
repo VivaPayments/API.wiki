@@ -19,7 +19,7 @@ Always remember to allow a few days before using newly created/modified sources 
 The following example is a typical payment form that you can easily build with an HTML editor:
 
 ```html
-<form action="" method="POST" id="vivaPayments-payment-form">
+<form action="" method="POST" id="payment-form">
 	<div class="form-row">
 	<label>
 		<span>Cardholder Name</span>
@@ -59,7 +59,7 @@ The following example is a typical payment form that you can easily build with a
 
 	<input type="hidden" name="OrderId" value="146228" /> <!--Custom Field-->
 	<input type="hidden" name="hidToken" /> <!--Hidden Field to hold the Generated Token-->
-	<input type="submit" id="submit" value="Submit Payment" />
+	<input type="button" id="submit" value="Submit Payment" />
 </form>
 ```
 
