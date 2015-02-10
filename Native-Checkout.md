@@ -58,7 +58,7 @@ The following example is a typical payment form that you can easily build with a
 	</div>
 
 	<input type="hidden" name="OrderId" value="146228" /> <!--Custom Field-->
-	<input type="hidden" name="hidToken" /> <!--Hidden Field to hold the Generated Token-->
+	<input type="hidden" id="hidToken" name="hidToken" /> <!--Hidden Field to hold the Generated Token-->
 	<input type="button" id="submit" value="Submit Payment" />
 </form>
 ```
