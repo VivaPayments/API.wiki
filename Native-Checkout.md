@@ -81,7 +81,7 @@ __Note__
 Avoid referencing directly jQuery from an online third-party source. It is a bad practice, security wise, and may yield complicated and unpredicted problems in the future. It is always best to download the latest stable minified jQuery version and host it in your site.
 If you do choose to use an online reference, make sure it is securely hosted (over https not http) or else your client’s browser will fire security alerts.
 
-### Step 5 - Add a reference to the Native Checkout script in the <head> section of your site
+### Step 5 - Add a reference to the Native Checkout script in the ```<head>``` section of your site
 ```html
 <script type="text/javascript" src="https://www.vivapayments.com/web/checkout/js"></script>
 ```
