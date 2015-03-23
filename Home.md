@@ -23,7 +23,8 @@ a. The [__Redirect Checkout__](Redirect-Checkout) service is the most powerful i
 [__More Info__](Redirect-Checkout).
 
 b. [__Native/Simple Checkout__](Native-Checkout), on the other hand, offers a diminished set of payment options to the customer. Card payment is always included so that could be enough to suit your needs. There is a serious advantage over Redirect checkout: the customer never leaves your website/checkout flow. That can be a determining factor for your choice.<br />
-[__More Info__](Native-Checkout).
+[__More Info__](Native-Checkout)<br />
+[__More Info__](Simple-Checkout)
 
 ##Mobile Checkout
 
