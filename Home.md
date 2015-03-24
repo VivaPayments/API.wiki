@@ -38,7 +38,7 @@ The core idea is that you never get your hands on the sensitive card data of you
 No matter what your platform may be or which integration method you choose, you may need to perform some additional operations concerning transactions. Examples for such operations are Verifying the successful execution of a payment, Cancellation of an Order or Transaction etc.<br />
 Viva Payments offers some API calls to assist you with these operations:<br />
 > GET [/api/transactions/{id}](wiki/GetTransactions) - Get all details for a specific transaction, or for all transactions of a given date.  
-> DELETE [/api/Orders/{id}](wiki/CancelOrder) - Cancel a previously created order.  
+> DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel a previously created order.  
 > POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring payment, or capture an authorised transaction  
 > DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
 
