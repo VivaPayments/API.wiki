@@ -1,7 +1,6 @@
-#Integrating "Pay with Viva Wallet"
 Viva Wallet provides your users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
 <br />
-## STEP 1: DISPLAYING THE ‘PAY WITH VIVA WALLET’ BUTTON
+## STEP 1: Display the button
 
 Adding the following `<script>` tag inside your `<form>`, instantly renders our ‘Pay with Viva Wallet’ button.  
 
@@ -64,7 +63,7 @@ __Optional__
 <br />
 
 
-## STEP 2: MAKING THE CHARGE
+## STEP 2: Make the charge
 Having the token on your server, you can now proceed with actually charging your customer. This can be achieved by making a single API call to ‘/api/transactions/simple’ as described in the C# example below.<br />
 Note that `a token can only be used once`. Making a subsequent charge requires a new token.
 
