@@ -1,4 +1,4 @@
-#Using Simple Checkout
+#Integrating "Pay with Viva Wallet"
 Viva Wallet provides your users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
 <br />
 ## STEP 1: DISPLAYING THE ‘PAY WITH VIVA WALLET’ BUTTON
