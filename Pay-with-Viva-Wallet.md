@@ -62,8 +62,7 @@ __Optional__
 </table>
 	 
 <br />
-A typical ‘Pay with Viva Wallet’ pop-up window is displayed below:<br /><br /> 
-![image](https://cloud.githubusercontent.com/assets/2462587/6775838/a58ea5ac-d13f-11e4-8af0-8786840c0ffa.png)
+
 
 ## STEP 2: MAKING THE CHARGE
 Having the token on your server, you can now proceed with actually charging your customer. This can be achieved by making a single API call to ‘/api/transactions/simple’ as described in the C# example below.<br />
@@ -100,16 +99,3 @@ public async Task<TransactionResult> ChargeAsync(string merchantId,
 ```
 
 That was it! If the call above succeeds, without throwing an error, your customer was successfully charged.<br />
-
-
-## Other functions supported via the API
-No matter what your platform may be or which integration method you choose, you may need to perform some additional operations concerning transactions. Examples for such operations are Verifying the successful execution of a payment, Cancellation of an Order or Transaction etc.<br />
-Viva Payments offers some API calls to assist you with these operations:<br />
-> GET [/api/transactions/{id}](wiki/GetTransactions) - Get all details for a specific transaction, or for all transactions of a given date.  
-> DELETE [/api/Orders/{id}](wiki/CancelOrder) - Cancel a previously created order.  
-> POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring payment, or capture an authorised transaction  
-> DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.
-
-## Webhooks
-Viva Payments also supports Webhooks, a simple and powerful solution that allows you to receive notifications each time a specific event takes place.<br />
-You can find more about Viva Payments’ Webhooks [here](Webhooks)
