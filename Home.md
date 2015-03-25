@@ -26,7 +26,7 @@ b. [__Native Checkout__](Native-Checkout), on the other hand, offers a diminishe
 [__More Info__](Native-Checkout)<br />
 
 b. [__Simple Checkout__](Simple-Checkout) is another possible integration method. Similarly to Native checkout, the client never leaves your website, but integration is much simpler. A simple script tag displays a button that opens a modal window with the whole payment process. Client can login and pay with card or Viva Wallet. Integration consists only of a simple two step process.<br />
-[__More Info__](Simple-Checkout)
+[__More Info__](Pay-with-Viva-Wallet)
 
 ##Mobile Checkout
 
