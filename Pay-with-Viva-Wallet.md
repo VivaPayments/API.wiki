@@ -65,7 +65,7 @@ __Optional__
 
 ## STEP 2: Make the charge
 Having the token on your server, you can now proceed with actually charging your customer. This can be achieved by making a single API call to ‘/api/transactions/simple’ as described in the C# example below.<br />
-Note that `a token can only be used once`. Making a subsequent charge requires a new token.
+Note that __a token can only be used once__. Making a subsequent charge requires a new token.
 
 ```c#
 public class TransactionResult
