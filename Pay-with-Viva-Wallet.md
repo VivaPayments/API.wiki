@@ -49,7 +49,7 @@ __Highly recommended__
 <tr><td>Option</td><td>Description</td>
 <tr><td>data-vp-description</td><td>A friendly description for your customer to see.</td></tr>
 <tr><td>data-vp-merchantref</td><td>This is a reference ID that will later help you easily identify the payment. It can be your purchase order code or something similar.</td></tr>
-<tr><td>data-vp-lang</td><td>The culture/language in which the interface is displayed to the user. Default value ‘el-GR’ for Greek. Also available ‘en-US’ for US English.</td></tr>
+<tr><td>data-vp-lang</td><td>The culture/language in which the interface is displayed to the user. Default value ‘el’ for Greek. Also available ‘en’ for US English.</td></tr>
 </table>	
 	
 __Optional__
