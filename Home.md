@@ -25,7 +25,7 @@ a. The [__Redirect Checkout__](Redirect-Checkout) service is the most powerful i
 b. [__Native Checkout__](Native-Checkout), on the other hand, offers a diminished set of payment options to the customer. Card payment is always included so that could be enough to suit your needs. There is a serious advantage over Redirect checkout: the customer never leaves your website/checkout flow. That can be a determining factor for your choice.<br />
 [__More Info__](Native-Checkout)<br />
 
-b. [__Simple Checkout__](Simple-Checkout) is another possible integration method. Similarly to Native checkout, the client never leaves your website, but integration is much simpler. A simple script tag displays a button that opens a modal window with the whole payment process. Client can login and pay with card or Viva Wallet. Integration consists only of a simple two step process.<br />
+b. [__Simple Checkout__](Simple-Checkout) is another possible integration method. Similarly to Native checkout, the client never leaves your website, but integration is much simpler. A simple tag displays a button that opens a modal window with the whole payment process. Client can login and pay with card or Viva Wallet. Integration consists only of a simple two step process.<br />
 [__More Info__](Pay-with-Viva-Wallet)
 
 ##Mobile Checkout
