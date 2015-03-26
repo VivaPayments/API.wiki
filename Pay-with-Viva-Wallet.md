@@ -48,7 +48,7 @@ __Highly recommended__
 <tr><td>Option</td><td>Description</td>
 <tr><td>data-vp-description</td><td>A friendly description for your customer to see.</td></tr>
 <tr><td>data-vp-merchantref</td><td>This is a reference ID that will later help you easily identify the payment. It can be your purchase order code or something similar.</td></tr>
-<tr><td>data-vp-culture</td><td>The culture/language in which the interface is displayed to the user. Default value ‘el-GR’ for Greek. Also available ‘en-US’ for US English.</td></tr>
+<tr><td>data-vp-lang</td><td>The culture/language in which the interface is displayed to the user. Default value ‘el-GR’ for Greek. Also available ‘en-US’ for US English.</td></tr>
 </table>	
 	
 __Optional__
@@ -58,6 +58,7 @@ __Optional__
 <tr><td>data-vp-customerfirstname</td><td>Your customer’s first name. If provided, it will be already filled in where appropriate.</td></tr>
 <tr><td>data-vp-customeremail</td><td>Your customer’s e-mail address. If provided, it will be already filled in where appropriate.</td></tr>
 <tr><td>data-vp-currency</td><td>Only available to merchants that support multiple currencies	The currency of the amount (3 digit ISO code). The default is 978 (for EUR).</td></tr>
+<tr><td>data-vp-baseurl</td><td>The target environment (demo/production). Use the value <i>http://demo.vivapayments.com</i> for testing. If omitted, production environment is assumed</td></tr>
 </table>
 	 
 <br />
