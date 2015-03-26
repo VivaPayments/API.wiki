@@ -15,6 +15,7 @@ When a user clicks the button and completes payment, we will submit your form wi
 <form id="myform" action="/checkout " method="post">
 <button type="button"
 data-vp-publickey="ujYKFkdV15qW9xFn0BDIuiqCHnejspL5GLnxr4QK484="
+data-vp-lang="el"
 data-vp-amount="1000"
 data-vp-description="My product">
 </button>
