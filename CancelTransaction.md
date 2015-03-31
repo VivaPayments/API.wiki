@@ -14,7 +14,7 @@ _Note: If you want to create a payment for 100,37 €, you need to pass the valu
 
 
 ### Sample Request
-`/api/transactions/101f4704-8464-42cc-ba9a-5399d142b9b8?amount=100`
+> DELETE `/api/transactions/101f4704-8464-42cc-ba9a-5399d142b9b8?amount=100`
 
 ## Response Information
 
