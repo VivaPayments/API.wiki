@@ -3,12 +3,13 @@ Cancelling a standing Payment Order is is pretty straightforward. You will need 
 Note that a customer with a valid Payment Order Code can still make a payment using the DIAS channels (e-banking, ATM, Bank branch) even if the order has been cancelled.
 
 ## Request Information  
+
 ### Parameters   
 
 * **OrderCode** ( _int64_ ): A valid 12 digit Payment Order code.  
 
 ### Sample Request
-`/api/orders/175936509216`
+> DELETE `/api/orders/175936509216`
 
 ## Response Information
 ### Sample Response
