@@ -17,7 +17,7 @@ _Note: Acceptable values `1` to `48`_
 * **TaxCardNumber** ( _string_ ): This Optional parameter is the 10 digit unique Tax Card (Κάρτα Αποδείξεων) number of the cardholder.
 
 ### Sample Request
-`/api/transactions/252b950e-27f2-4300-ada1-4dedd7c17904`
+> POST `/api/transactions/252b950e-27f2-4300-ada1-4dedd7c17904`
 
 _Note: This is the ID of the original payment. You should use the same ID for every subsequent recurring transaction._  
 
