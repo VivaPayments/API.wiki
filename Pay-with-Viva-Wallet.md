@@ -15,6 +15,7 @@ When a user clicks the button and completes payment, we will submit your form wi
 <form id="myform" action="/checkout " method="post">
 <button type="button"
 data-vp-publickey="ujYKFkdV15qW9xFn0BDIuiqCHnejspL5GLnxr4QK484="
+data-vp-baseurl="https://demo.vivapayments.com"
 data-vp-lang="el"
 data-vp-amount="1000"
 data-vp-description="My product">
@@ -66,7 +67,7 @@ __Optional__
 
 
 ## STEP 2: Make the charge
-Having the token on your server, you can now proceed with actually charging your customer. This can be achieved by making a single API call to ‘/api/transactions/simple’ as described in the C# example below.<br />
+Having the token on your server, you can now proceed with actually charging your customer. This can be achieved by making a single API call to ‘/api/transactions’ as described in the C# example below.<br />
 Note that __a token can only be used once__. Making a subsequent charge requires a new token.
 
 ```c#
