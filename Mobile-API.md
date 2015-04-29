@@ -95,7 +95,7 @@ The call is a simple POST operation to action
 
 The following parameters are required:<br />
 a. __Authorization__. Passed via Header. The standard authentication header consisting of your MerchantId and Api Key. [More info](https://github.com/VivaPayments/API/wiki#authentication)<br />
-b. __Transaction Parameters__. Passed in Body. You can define Token, SourceCode and optionally Installments<br />
+b. __Transaction Parameters__. Passed in Body. You can define OrderCode, Token, SourceCode and optionally Installments<br />
 ```
 {
   "OrderCode" : 605372972607,
