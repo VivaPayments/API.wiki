@@ -30,24 +30,24 @@ The following example is a typical payment form that you can easily build with a
 	<div class="form-row">
 	<label>
 		<span>Card Number</span>
-		<input type="text" size="20" name=”txtCardNumber” autocomplete="off" data-vp="cardnumber"/>
+		<input type="text" size="20" name="txtCardNumber" autocomplete="off" data-vp="cardnumber"/>
 	</label>
 	</div>
 
 	<div class="form-row">
 	<label>
 		<span>CVV</span>
-		<input type="text" name=”txtCVV” size="4" autocomplete="off" data-vp="cvv"/>
+		<input type="text" name="txtCVV" size="4" autocomplete="off" data-vp="cvv"/>
 	</label>
 	</div>
 
 	<div class="form-row">
 	<label>
 		<span>Expiration (MM/YYYY)</span>
-		<input type="text" size="2" name=”txtMonth” autocomplete="off" data-vp="month"/>
+		<input type="text" size="2" name="txtMonth" autocomplete="off" data-vp="month"/>
 	</label>
 	<span> / </span>
-	<input type="text" size="4" name=”txtYear” autocomplete="off" data-vp="year"/>
+	<input type="text" size="4" name="txtYear" autocomplete="off" data-vp="year"/>
 	</div>
 
 	<div class="form-row">
