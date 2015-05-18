@@ -4,8 +4,8 @@ The following guide will walk you through the necessary steps:
 ### 1. Creation of the Payment Order
 A Payment Order is created every time you want to tell Viva, that you require a certain amount of money from one of your customers. Think of it as a utility bill. You give Viva an order to issue a bill on your behalf. The bill is then sent to your customer and they have to pay a specific amount within a given period of time. Each Payment Order has a unique 12 digit ID also referred to as the __Payment Code__.
 <BR/>
-> POST [/api/orders](wiki/CreateOrder) - Create a Payment Order.  
-> DELETE [/api/orders/{id}](wiki/CancelOrder) - Cancel an existing Payment Order.  
+> POST [/api/orders](CreateOrder) - Create a Payment Order.  
+> DELETE [/api/orders/{id}](CancelOrder) - Cancel an existing Payment Order.  
 
 ### 2. Completion of the Payment Details (Redirection)
 Upon the creation of the payment order, redirect the customer to the Viva checkout page:<br />
