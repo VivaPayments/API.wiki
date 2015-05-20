@@ -141,6 +141,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 | ------------ | ----------------------------- |
 | 4 | Refund Card Transaction |
 | 7 | Void Card Transaction |
+| 11 | Wallet Refund Transaction |
 | 13 | Refund Card Transaction from Claim |
 | 16 | Void Cash |
 
