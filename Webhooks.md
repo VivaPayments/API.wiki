@@ -91,6 +91,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 | 0 | Capture from Preauth |
 | 5 | Charge Card |
 | 6 | Charge Card w. Installments |
+| 9 | Wallet Charge |
 | 15 | Dias Payment |
 | 16 | Cash Payment  |
 
