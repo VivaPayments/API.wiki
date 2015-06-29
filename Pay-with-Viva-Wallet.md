@@ -12,7 +12,7 @@ When a user clicks the button and completes payment, we will submit your form wi
 
 <script src="https://code.jquery.com/jquery-1.11.2.min.js"></script>
 <script src="https://demo.vivapayments.com/web/checkout/js"></script>
-<form id="myform" action="/checkout " method="post">
+<form id="myform" action="/checkout" method="post">
 <button type="button"
 data-vp-publickey="aBon7Oqqme4i/d6kPz3ICnIm/KEFXnavmpAGMR+dtK0="
 data-vp-baseurl="https://demo.vivapayments.com"
