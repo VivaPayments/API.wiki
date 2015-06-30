@@ -11,7 +11,7 @@ This API call enables you to update certain information of a standing Payment Or
 
 * **Amount** ( _int64_ ): The new amount of the Order in cents
 * **IsCanceled** ( _bool_ ): Changes the canceled state of the Order
-* **DisablePaidState** ( _bool_ ): Allows the Order to accept multiple payments (false) or not (true)
+* **DisablePaidState** ( _bool_ ): Allows the Order to accept multiple payments (true) or not (false)
 * **ExpirationDate** ( _date_ ): Alters the Expiration Date of the Order
 
 ### Sample Request
