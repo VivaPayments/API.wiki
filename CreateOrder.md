@@ -10,7 +10,7 @@ __Parameters__
 * **Amount** ( _int64_ ): The amount requested in cents (amount in euros x 100). The amount must always be greater than 30 cents (which is the minimum amount you can charge with Viva Payments).  
 _Note: If you want to create a payment for 100,37 €, you need to pass the value 10037_  
 
-Several **[Optional Parameters](https://github.com/VivaPayments/API/wiki/Orders:-Optional-Parameters)** are also supported.  
+Several **[Optional Parameters](Optional-Parameters)** are also supported.  
 
 ## Response Information
 
