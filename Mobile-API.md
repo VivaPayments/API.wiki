@@ -16,7 +16,7 @@ To create an Order through the Mobile API you need to POST required info to acti
 
 The following parameters are needed:<br />
 a. __Authorization__. Passed via Header. The standard authentication header consisting of your MerchantId and Api Key. [More info](https://github.com/VivaPayments/API/wiki#authentication)<br />
-b. __Order Parameters__. Passed in Body. You can define _Amount_ and _Sourcecode_ along with all the optional parameters documented in detail [here](https://github.com/VivaPayments/API/wiki/Optional-Parameters)<br />
+b. __Order Parameters__. Passed in Body. You can define _Amount_ and _Sourcecode_ along with all the optional parameters documented in detail [here](https://github.com/VivaPayments/API/wiki/Orders:-Optional-Parameters)<br />
 ```
 {
   "Amount": 100,
