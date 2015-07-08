@@ -315,7 +315,7 @@ The above sample receives the token along with all the clear text fields posted 
 An order is created and a call to charge the card (given the token) takes place.
 The __StatusId__ returned from the charge call is documented in the __GetTransactions__ section of the Wiki (https://github.com/VivaPayments/API/wiki/GetTransactions)
 
-__Note__ If you have created the OrderCode in a previous step of your checkout process, you can skip the __[CreateOrder](https://github.com/VivaPayments/API/wiki/CreateOrder)__ call.
+__Note__ If you have created the OrderCode in a previous step of your checkout process, you can skip the __[CreateOrder](https://github.com/VivaPayments/API/wiki/Orders:-CreateOrder)__ call.
 
 
 You can view/clone the full working sample c# project [here](https://github.com/VivaPayments/API).
