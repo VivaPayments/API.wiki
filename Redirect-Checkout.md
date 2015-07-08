@@ -18,7 +18,7 @@ Note: To simulate a successful payment on the demo environment, use the card num
 ### 3. Confirmation of the Transaction
 Upon completion of the checkout form, the customer is redirected back to your website. The redirection URLs are defined in your vivapayments.com account under the Sources section.
 
-Note that the redirection always happens at the 'Source' level. If you have defined multiple sources on your profile, you need to use the [optional parameter 'SourceCode'](https://github.com/VivaPayments/API/wiki/Optional-Parameters) when creating the order, so that the system selects the appropriate redirection url.
+Note that the redirection always happens at the 'Source' level. If you have defined multiple sources on your profile, you need to use the [optional parameter 'SourceCode'](https://github.com/VivaPayments/API/wiki/Orders:-Optional-Parameters) when creating the order, so that the system selects the appropriate redirection url.
 
 The redirection uses the HTTP GET method and may append the following parameters to the URL:
 *  **s** (int64): The Payment Order unique 12 digit ID
