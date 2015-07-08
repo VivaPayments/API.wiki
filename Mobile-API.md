@@ -7,7 +7,7 @@ A card payment via Viva Payments' Mobile API consists of the following steps
 
 
 ##Creation of the Payment Order
-Every payment execution requires a valid 12-digit OrderCode created beforehand. It is a simple __POST__ API Call where you issue a bill for a specific amount. [More info](https://github.com/VivaPayments/API/wiki/CreateOrder)
+Every payment execution requires a valid 12-digit OrderCode created beforehand. It is a simple __POST__ API Call where you issue a bill for a specific amount. [More info](CreateOrder)
 
 To create an Order through the Mobile API you need to POST required info to action
 
@@ -16,7 +16,7 @@ To create an Order through the Mobile API you need to POST required info to acti
 
 The following parameters are needed:<br />
 a. __Authorization__. Passed via Header. The standard authentication header consisting of your MerchantId and Api Key. [More info](https://github.com/VivaPayments/API/wiki#authentication)<br />
-b. __Order Parameters__. Passed in Body. You can define _Amount_ and _Sourcecode_ along with all the optional parameters documented in detail [here](https://github.com/VivaPayments/API/wiki/Orders:-Optional-Parameters)<br />
+b. __Order Parameters__. Passed in Body. You can define _Amount_ and _Sourcecode_ along with all the optional parameters documented in detail [here](Optional-Parameters)<br />
 ```
 {
   "Amount": 100,
