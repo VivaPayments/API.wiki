@@ -1,4 +1,4 @@
-DirectDebits is a powerful feature, which allows you to gain access to another merchant's wallet and transfer funds to yours.
+DirectDebits is a powerful feature, which allows you to gain access to another merchant's or client's wallet and transfer funds to yours.
 
 __CreateDebitToken__ API Method allows you to generate a token you can then give to a merchant, to gain access to his wallet. The target merchant, by using the WebSelfCare environment, needs to explicitly allow the access to one of his wallets.<br />
 <br />
