@@ -12,8 +12,6 @@ __Parameters__
 
 * **MerchantTrns** ( _string_ ): This can either be an ID or a short description that helps you uniquely identify the request. _Note: The maximum length of this parameter is limited to 50 characters_
 
-Several **[Optional Parameters](Optional-Parameters)** are also supported.  
-
 ## Response Information
 
 * **DebitTokenId** ( _int64_ ): The Token you need to give to the merchant whose wallet you want access to. 
