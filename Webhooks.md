@@ -38,6 +38,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 * **ResellerSourceCode** ( _string_ ): the SourceCode of the source of the Reseller (if any) that received the payment
 * **SourceCode** ( _string_ ): the SourceCode of the Merchant used for the transaction
 * **StatusId** ( _string_ ): the status of the transaction
+* **TargetPersonId** ( _uuid_ ): the target logged-in user of the transaction (e.g. for wallet payments, this is the wallet owner id)
 * **TotalCommission** ( _decimal_ ): the signed total commission of the transaction
 * **TotalFee** ( _decimal_ ): the signed fees that apply to the transaction (e.g. if paid through reseller network)
 * **TotalInstallments** ( _byte_ ): the total installments of the transaction
