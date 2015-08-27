@@ -14,8 +14,6 @@ _Note: If you want to create a payment for 100,37 €, you need to pass the valu
 * **Installments** ( _int32_ ): This Optional parameter defines the number of installmens for the payment.
 _Note: Acceptable values `1` to `48`_  
 
-* **TaxCardNumber** ( _string_ ): This Optional parameter is the 10 digit unique Tax Card (Κάρτα Αποδείξεων) number of the cardholder.
-
 ### Sample Request
 > POST `/api/transactions/252b950e-27f2-4300-ada1-4dedd7c17904`
 
