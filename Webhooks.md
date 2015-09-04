@@ -18,7 +18,7 @@ To receive Webhook notifications, all you need to do is create a publicly availa
 
 **TransactionEventData** has the following documented properties 
 
-* **Amount** ( _decimal_ ): the signed amount of the transaction
+* **Amount** ( _decimal_ ): the signed amount of the transaction. Represents the total funds paid by the customer and includes _TotalFee_
 * **CardNumber** ( _string_ ): the card number used (applicable for card related transaction types)
 * **CardTypeId** ( _byte_ ): Possible values 0(Visa), 1(Mastercard), 2(Diners), 3(Amex), 4(Invalid), 5(Uknown), 6(Maestro), 7(Discover), 8(JCB)
 * **CompanyName** ( _string_ ): the company name of the Merchant
