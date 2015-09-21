@@ -1,4 +1,4 @@
-Cancelling a standing Payment Order is is pretty straightforward. You will need your MerchantId, Password and a valid 12 digit Payment Order Code.  
+Cancelling a standing Payment Order is pretty straightforward. You will need your MerchantId, Password and a valid 12 digit Payment Order Code.  
 
 Note that a customer with a valid Payment Order Code can still make a payment using the DIAS channels (e-banking, ATM, Bank branch) even if the order has been cancelled.
 
