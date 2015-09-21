@@ -5,6 +5,9 @@ Gettransactions allows you to obtain:
 * A list of all transactions that occurred on a given day.   
 
 ## Request Information  
+### Action
+> POST `/api/transactions/{id}`
+ 
 ### Parameters  
 
 * **date** ( _date_ ): A given day for which all transactions will be returned  
