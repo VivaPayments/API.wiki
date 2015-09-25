@@ -1,4 +1,4 @@
-Every payment in the Viva platform, requires the existence of a valid **Payment Order**. A Payment Order is represented by a unique 12 digit number.   
+Every payment in the Viva platform, requires the existence of a valid **Payment Order**. A Payment Order is represented by a unique digit number.   
 
 ## Request Information
 
