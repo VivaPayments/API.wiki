@@ -95,7 +95,7 @@ The {id} segment is optional
   "TimeStamp": "2012-12-24T15:21:44.3263755+02:00"
 }</pre>
 
-
+<a name="statuses"></a>
 The result of the transaction is identified by the **StatusId** parameter. It can have one of the following values:  
 
         E  - The transaction was not completed because of an error
