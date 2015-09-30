@@ -6,14 +6,21 @@ __Note:__ You need to specifically be granted access to this API call, so please
 <tr><td>Function Name</td><td>BalanceTransfer</td></tr>
 <tr><td>Method</td><td>HTTP POST</td></tr>
 <tr><td>Authentication</td><td>HTTP Authentication<br />(username = MerchantId and password = API key) </td></tr>
-<tr><td>URL</td><td>https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong></td></tr>
-<tr><td>Demo URL</td><td>https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong></td></tr>
+<tr><td>URL</td><td>https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong> 
+or<br />
+https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetWalletId=<strong>{TargetWalletId}</strong>
+</td></tr>
+<tr><td>Demo URL</td><td>https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong>
+or<br />
+https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetWalletId=<strong>{TargetWalletId}</strong>
+</td></tr>
 </table>
 
 <table>
 <tr><th>Parameter</th><th>Description</th><th>Type</th><th>Mandatory</th></tr>
 <tr><td>WalletId</td><td>The WalletId the money originate from</td><td>Long</td><td>Yes</td></tr>
 <tr><td>TargetPersonId</td><td>The PersonId the money are targeted to</td><td>Guid</td><td>Yes</td></tr>
+<tr><td>TargetWalletId</td><td>(Optionally instead of TargetPersonId) The WalletId the money are targeted to</td><td>Guid</td><td>Yes</td></tr>
 <tr><td>Amount</td><td>The amount, in cents, to be transfered</td><td>Long</td><td>Yes</td></tr>
 <tr><td>Description</td><td>A string denoting the reason of transfer. Appears on target person's wallet statement</td><td>String</td><td>No</td></tr>
 </table>
