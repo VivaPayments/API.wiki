@@ -8,11 +8,11 @@ __Note:__ You need to specifically be granted access to this API call, so please
 <tr><td>Authentication</td><td>HTTP Authentication<br />(username = MerchantId and password = API key) </td></tr>
 <tr><td>URL</td><td>https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong> 
 or<br />
-https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetWalletId=<strong>{TargetWalletId}</strong>
+https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer/<strong>{TargetWalletId}</strong>
 </td></tr>
 <tr><td>Demo URL</td><td>https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong>
 or<br />
-https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetWalletId=<strong>{TargetWalletId}</strong>
+https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer/<strong>{TargetWalletId}</strong>
 </td></tr>
 </table>
 
