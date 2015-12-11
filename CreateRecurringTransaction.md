@@ -22,7 +22,6 @@ _Note: This is the ID of the original payment. You should use the same ID for ev
 
 <pre>{
   "Installments": 0,
-  "TaxCardNumber": "0200555505",
   "Amount": 500,
   "MerchantTrns": "Your Reference",
   "CustomerTrns": "Description for the customer receipt",
