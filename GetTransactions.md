@@ -14,7 +14,7 @@ Gettransactions allows you to obtain:
 
 * **clearancedate** ( _date_ ): If we want to get all transactions that were cleared on a specific date  
 
-* **ordercode** ( _int64_ ): A valid 12 digit Payment Order code  
+* **ordercode** ( _int64_ ): A valid 12/16 digit Payment Order code  
 
 The {id} segment is optional
 
