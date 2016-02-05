@@ -6,7 +6,7 @@ Gettransactions allows you to obtain:
 
 ## Request Information  
 ### Action
-> POST `/api/transactions/{id}`
+> GET `/api/transactions/{id}`
  
 ### Parameters  
 
