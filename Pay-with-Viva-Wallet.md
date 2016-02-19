@@ -59,7 +59,7 @@ __Optional__
 <tr><td>data-vp-customersurname</td><td>Your customer’s surname. If provided, it will be already filled in where appropriate.</td></tr>
 <tr><td>data-vp-customerfirstname</td><td>Your customer’s first name. If provided, it will be already filled in where appropriate.</td></tr>
 <tr><td>data-vp-customeremail</td><td>Your customer’s e-mail address. If provided, it will be already filled in where appropriate.</td></tr>
-<tr><td>data-vp-currency</td><td>Only available to merchants that support multiple currencies	The currency of the amount (3 digit ISO code). The default is 978 (for EUR).</td></tr>
+<tr><td>data-vp-currency<br/>(Not supported yet)</td><td>Only available to merchants that support multiple currencies	The currency of the amount (3 digit ISO code). The default is 978 (for EUR).</td></tr>
 <tr><td>data-vp-baseurl</td><td>The target environment (demo/production). Use the value <i>http://demo.vivapayments.com</i> for testing. If omitted, production environment is assumed</td></tr>
 </table>
 	 
