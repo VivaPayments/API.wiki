@@ -8,11 +8,11 @@ This API call allows you to make a new payment by either commiting an already au
 ### Parameters  
 
 
-* **Amount** ( _int64_ ): The amount requested in cents (amount in euros x 100). For capturing athorized transactions, it should not exceed the amount entered in the original PreAuth.
+* **Amount** ( _int64_ ): The amount requested in cents (amount in euros x 100). For capturing authorized transactions, it should not exceed the amount entered in the original PreAuth.
 _Note: If you want to create a payment for 100,37 €, you need to pass the value 10037_  
 
-* **Installments** ( _int32_ ): This Optional parameter defines the number of installmens for the payment.
-_Note: Acceptable values `1` to `48`_  
+* **Installments** ( _int32_ ): This Optional parameter defines the number of installments for the payment.
+_Note: Acceptable values `1` to `36`_  
 
 ### Sample Request
 > POST `/api/transactions/252b950e-27f2-4300-ada1-4dedd7c17904`
