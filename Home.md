@@ -55,4 +55,4 @@ Example code for integrating Viva Payments with your e-commerce site can be foun
 
 ## Help & Support
 
-Feel free to browse our knowledge base or post your questions to our online community for developers [__here__](https://support.vivawallet.com/hc/en-us)
+Feel free to post your questions to our online community for developers [__here__](/VivaPayments/API/issues)
