@@ -128,7 +128,6 @@ The transaction type is identified by the **TransactionTypeId** parameter and it
         16                  PaymentFromReseller     Cash Payments, through the Viva Payments Authorised Resellers Network
         18	                RefundInstallments      A Refunded installment
         19                  Clearance               Clearance of a transactions batch
-        24                  BankTranfer             Bank Transfer command from the merchant's wallet to their IBAN
 
 
 \* Note that a "Payment with Installments", is always shown as a group, comprising of one initial `Type 6` transaction (the initial command) and several `Type 5` transactions (the installments), one for every subsequent month. The initial (`Type 6`) transaction, indicates the total number of monthly installments using the "Installments" parameter. Every installment (`Type 5`), will always have the "ParentId" of the initial (`Type 6`) transaction and the parameters "TotalInstallments" and "CurrentInstallment" set accordingly.
