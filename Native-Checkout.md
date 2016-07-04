@@ -23,7 +23,7 @@ The following example is a typical payment form that you can easily build with a
 	<div class="form-row">
 	<label>
 		<span>Cardholder Name</span>
-		<input type="text" size="20" name=”txtCardHolder” autocomplete="off" data-vp="cardholder"/>
+		<input type="text" size="20" name="txtCardHolder" autocomplete="off" data-vp="cardholder"/>
 	</label>
 	</div>
 
