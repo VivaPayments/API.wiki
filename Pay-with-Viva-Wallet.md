@@ -56,6 +56,7 @@ __Highly recommended__
 __Optional__
 <table>
 <tr><td>Option</td><td>Description</td>
+<tr><td>data-vp-sourcecode</td><td>Your SourceCode. If ommitted, 'Default' SourceCode is used</td></tr>
 <tr><td>data-vp-customersurname</td><td>Your customer’s surname. If provided, it will be already filled in where appropriate.</td></tr>
 <tr><td>data-vp-customerfirstname</td><td>Your customer’s first name. If provided, it will be already filled in where appropriate.</td></tr>
 <tr><td>data-vp-customeremail</td><td>Your customer’s e-mail address. If provided, it will be already filled in where appropriate.</td></tr>
