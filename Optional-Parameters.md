@@ -24,6 +24,7 @@ _Note: The maximum length of this parameter is limited to 50 characters_
 _Note: The maximum length of this parameter is limited to 255 characters_  
 
 * **SourceCode** ( _string_ ): Sources can be created and managed from the merchant's profile. A source is used for grouping and filtering transactions (ie a merchant may have more than one websites, or different product categories).  
+_Note 1_: SourceCode is case-sensitive.
 
 * **PaymentTimeOut** ( _int32_ ): By default, the life span of every Payment Order is `300` seconds (5 minutes). This is the time given to the cardholder to complete an online payment. If the cardholder does not complete the payment within the given time frame, the Payment Order is automatically cancelled. By using this parameter, you can define a different life span for your Payment Order.  
 _Note 1_: Value is in seconds and can be either smaller or greater than 300 secs.  
