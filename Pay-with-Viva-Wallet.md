@@ -41,7 +41,7 @@ __Required__
 
 <table>
 <tr><td>Option</td><td>Description</td>
-<tr><td>data-vp-publickey</td><td>Your (demo or live) public key, available in your merchant profile. Please note that this is your publishable key, not the ‘API key’ you use for making server side calls to the Viva Payments API.</td></tr>
+<tr><td>data-vp-publickey</td><td>Your (demo or live) public key, available in your merchant profile. Please note that this is your publishable key, not the ‘API key’ you use for making server side calls to the Viva Payments API.<br /> You will find your public key on Settings>API Access of your merchant profile, once you enable 'Enable Native/Pay with Viva Wallet checkout'</td></tr>
 <tr><td>data-vp-amount</td><td>The amount in you wish to charge. Note that the amount here is entered in cents (ie to charge your customer 20,00 Euros you should enter the value “2000”)</td>
 </table>	
 
