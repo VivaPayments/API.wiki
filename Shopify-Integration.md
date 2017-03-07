@@ -13,7 +13,7 @@ You will be given back a **MerchantId** and a **StoreToken**. Please keep these 
 ### Adding Viva Wallet to Shopify
 Once you have been given your store token, follow these steps to complete the integration:
 
-1. Log in your store with administrative rights
+1. Log in to your store with administrative rights
 2. From the main menu select _Settings_ > _Payments_
 3. Remove any other payment gateway that handle card payments. Shopify does not allow multiple card payment providers (you may leave Paypal on if you wish)
 4. In your current browser window, enter the following url and hit Enter:
