@@ -15,7 +15,7 @@ Once you have been given your store token, follow these steps to complete the in
 
 1. Log in your store with administrative rights
 2. From the main menu select _Settings_ > _Payments_
-3. Remove any other payment gateway that handles card payments. Shopify does not allow multiple card payment providers (you may leave Paypal on if you wish)
+3. Remove any other payment gateway that handle card payments. Shopify does not allow multiple card payment providers (you may leave Paypal on if you wish)
 4. In your current browser window, enter the following url and hit Enter:
 http://www.shopify.com/admin/authorize_gateway/1041324
 5. In the new page, click on "_Add payment gateway_"
