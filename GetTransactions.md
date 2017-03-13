@@ -10,6 +10,8 @@ Gettransactions allows you to obtain:
  
 ### Parameters  
 
+* **id** ( _guid_ ): The id of a specific transaction
+
 * **date** ( _date_ ): A given day for which all transactions will be returned  
 
 * **clearancedate** ( _date_ ): If we want to get all transactions that were cleared on a specific date  
