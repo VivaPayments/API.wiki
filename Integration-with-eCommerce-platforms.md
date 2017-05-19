@@ -11,7 +11,8 @@ These plugins cover the following platforms/versions:
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/joomla/joomdonation_eshop/os_viva">Joomdonation EShop</a><br/>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/joomla/joomshopping_viva">JoomShopping</a><br/>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/k2store/k2store-viva-payment">K2Store</a><br/>
-<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/maghellaspay">Magento</a><br/>
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/maghellaspay">Magento 1.x</a><br/>
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magento21_vivawallet/Ced/VivaPayments">Magento 2.1</a><br/>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.4">OpenCart 1.4</a><br/>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.5">OpenCart 1.5</a><br/>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%202.0%20-%202.1%20-%202.2">OpenCart 2 / 2.3</a><br/>
