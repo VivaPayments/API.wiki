@@ -28,7 +28,7 @@ These plugins cover the following platforms/versions:
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/zencart/zenhellaspay">Zen Cart</a><br/>
 <a href="https://github.com/VivaPayments/API/wiki/Shopify-Integration">Shopify</a><br/>
 <p/>
-Disclaimer:
+<strong>Disclaimer:</strong><br/>
 Code in the current site is provided as is. Viva Payments is not responsible for any potentially harmful use. Therefore, beyond the desired functionality under the related <a href="https://www.vivawallet.com/el-gr/business-terms" target="_blank">terms of use</a>, the merchant's software/system engineers (or any other party involved) are responsible for the safe use of code for developing software as well as for safeguarding the systems that host this software, by making use of international best practices & standards such as:
 •	<a href="https://www.owasp.org/index.php/Guide_Table_of_Contents" target="_blank">OWASP Guide</a> & <a href="https://www.owasp.org/index.php/OWASP_Secure_Coding_Practices_-_Quick_Reference_Guide" target="_blank">OWASP Secure Coding Practices</a> (from <a href="https://www.owasp.org/" target="_blank">OWASP</a>)
 •	<a href="https://www.securecoding.cert.org/confluence/display/seccode/SEI+CERT+Coding+Standards" target="_blank">SEI CERT Coding Standards</a> (from <a href="https://www.cert.org/" target="_blank">CERT</a>)
