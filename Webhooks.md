@@ -168,4 +168,9 @@ To receive the Webhook Authorization Code, all you need to do is call (via GET) 
 with standard API authentication headers (Please refer to [Api Wiki](https://github.com/VivaPayments/API/wiki#authentication) and [Code Samples]( https://github.com/VivaPayments/API) for details on Api Authentication). This call will give you the above requested key which you can print to page as is.
 You can always disable a webhook (without deleting it), to temporarily stop receiving notifications.
 
+**_Note_**: In case you need to setup IP restriction, webhooks are sent from the following IPs:
+* 13.80.70.181
+* 13.80.71.223
+* 13.79.28.70
+
 Detailed usage of webhooks is demonstrated in the [__samples__](https://github.com/VivaPayments/API/tree/master/Webhooks) section
