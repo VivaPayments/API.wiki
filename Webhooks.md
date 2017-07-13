@@ -169,8 +169,19 @@ with standard API authentication headers (Please refer to [Api Wiki](https://git
 You can always disable a webhook (without deleting it), to temporarily stop receiving notifications.
 
 **_Note_**: In case you need to setup IP restriction, webhooks are sent from the following IPs:
+
+Production:<br>
 * 13.80.70.181
 * 13.80.71.223
 * 13.79.28.70
+
+Demo:<br>
+* 94.70.170.65
+* 94.70.174.36
+* 94.70.255.73
+* 94.70.248.18
+* 62.38.158.36
+* 194.219.230.78
+* 83.235.24.226
 
 Detailed usage of webhooks is demonstrated in the [__samples__](https://github.com/VivaPayments/API/tree/master/Webhooks) section
