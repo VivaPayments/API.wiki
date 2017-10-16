@@ -45,7 +45,7 @@ Viva Payments offers some API calls to assist you with these operations:<br />
 
 ## Authentication
 
-To successfully authenticate Viva Payments' API calls please refer to [__this guide__](API Authentication)
+To successfully authenticate Viva Payments' API calls please refer to [__this guide__](https://github.com/VivaPayments/API/wiki/API-Authentication)
 
 
 ## Example code
