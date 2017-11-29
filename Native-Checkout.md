@@ -106,7 +106,7 @@ The following example is a typical payment form that you can easily build with a
 
 ### Input Fields
 
-The "name" attribute of the  is used to remove all the sensitive card details (__number__, __expiration month__, __expiration year__ and __CVV__) before the submission of the form, limiting your PCI Scope.
+The "name" attribute of the HTML element is used to remove all the sensitive card details (__number__, __expiration month__, __expiration year__ and __CVV__) before the submission of the form, limiting your PCI Scope.
 
 By doing this, we ensure that no sensitive cardholder data is processed or stored by the merchant, removing completely the need for complex PCI-DSS Compliance implementation on your part.  
 
