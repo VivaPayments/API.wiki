@@ -378,7 +378,7 @@ Card data is encrypted on the browser using industry best practices for protecti
 
 ### 3-D Secure
 
-If you wish to implement 3-D Secure support for an embedded form or just know more about the protocol please read our introduction and implementation guide.
+If you wish to implement 3-D Secure support for Native Checkout Flow or just know more about the protocol please read our introduction and implementation guide.
 
 ### Browser support
 
