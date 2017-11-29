@@ -368,6 +368,14 @@ You can view/clone the full working sample C# project [here](https://github.com/
 
 ## Miscellaneous
 
+## Security
+
+The payments facilitated by our infrastructure are transmitted and processed using client-side encryption at all communications. Additionally we use PCI PTS & FIPS 140-2 level 3 certified payment hardware security modules (HSMs), to perform key, card & PIN related cryptographic operations for the processing & storage of the cardholder data.
+
+## Tokenization - PCI-DSS Level 1 Compliant
+
+Card data is encrypted on the browser using industry best practices for protecting the user, relying on session isolation and TLS v1.2 cryptography - which in turn ensures unique keys per session with proof from replay attacks & man-in-the-middle attacks in the communications. The card tokenization process involves encryption of cardholder data under HSM-encrypted keys and association with unique-index reference to the card and authenticated API for the decryption
+
 ## 3-D Secure
 
 If you wish to implement 3-D Secure support for an embedded form or just know more about the protocol please read our introduction and implementation guide.
