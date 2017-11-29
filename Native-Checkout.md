@@ -12,7 +12,7 @@ The Native Checkout Flow only works over HTTPS. Before starting, make sure your 
 ***
 
 
-### Obtain Public Key / Enable Native Checkout from your Merchant Account
+### Obtain Public Key and Enable Native Checkout from your Merchant Account
 0. [Sign up for a merchant account (it's free and instant)](https://members.vivawallet.com/en-us/signup) if you don't already have one.
 1. Sign in to your merchant account.
 2. Navigate to _**Settings -> API Access**_. 
@@ -365,6 +365,10 @@ __Note__ If you have created the OrderCode in a previous step of your checkout p
 
 
 You can view/clone the full working sample C# project [here](https://github.com/VivaPayments/API).
+
+
+***
+
 
 ## Miscellaneous
 
