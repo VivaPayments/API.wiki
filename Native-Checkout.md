@@ -15,8 +15,8 @@ The Native Checkout Flow only works over HTTPS. Before starting, make sure your 
 ### Obtain Public Key / Enable Native Checkout from your Merchant Account
 0. [Sign up for a merchant account (it's free and instant)](https://members.vivawallet.com/en-us/signup) if you don't already have one.
 1. Sign in to your merchant account.
-2. Navigate to Settings -> API Access. 
-3. Tick the _Enable Native/Pay with Viva Wallet Checkout_ checkbox to generate your Public Key
+2. Navigate to _**Settings -> API Access**_. 
+3. Tick the _**Enable Native/Pay with Viva Wallet Checkout**_ checkbox to generate your Public Key
 
 
 
