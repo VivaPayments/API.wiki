@@ -37,6 +37,8 @@ The Native Checkout Flow only works over HTTPS. Before starting, make sure your 
 
 3. Select the _**Native/Pay with Viva Wallet Checkout**_ radio button
 4. Choose the _**Wallet**_ to which you'd like the payments completed in this Native Checkout Flow to be transferred. 
+5. Fill in the **Domain Name** where your Native Checkout Flow will live, without the protocol. i.e. use domain.com, not http://domain.com
+6. Give your Payment Source a name so you can recognize it in your reports.
 
 
 
@@ -110,7 +112,7 @@ By doing this, we ensure that no sensitive cardholder data is processed or store
 
 If you omit any of the above mentioned fields, the Native Checkout process will NOT complete and you will receive an error. 
 
-The 'data-vp' attribute instructs Viva Payments to securely transmit card data to our servers and return a special single-use token, which you can use for completing the payment.
+The 'data-vp' attribute instructs Viva Payments to encrypt and securely transmit card data to our servers and return a special single-use token, which you can use for completing the payment.
 
 Make sure to omit the __data-vp__ attribute for your custom fields. The field _orderId_ in the example above demonstrates this use.
 
