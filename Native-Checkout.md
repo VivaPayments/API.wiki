@@ -376,7 +376,7 @@ You can view/clone the full working sample C# project [here](https://github.com/
 
 ### Security
 
-The payments facilitated by our infrastructure are transmitted and processed using client-side encryption at all communications. Additionally we use PCI PTS & FIPS 140-2 level 3 certified payment hardware security modules (HSMs), to perform key, card & PIN related cryptographic operations for the processing & storage of the cardholder data.
+The payments facilitated by our infrastructure are transmitted and processed using client-side encryption at all communications. Additionally we use [PCI-PTS](https://www.pcisecuritystandards.org/assessors_and_solutions/pin_transaction_devices) & [FIPS 140-2 level 3](https://csrc.nist.gov/Projects/Cryptographic-Module-Validation-Program/Validated-Modules) certified payment hardware security modules (HSMs), to perform key, card & PIN related cryptographic operations for the processing & storage of the cardholder data.
 
 ### Tokenization - PCI-DSS Level 1 Compliant
 
