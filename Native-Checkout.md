@@ -1,21 +1,60 @@
-# Using Native Checkout 
+## Your branding, our security.
 
-Native Checkout allows you to create a custom payment form, so that your customers never leave your page for making a card payment. This process is fully PCI-DSS compliant, as sensitive card data never reach your server.
 
-__Note__ Native Checkout, only allows you to accept card payments from a customer. You are therefore missing out on the Cash, Pay@Home and VivaWallet alternatives. To give additional payment options to your customers, we recommend using the ‘[Redirect](Redirect-Checkout)’ method instead.
+Create a custom payment form with Native Checkout, so that your customers never leave your page in their checkout flow. This implementation fully limits your PCI-DSS scope, since sensitive data, such as card details, never reach your server.
 
-This little tutorial will help you understand how Native Checkout works, and guide you through the process of creating your own forms and making successful card charges.
+Read the step-by-step guide below to build your first Native Checkout flow.
 
-### Step 1 – Configure your profile for Native Checkout
-Sign in to your merchant profile, navigate to _Settings_ > _API Access_ > _General_ and enable __Native/Simple Checkout__. A public key will be assigned to your account, which will be used later on.
+## Prerequisites 
+The Native Checkout Flow only works over HTTPS. Before starting, make sure your website has an active and valid SSL certificate.
 
-### Step 2 - Add a secure source to use with Native Checkout service
-Navigate to _Sales_ > _Payment Sources_ and add a new __Website/App source__. Select __Native/Simple Checkout__ for _Integration Method_ and fill in the required fields. Be aware that you can only select the HTTPS protocol for your Native Checkout pages. This means that a valid certificate for your website is required.
 
-__Note__
-Always remember to allow a few days before using newly created/modified sources on the production environment. This is because every source has to be approved by our team according to security and compliance standards.
+***
 
-### Step 3 - Build your custom payment form
+
+### Obtain Public Key / Enable Native Checkout from your Merchant Account
+0. [Sign up for a merchant account (it's free and instant)](https://members.vivawallet.com/en-us/signup) if you don't already have one.
+1. Sign in to your merchant account.
+2. Navigate to Settings -> API Access. 
+3. Tick the _Enable Native/Pay with Viva Wallet Checkout_ checkbox to generate your Public Key
+
+
+
+![dashboard_api_access_screenshot](http://i67.tinypic.com/25s4rja.png)
+
+
+***
+
+
+### Create a Payment Source to Use with your Native Checkout Flow
+
+1. Navigate to _**Accept Payments -> Payment Sources**_ and 
+2. Click to _**Create a New Website/App**_
+
+
+![create_payment_source](http://i63.tinypic.com/2hekcya.jpg)
+
+
+3. Select the _**Native/Pay with Viva Wallet Checkout**_ radio button
+4. Choose the _**Wallet**_ to which you'd like the payments completed in this Native Checkout Flow to be transferred. 
+
+
+
+![create_payment_source2](http://i68.tinypic.com/293dro5.jpg)
+
+
+
+> You can edit the linked Wallet to a Payment Source later. 
+
+>Creating or modifying a Payment Source will change its status to pending, requiring approval from our team, in order to ensure the Payment Source meets our Security and Compliance standards.
+
+Having trouble getting your Payment Source approved? [Read more.](https://support.vivawallet.com/hc/en-us/articles/200782842-Can-I-integrate-the-Viva-API-to-multiple-e-shops-that-belong-to-the-same-company-) 
+
+
+***
+
+
+## Build your custom payment form
 The following example is a typical payment form that you can easily build with an HTML editor:
 
 ```html
@@ -63,30 +102,39 @@ The following example is a typical payment form that you can easily build with a
 </form>
 ```
 
-“Name” attribute for Input fields representing sensitive card data (__number__, __expiration month__, __expiration year__ and __CVV__) are removed before form submission. This is important because it prevents sensitive information from reaching your server when the form is submitted. By doing this, we ensure that no sensitive cardholder data is processed or stored by the merchant, hence no need for complex PCI compliance implementation from your part.  
-If you omit any of the above mentioned fields, the Native Checkout process will NOT complete and you will receive an error. Notice that these fields, have a special ‘data-vp’ attribute. This instructs Viva Payments to securely transmit card data to our servers and return a special single-use token, which you can use for completing the payment.
+### Input Fields
 
-You can add additional fields for your own use, by omitting the __data-vp__ attribute. The field _orderId_ demonstrates this use in the sample above.
+The "name" attribute of the  is used to remove all the sensitive card details (__number__, __expiration month__, __expiration year__ and __CVV__) before the submission of the form, limiting your PCI Scope.
+
+By doing this, we ensure that no sensitive cardholder data is processed or stored by the merchant, removing completely the need for complex PCI-DSS Compliance implementation on your part.  
+
+If you omit any of the above mentioned fields, the Native Checkout process will NOT complete and you will receive an error. 
+
+The 'data-vp' attribute instructs Viva Payments to securely transmit card data to our servers and return a special single-use token, which you can use for completing the payment.
+
+Make sure to omit the __data-vp__ attribute for your custom fields. The field _orderId_ in the example above demonstrates this use.
 
 The select field _drpInstallments_ makes use of the Installments functionality that is described later on.
 
-### Step 4 - Add a reference to jQuery in the ```<head>``` section of your site
-Native Checkout process makes use of a few very basic jQuery commands and so almost any jQuery version is compatible. It is highly recommended though, to always use the latest stable available version, which maximizes browser and platform compatibility.
+### Include jQuery in the ```<head>``` section of your website
 
 ```html
 <script type="text/javascript" src="/scripts/jQuery/jquery-latest.min.js"></script>
 ```
 
-__Note__
-Avoid referencing directly jQuery from an online third-party source. It is a bad practice, security wise, and may yield complicated and unpredicted problems in the future. It is always best to download the latest stable minified jQuery version and host it in your site.
-If you do choose to use an online reference, make sure it is securely hosted (over https not http) or else your client’s browser will fire security alerts.
+> It is highly recommended to always use the latest stable available version of jQuery, which maximizes browser and platform compatibility.
 
-### Step 5 - Add a reference to the Native Checkout script in the ```<head>``` section of your site
+
+> Avoid referencing directly jQuery from an online third-party source. It is a bad practice, security wise, and may yield complicated and unpredicted problems in the future. It is always best to download the latest stable minified jQuery version and host it in your site.
+
+> If you do choose to use an online reference, make sure it is securely hosted (over https not http) or else your client’s browser will fire security alerts.
+
+### Include the Native Checkout script in the ```<head>``` section of your website
 ```html
 <script type="text/javascript" src="https://www.vivapayments.com/web/checkout/js"></script>
 ```
 
-### Step 6 - Initialize the process by calling the cards.setup() method once the document is fully loaded (e.g. on $(document).ready())
+### Initialize the process by calling the cards.setup() method once the document is fully loaded (e.g. on $(document).ready())
 
 ```html
 <script type="text/javascript">
@@ -119,9 +167,7 @@ $(document).ready(function (){
 </script>
 ```
 
-__Notes__
-
-Use the public key you get from step 1 to fill in the __publicKey__ property.
+Use the [Public Key you got here](https://github.com/VivaPayments/API/wiki/Native-Checkout/_edit#obtain-public-key--enable-native-checkout-from-your-merchant-account) and set it as __publicKey__ property in your HTML.
 Use the __baseURL__ property (optional) to target either demo or production environment. If omitted, production environment is assumed.
 
 Native Checkout fires two events:
@@ -130,7 +176,7 @@ Native Checkout fires two events:
 
 •	Installments check event (optional, your handler is set in property __installmentsHandler__), which fires each time a user types his credit card and a check for supported installments is carried out. Response contains the maximum allowed installments for the user’s card. The example above uses the MaxInstallments property to set the values of a dropdown _drpInstallments_. 
 
-### Step 7 – Add a button to your form that requests a token
+### Add a button to your form that requests a token
 The button should not submit the form, but call the requestToken() method instead.  
 You can handle the form submission in the __cardTokenHandler__ as shown in Step 6.
 
@@ -138,7 +184,7 @@ You can handle the form submission in the __cardTokenHandler__ as shown in Step 
 <input type="button" id="submit" value="Submit" onclick="VivaPayments.cards.requestToken();" />
 ```
 
-### Step 8 – Call the API to securely process the payment
+### Call the API to securely process the payment
 By now, you should have received the form server side, with the generated token along with all the additional clear text fields you added to the form. All you need to do now is call Viva Payments’ API to create an Order and charge the card by passing the token, amount and a secure approved source (created in step 2). If you choose to enable installments, you can pass the user selected installments count to the charge card. A guide and samples are available in section #2 (Server Side).
 
 ### Full Sample
@@ -318,4 +364,26 @@ The __StatusId__ returned from the charge call is documented in the __GetTransac
 __Note__ If you have created the OrderCode in a previous step of your checkout process, you can skip the __[CreateOrder](https://github.com/VivaPayments/API/wiki/Orders:-CreateOrder)__ call.
 
 
-You can view/clone the full working sample c# project [here](https://github.com/VivaPayments/API).
+You can view/clone the full working sample C# project [here](https://github.com/VivaPayments/API).
+
+## Miscellaneous
+
+## 3-D Secure
+
+If you wish to implement 3-D Secure support for an embedded form or just know more about the protocol please read our introduction and implementation guide.
+
+## Browser support
+
+The SDK uses XMLHttpRequest and CORS which is supported by all modern browsers.
+
+The current SDK has been tested successfully with:
+
+* Firefox 35+
+* Chrome 31+
+* Chrome for Android 41+
+* Opera 27+
+* Safari 6.1+ (incl. iPhone 4S with iOS 6)
+* IE 10+ (incl. Windows Phone)
+It probably works just fine on much older versions of Chrome, Firefox and Opera even though we have not tested that.
+
+If you have issues with an environment or need specific support for a browser, please just open an issue and we will have a look.
