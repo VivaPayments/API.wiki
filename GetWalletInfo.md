@@ -1,14 +1,14 @@
 GetWalletInfo gives info about a merchant's wallets, including their available and current balances.
 
 
-##Request Information
+## Request Information
 
 > GET /api/Wallets
 
 <br />
 __Authentication__: Standard API Authentication is used. [__More info__](API-Authentication)
 
-##Response Information
+## Response Information
 
 Response is an array of Wallets, with the following properties
 
@@ -19,7 +19,7 @@ Response is an array of Wallets, with the following properties
 * __FriendlyName__ ( string ): The friendly name assigned
 * __CurrencyCode__ ( int ): The 3 digit ISO formatted Currency Code corresponding to the wallet's currency
 
-##Sample Request
+## Sample Request
 
 > GET /api/Wallets
 
