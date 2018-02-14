@@ -29,7 +29,7 @@ b. [__Native Checkout__](Native-Checkout), on the other hand, offers a diminishe
 c. [__Pay with Viva Wallet__](/VivaPayments/API/wiki/Pay-with-Viva-Wallet) is another possible integration method. Similarly to Native checkout, the client never leaves your website, but integration is much simpler. A simple tag displays a button that opens a modal window with the whole payment process. Client can login and pay with card or Viva Wallet. Integration consists only of a simple two step process.<br />
 [__More Info__](/VivaPayments/API/wiki/Pay-with-Viva-Wallet)
 
-d. For integration with popular e-commerce platforms, click [here](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms)
+d. For integration with popular e-commerce platforms, click [__here__](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms)
 
 ## Mobile Checkout
 
