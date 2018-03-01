@@ -1,4 +1,4 @@
-GetWalletInfo gives info about a merchant's wallets, including their available and current balances.
+GetWalletInfo gives info about merchant's wallets, including their available and current balances.
 
 
 ## Request Information
