@@ -11,7 +11,7 @@ If you have an ecommerce website or a mobile app you can integrate with Viva Pay
 2. Mobile Checkout<br />
 
 Lets first get familiarized with the work environments. 
-* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. A successful transaction can be simulated (in the demo environment only), with the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a mobile phone number.
+* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. A successful transaction can be simulated (in the demo environment only), with the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a mobile phone number. <i>Minimum transaction amount is <strong>0.30 EUR</strong></i>
 
 * https://www.vivapayments.com - The live environment is where actual transactions are executed. <br />
 
