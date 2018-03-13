@@ -143,7 +143,7 @@ The select field _drpInstallments_ makes use of the Installments functionality t
 $(document).ready(function (){
        VivaPayments.cards.setup({
         	publicKey: 'ujYKFkdV15qW9xFn0BDIuiqCHnejspL5GLnxr4QK484=',
-        	baseURL: 'http://demo.vivapayments.com',
+        	baseURL: 'https://demo.vivapayments.com',
         	cardTokenHandler: function (response) {
             		if (!response.Error) {
             			$('#hidToken').val(response.Token);
@@ -202,7 +202,7 @@ The server-side part of your checkout page, should receive the above fields and 
 <head runat="server">
     <title></title>
     <script type="text/javascript" src="Scripts/jquery-1.7.1.min.js"></script>
-    <script type="text/javascript" src="http://demo.vivapayments.com/web/checkout/js"></script>
+    <script type="text/javascript" src="https://demo.vivapayments.com/web/checkout/js"></script>
 </head>
 <body>
     <form id="paymentform" runat="server">
@@ -273,7 +273,7 @@ public partial class _Default : System.Web.UI.Page
 {
     private Guid _MerchantId = new Guid("90DDA476-CF7C-4CFD-A9CB-23DFE11F131E");
     private string _ApiKey = "XXXXXX";
-    private string _BaseApiUrl = "http://demo.vivapayments.com";
+    private string _BaseApiUrl = "https://demo.vivapayments.com";
     private string _PaymentsUrl = "/api/transactions";
     private string _PaymentsCreateOrderUrl = "/api/orders";
 
