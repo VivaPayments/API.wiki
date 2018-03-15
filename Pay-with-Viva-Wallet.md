@@ -1,38 +1,70 @@
-Viva Wallet provides your users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
-<br />
+Pay With Viva Wallet provides your users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
+
+### Key features: 
+
+1. **Ease of integration**: little code is required to start accepting payments
+2. **Mobile first design**: checkout page is responsive and adapts well to all screen sizes.
+3. **No redirection**: Users never have to leave your site. Checkout page is rendered within your
+own web page.
+4. **Security**: User's input is protected with the use of an ```<iframe>```. Host window scripts have no access
+to the checkout's internals and all card holder data is encrypted with industry standard techniques.
+5. **User friendly**: checkout uses smooth animations for communicating errors to the user. Try pressing
+'Pay' button with empty credit card fields ;)
+6. **Pay with Credit card or Viva Wallet**: Users can choose between paying with their Wallet's balance or
+with their credit card.  
+
 ## STEP 1: Display the button
 
-Adding the following `<script>` tag inside your `<form>`, instantly renders our ‘Pay with Viva Wallet’ button.  
+'Pay With Viva Wallet' only dependency is jQuery. Open up a code editor and copy-paste
+the code below to see the button rendered instantly, or edit it [directly on JsBin](https://jsbin.com/figaxul/edit?html,output).  
 
 ![image](https://cloud.githubusercontent.com/assets/2462587/6775811/6878b810-d13f-11e4-8e8f-6ae28b44aabb.png)
 
-When a user clicks the button and completes payment, we will submit your form with a __vivaWalletToken__ along with any other `<input>` tags in your form.
-
 ```html
+<html>
+    <head>
+        <title>Pay with Viva Wallet</title>
+    </head>
+    <body>
+      <form id="myform" action="/checkout" method="post">
+        <button type="button"
+          data-vp-publickey="LZmm8E8FLUJmRMPQFAssIV3mkzsrgQ3wbDIp7XcsZno="
+          data-vp-baseurl="https://demo.vivapayments.com"
+          data-vp-lang="en"
+          data-vp-amount="1000"
+          data-vp-description="My product">
+        </button>
+      </form>
 
-<script src="https://code.jquery.com/jquery-1.11.2.min.js"></script>
-<script src="https://demo.vivapayments.com/web/checkout/js"></script>
-<form id="myform" action="/checkout" method="post">
-<button type="button"
-data-vp-publickey="aBon7Oqqme4i/d6kPz3ICnIm/KEFXnavmpAGMR+dtK0="
-data-vp-baseurl="https://demo.vivapayments.com"
-data-vp-lang="el"
-data-vp-amount="1000"
-data-vp-description="My product">
-</button>
-</form>
-
+      <script src="https://code.jquery.com/jquery-1.11.2.min.js"></script>
+      <script src="https://demo.vivapayments.com/web/checkout/js"></script>
+    </body>
+</html>
 ```
 
-The code above __does not create charges__ – it only creates a token. The token has to be used for making the actual charge on your server.<br />
-<br />
-	
+When a user clicks the button the checkout form will be rendered into their browser with no redirection
+occuring. The user may
+select between **two payment methods** : pay using his/her **Viva Wallet** or pay with **credit card** (included stored credit cards).  
+
+>Depending on the payment method selected and whether the merchant is enrolled in the Viva Payments
+>Cardholder Authentication Service (3DSecure), the user may be redirected to his/her bank's page to 
+>authenticate (e.g. enter a password, or a SMS code).  
+
+After the user selects the payment method and fills in the necessary fields, ```paymentForm```
+is submitted to the url defined in the ```action``` attribute along with ```vivaWalletToken```, a hidden ```<input>``` field. 
+
+The code above __does not create charges__ – it only creates a *charge token*.  
+A **charge token** is an encrypted string containing data related to the payment and can only be 
+decrypted by us when the actual transaction is applied to the user's credit card.
+```vivaWalletToken``` is a charge token too. 
+
 ### Received Parameters
-These parameters will be submitted to your form’s action endpoint, along with any other `<input>` fields in the form once the process is complete.
+```vivaWalletToken``` will be submitted to your form's action endpoint along with any other `<input>` fields included
+in the form.
 
 <table>
 <tr><td>Parameter</td><td>Description</td>
-<tr><td>vivaWalletToken	</td><td>The value of the token you have to use in order to charge your customer.</td>
+<tr><td>vivaWalletToken	</td><td>The charge token that will be used to charge your customer</td>
 </tr>
 </table>
 	
@@ -41,50 +73,56 @@ __Required__
 
 <table>
 <tr><td>Option</td><td>Description</td>
-<tr><td>data-vp-publickey</td><td>Your (demo or live) public key, available in your merchant profile. Please note that this is your publishable key, not the ‘API key’ you use for making server side calls to the Viva Payments API.<br /> You will find your public key on Settings>API Access of your merchant profile, once you enable 'Enable Native/Pay with Viva Wallet checkout'</td></tr>
-<tr><td>data-vp-amount</td><td>The amount in you wish to charge. Note that the amount here is entered in cents (ie to charge your customer 20,00 Euros you should enter the value “2000”)</td>
+<tr><td>data-vp-publickey</td><td>Your (demo or live) public key, available to your merchant profile. Please note that this is your publishable key, not the ‘API key’ you use for making server side calls to the Viva Payments API.<br /> You will find your public key on Settings>API Access of your merchant profile, once you enable 'Enable Native/Pay with Viva Wallet checkout'</td></tr>
+<tr><td>data-vp-amount</td><td>The amount you wish to charge. The amount is entered in the currency's
+minor unit of measurement (ie cents for euros. to charge your customer 20,00 Euros you should enter the value “2000”)</td>
 </table>	
 
 __Highly recommended__
 <table>
 <tr><td>Option</td><td>Description</td>
-<tr><td>data-vp-description</td><td>A friendly description for your customer to see.</td></tr>
-<tr><td>data-vp-merchantref</td><td>This is a reference ID that will later help you easily identify the payment. It can be your purchase order code or something similar.</td></tr>
-<tr><td>data-vp-lang</td><td>The culture/language in which the interface is displayed to the user. Default value ‘el’ for Greek. Also available ‘en’ for US English.</td></tr>
+<tr><td>data-vp-description</td><td>A description of the payment, visible to your customer.</td></tr>
+<tr><td>data-vp-merchantref</td><td>A reference ID that will later help you easily identify the payment (e.g. a unique order code generated by your system</td></tr>
+<tr><td>data-vp-lang</td><td>The language in which the interface is displayed. Supported languages: 'el'-Greek, 'en'-English, 'ro'-Romanian</td></tr>
 </table>	
 	
 __Optional__
 <table>
 <tr><td>Option</td><td>Description</td>
-<tr><td>data-vp-sourcecode</td><td>Your SourceCode. If ommitted, 'Default' SourceCode is used</td></tr>
-<tr><td>data-vp-customersurname</td><td>Your customer’s surname. If provided, it will be already filled in where appropriate.</td></tr>
-<tr><td>data-vp-customerfirstname</td><td>Your customer’s first name. If provided, it will be already filled in where appropriate.</td></tr>
-<tr><td>data-vp-customeremail</td><td>Your customer’s e-mail address. If provided, it will be already filled in where appropriate.</td></tr>
-<tr><td>data-vp-currency<br/>(Not supported yet)</td><td>Only available to merchants that support multiple currencies	The currency of the amount (3 digit ISO code). The default is 978 (for EUR).</td></tr>
-<tr><td>data-vp-baseurl</td><td>The target environment (demo/production). Use the value <i>http://demo.vivapayments.com</i> for testing. If omitted, production environment is assumed</td></tr>
+<tr><td>data-vp-sourcecode</td><td>Your SourceCode. If ommitted, 'Default' SourceCode is used. 
+For Sources with logos attached to them, checkout, will render the logo in the header area. </td></tr>
+<tr><td>data-vp-customersurname</td><td>Card holder's surname. Fills in the related form field</td></tr>
+<tr><td>data-vp-customerfirstname</td><td>Card holder's first name. Fills in the related form field</td></tr>
+<tr><td>data-vp-customeremail</td><td>Card holder's e-mail address. Fills in the related form field</td></tr>
+<tr><td>data-vp-baseurl</td><td>The target environment (demo/production). Use <i>https://demo.vivapayments.com</i> for development. If no value is set, Production environment is assumed.</td></tr>
+<tr><td>data-vp-disablewallet</td><td>(true/false) Disables Wallet payment method</td></tr>
+<tr><td>data-vp-expandcard</td><td>(true/false) Expands credit card payment method area upon display</td></tr>
+<tr><td>data-vp-preauth</td><td>(true/false) Reserve money from a credit card. Capture it later on and
+within a merchant specific timeframe (usually 20 days)</td></tr>
+<tr><td>data-vp-walletonly</td><td>(true/false) Disable credit card payment</td></tr>
 </table>
 	 
 <br />
 
-
 ## STEP 2: Make the charge
-Having the token on your server, you can now proceed with actually charging your customer. This can be achieved by making a single API call to ‘/api/transactions’ as described in the C# example below.<br />
-Note that __a token can only be used once__. Making a subsequent charge requires a new token.
+Having the charge token submitted to your server, enables you to proceed with applying the actual transaction
+to your customer's account/credit card. This can be achieved with a single HTTP POST request to ‘/api/transactions’ as shown below.<br />
+
+> __a token can only be used once__. Subsequent charges require new tokens
 
 ```c#
 public class TransactionResult
 {
     public int ErrorCode { get; set; }
-    public string ErrorText { get; set; }
     public decimal Amount { get; set; }
+    public string ErrorText { get; set; }
     public Guid TransactionId { get; set; }
 }
 
-public async Task<TransactionResult> ChargeAsync(string merchantId,
-    string apiKey, string vivaWalletToken)
+public async Task<TransactionResult> ChargeAsync(string vivaWalletToken)
 {
-    var cl = new RestClient("http://demo.vivapayments.com/api/") {
-        Authenticator = new HttpBasicAuthenticator(merchantId, apiKey)
+    var cl = new RestClient("https://demo.vivapayments.com/api/") {
+        Authenticator = new HttpBasicAuthenticator("your_merchant_id", "your_api_key")
     };
     var request = new RestRequest("transactions", Method.POST) {
         RequestFormat = DataFormat.Json
@@ -98,7 +136,9 @@ public async Task<TransactionResult> ChargeAsync(string merchantId,
         response.StatusCode == System.Net.HttpStatusCode.OK ? response.Data : null;
 }
 
-
 ```
 
-That was it! If the call above succeeds, without throwing an error, your customer was successfully charged.<br />
+That was it! If the call above succeeds, your customer was successfully charged.  
+You can retrieve information about the transaction by making an HTTP call to
+[GetTransactions API endpoint](https://github.com/VivaPayments/API/wiki/GetTransactions) using
+the ```TransactionId``` received from the previous HTTP call or with the use of [Webhooks](https://github.com/VivaPayments/API/wiki/Webhooks).
