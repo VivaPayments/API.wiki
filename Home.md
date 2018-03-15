@@ -1,41 +1,134 @@
 ![Viva](https://www.vivapayments.com/Content/img/logo.svg)
+# Welcome to the Viva Payments Digital API and eCommerce Integrations
 
-If you have an ecommerce website or a mobile app you can integrate with Viva Payments' **RESTful API** easily through the following available services<br />
+Start accepting payments instantly with easy to use checkout pages, eCommerce platforms' plugins and an API for custom integrations.
 
-1. Website Checkout<br />
-&nbsp;&nbsp;&nbsp;a. Redirect Checkout<br />
-&nbsp;&nbsp;&nbsp;b. Native Checkout<br />
-&nbsp;&nbsp;&nbsp;c. Pay with Viva Wallet<br />
-2. Mobile Checkout<br />
+Below you'll find steps on how your business can start accepting payments with Viva Payments.
+<br>
 
+[![alt text](http://i67.tinypic.com/2hq71vq.jpg "Viva Payments Sign up form")](https://members.vivawallet.com/en-us/signup)
+
+### There are multiple ways to accept payments with Viva Payments
+
+| Method|How|Requires|
+| :------------- |:-------------| :-----|
+| Website or Blog | Integrate the [Simple](https://github.com/VivaPayments/API/wiki/Simple-Checkout) or [Redirect](https://github.com/VivaPayments/API/wiki/Redirect-Checkout) checkout forms or a [payment button](https://support.vivawallet.com/hc/en-us/articles/200832082-I-have-a-website-blog-which-I-want-to-use-for-selling-my-products-Can-I-accept-payments-without-writing-code-) | Ability to edit website HTML |
+| eCommerce Store      | Install [a shopping cart plugin](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms) for Shopify, Wordpress, Zen Cart, Magento and more.      |   Ability to install plugin|
+| Mobile App | Integrate your iOS or Android app with our [Mobile API](https://github.com/VivaPayments/API/wiki/Mobile-API) | Programming Experience |
+| Payment Notification | Send [payment notifications (email invoices)](https://support.vivawallet.com/hc/en-us/articles/200831662-How-do-payment-notifications-work-) to request payments |    Web browser |
+| Virtual Terminal | Key in payments from your browser with [Virtual Terminal](https://support.vivawallet.com/hc/en-us/articles/201251172-What-is-the-Virtual-Terminal-WEB-POS-) and get paid fast. |    Web browser |
+| Custom Integration | Integrate with our [API](https://github.com/VivaPayments/API/wiki/CreateOrder) or [Native Checkout](https://github.com/VivaPayments/API/wiki/Native-Checkout) form | Programming Experience |
+
+
+## Website or Blog
+
+Adding Viva Payments to your website only requires basic HTML editing abilities. If you have access to your website’s HTML code, then you can receive payments with Viva Payments. These options can also be used for donations of variable amounts.
+
+### Simple Checkout
+
+The [__Simple Checkout__](/VivaPayments/API/wiki/Simple-Checkout) is the simplest way to add payments to your website. A payment button on your page opens a payment overlay. Once payment has been received by the user, they can close the overlay and return to the page.<br />
+
+[Create a payment flow with Simple Checkout](/VivaPayments/API/wiki/Simple-Checkout)
+
+### Redirect Checkout
+The [__Redirect Checkout__](Redirect-Checkout) is very similar to Simple Checkout, but instead of opening an overlay on your website, the user is directed to a special payment page hosted by Viva Payments. Once the user completes purchase, they are redirected back to a success page of your choice. It involves minimum technical effort from your side and offers the widest variety of payment options. <br />
+
+[Create a payment flow with Redirect Checkout](https://github.com/VivaPayments/API/wiki/Redirect-Checkout).
+
+### Payment button
+If you own a website or blog, you can integrate Viva Payments without writing any code, simply by creating and adding a ["Pay Now" button](https://support.vivawallet.com/hc/en-us/articles/200832082-I-have-a-website-blog-which-I-want-to-use-for-selling-my-products-Can-I-accept-payments-without-writing-code-).
+
+To create your own buttons you need to sign in to your account and follow the path:
+
+`Accept Payments / Payment Buttons / New Button`
+
+Then you may enter the information requested in order to automatically create the HTML code for your "Pay Now" button and embed it into your site.
+
+## eCommerce Store
+Plugins can be installed in popular shopping cart services to enable payments. Once you install a plugin, payments will be enabled in your checkout flow.
+
+We support plugins for many popular shopping cart systems:
+
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/cscart/cscart-vivawallet">CScart</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/cscart/cscart4-vivawallet">CScart 4</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/drupal/commerce_vivawallet-7.x-1.0/commerce_vivawallet">Drupal Commerce</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/drupal/uc_vivawallet">Drupal UberCart</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/drupal/uc3_vivawallet/uc_vivawallet">Drupal UberCart 3</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/hikashop/plg_viva_hikashop">HikaShop</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/joomla/joomdonation_eshop/os_viva">Joomdonation EShop</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/joomla/joomshopping_viva">JoomShopping</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/k2store/k2store-viva-payment">K2Store</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magvivawallet">Magento 1</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magento21_vivawallet/Ced/VivaPayments">Magento 2.1</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.4">OpenCart 1.4</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.5">OpenCart 1.5</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%202.0%20-%202.1%20-%202.2">OpenCart 2 / 2.3</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/oscommerce/vivawallet">osCommerce 2</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/prestashop/vivawallet">PrestaShop</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/tomatocart/vivawallet">TomatoCart</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/virtuemart/vm1_vivawallet">VirtueMart 1</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/virtuemart/vm2_plugin_vivawallet">VirtueMart 2</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/virtuemart/vm3_plugin_vivawallet">VirtueMart 3</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/wordpress/WP%20e-Commerce%20vivawallet">WordPress WP e-Commerce</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/wordpress/vivawallet-for-jigoshop">WordPress Jigoshop</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/wordpress/vivawallet-for-woocommerce">WordPress WooCommerce</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/zencart/vivawallet">Zen Cart</a>, 
+<a href="https://github.com/VivaPayments/API/wiki/Shopify-Integration">Shopify</a>.
+
+
+[Install a plugin](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms)
+
+## Payment Notifications
+Payment Notifications enable you to request payment for a specific amount from a customer of yours. Here's how it works:
+
+Create a Payment Notification with the amount, the recipient's (payee's) email and a description.
+
+1. The user receives the payment notification in their email inbox
+2. Clicking to pay brings them to a Viva Payments payment page.
+3. After they complete the payment, that's it! -- you're both notified.
+
+[Create a Payment Notification](https://support.vivawallet.com/hc/en-us/articles/200831662-How-do-payment-notifications-work-)
+
+## Virtual Terminal
+It’s as easy as you expect—enter your customer’s credit or debit card information, click Charge, and that’s it. You get your funds as fast as the next business day.
+
+Your customers can receive a digital receipt every time they pay. 
+
+Learn more about Viva Payments [Virtual Terminal](https://support.vivawallet.com/hc/en-us/articles/201251172-What-is-the-Virtual-Terminal-WEB-POS-)
+
+## Custom Integration
+### Native Checkout
+You can use [__Native Checkout__](Native-Checkout) to power custom products and enable them with the ability to receive payments. Its advantage is that the customer never leaves your website/checkout flow as well as your branding. Using Native Checkout requires programming experience, but anyone with previous exposure to API integration, should find it easy to use.<br />
+
+[Get started with Native Checkout](Native-Checkout)<br />
+
+### Mobile Checkout / API
+
+It is a typical scenario for a mobile app to offer a checkout form with payment options. If this is the case with your app, Viva Payments offers a powerful set of API Calls that can help you build a payment form easily and securely.
+
+The core idea is that you never get your hands on the sensitive card data of your customer. A simple and intuitive process of card tokenization allows you to perform payments without having to store sensitive data in your systems. You then use the generated token to execute the transaction.
+
+[Get started with Mobile Checkout / API](Mobile-API).
+
+### Viva Payments API
+#### Configuration and API Base URLs for Demo and Live Environments
 Lets first get familiarized with the work environments. 
-* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. A successful transaction can be simulated (in the demo environment only), with the card number 4111 1111 1111 1111 with any valid date and 111 for the CVV2. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a mobile phone number. <i>Minimum transaction amount is <strong>0.30 EUR</strong></i>
 
+##### Demo Environment
+* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. 
+* A successful transaction can be simulated (in the demo environment only), with the **demo card number** `4111 1111 1111 1111` with any **future expiration date** and `111` for the **CVV2**. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a mobile phone number. 
+* Minimum transaction amount is <strong>0.30 EUR</strong>
+
+
+##### Live Environment (Production)
 * https://www.vivapayments.com - The live environment is where actual transactions are executed. <br />
+* Minimum transaction amount is <strong>0.30 EUR</strong>
 
+#### API Authentication
 
-## Website Checkout
+To successfully authenticate Viva Payments' API calls please refer to [__this guide__](https://github.com/VivaPayments/API/wiki/API-Authentication)
 
-Your checkout process most probably involves a step where the customer needs to pay you. You can choose to either redirect the customer to pay in the Viva Payments secure environment or pay in your website without ever leaving your checkout flow. Both methods offer unique features; choosing the right one merely depends on your needs.
-
-a. The [__Redirect Checkout__](Redirect-Checkout) service is the most powerful integration method. It involves minimum technical effort from your side and offers the widest variety of payment options. Every new feature Viva Payments will ever release will foremost be available in the Redirect Checkout.<br />
-[__More Info__](Redirect-Checkout).
-
-b. [__Native Checkout__](Native-Checkout), on the other hand, offers a diminished set of payment options to the customer. Card payment is always included so that could be enough to suit your needs. There is a serious advantage over Redirect checkout: the customer never leaves your website/checkout flow. That can be a determining factor for your choice.<br />
-[__More Info__](Native-Checkout)<br />
-
-c. [__Simple Checkout__](/VivaPayments/API/wiki/Simple-Checkout) is another possible integration method. Similarly to Native checkout, the client never leaves your website, but integration is much simpler. A simple tag displays a button that opens a modal window with the whole payment process. Client can login and pay with card or Viva Wallet. Integration consists only of a simple two step process.<br />
-[__More Info__](/VivaPayments/API/wiki/Simple-Checkout)
-
-d. For integration with popular e-commerce platforms, click [__here__](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms)
-
-## Mobile Checkout
-
-It is a typical scenario for a mobile app to offer a checkout form with payment options. If this is the case with your app, Viva Payments offers a powerful set of API Calls that can help you build a payment form easily and securely. <br />
-The core idea is that you never get your hands on the sensitive card data of your customer. A simple and intuitive process of card tokenization allows you to perform payments without having to store sensitive data in your systems. You then use the generated token to execute the transaction.<br />
-[__More Info__](Mobile-API).
-
-## Other functions supported via the API
+#### Other functions supported via the API
 No matter what your platform may be or which integration method you choose, you may need to perform some additional operations concerning transactions. Examples for such operations are Verifying the successful execution of a payment, Cancellation of an Order or Transaction etc.<br />
 Viva Payments offers some API calls to assist you with these operations:<br />
 > GET [/api/transactions/{id}](wiki/GetTransactions) - Get all details for a specific transaction, or for all transactions of a given date.  
@@ -43,12 +136,7 @@ Viva Payments offers some API calls to assist you with these operations:<br />
 > POST [/api/transactions/{id}](wiki/CreateRecurringTransaction) - Make a recurring payment, or capture an authorised transaction  
 > DELETE [/api/transactions/{id}](wiki/CancelTransaction) - Cancel or refund a payment.  
 
-## Authentication
-
-To successfully authenticate Viva Payments' API calls please refer to [__this guide__](https://github.com/VivaPayments/API/wiki/API-Authentication)
-
-
-## Example code
+## Code Samples
 
 Example code for integrating Viva Payments with your e-commerce site can be found [__here__](https://github.com/VivaPayments/API)
 
