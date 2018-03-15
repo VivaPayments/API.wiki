@@ -1,5 +1,5 @@
 ![Viva](https://www.vivapayments.com/Content/img/logo.svg)
-# Welcome to the Viva Payments Digital API and eCommerce Integrations
+# Welcome to the Viva Payments API and eCommerce Integrations
 
 Start accepting payments instantly with easy to use checkout pages, eCommerce platforms' plugins and an API for custom integrations.
 
@@ -94,7 +94,7 @@ It’s as easy as you expect—enter your customer’s credit or debit card info
 
 Your customers can receive a digital receipt every time they pay. 
 
-Learn more about Viva Payments [Virtual Terminal](https://support.vivawallet.com/hc/en-us/articles/201251172-What-is-the-Virtual-Terminal-WEB-POS-)
+[Learn more about Viva Payments Virtual Terminal](https://support.vivawallet.com/hc/en-us/articles/201251172-What-is-the-Virtual-Terminal-WEB-POS-)
 
 ## Custom Integration
 ### Native Checkout
