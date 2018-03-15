@@ -8,7 +8,7 @@ Simple Checkout provides users with a streamlined, mobile-ready payment experien
 own web page.
 4. **Security**: User's input is protected with the use of an ```<iframe>```. Host window scripts have no access
 to the checkout's internals and all card holder data is encrypted with industry standard techniques.
-5. **User friendly**: checkout uses smooth animations for communicating errors to the user. Try pressing
+5. **User friendly**: Simple checkout uses smooth animations for communicating errors to the user. Try pressing
 'Pay' button with empty credit card fields ;)
 6. **Pay with Credit card or Viva Wallet**: Users can choose between paying with their Wallet's balance or
 with their credit card.  
