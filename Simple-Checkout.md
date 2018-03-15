@@ -144,10 +144,19 @@ You can retrieve information about the transaction by making an HTTP call to
 [GetTransactions API endpoint](https://github.com/VivaPayments/API/wiki/GetTransactions) using
 the ```TransactionId``` received from the previous HTTP call or with the use of [Webhooks](https://github.com/VivaPayments/API/wiki/Webhooks).
 
-#### Switch from Demo to Live (Production) Environment
-After you've tested and are happy with your integration, do not forget to replace <br/>
-```<script src="https://demo.vivapayments.com/web/checkout/js"></script>```
+## Switching from Demo to Live (Production) Environment
+After you've tested and are happy with your integration, do not forget to replace in your Javascript includes
+<br/>
+```html
+<script src="https://demo.vivapayments.com/web/checkout/js"></script>
+```
+
 </br>
-to
+
+with
+
 </br>
-```<script src="https://www.vivapayments.com/web/checkout/js"></script>```
+
+```html
+<script src="https://www.vivapayments.com/web/checkout/js"></script>
+```
