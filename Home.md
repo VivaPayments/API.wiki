@@ -28,11 +28,16 @@ Adding Viva Payments to your website only requires basic HTML editing abilities.
 
 ### Simple Checkout
 
+![Viva](https://vivapayments.com/wp-content/uploads/2017/05/icon_device1.png)
+
 The [__Simple Checkout__](/VivaPayments/API/wiki/Simple-Checkout) is the simplest way to add payments to your website. A payment button on your page opens a payment overlay. Once payment has been received by the user, they can close the overlay and return to the page.<br />
 
 [Create a payment flow with Simple Checkout](/VivaPayments/API/wiki/Simple-Checkout)
 
 ### Redirect Checkout
+
+![Viva](https://vivapayments.com/wp-content/uploads/2017/05/icon_device2.png)
+
 The [__Redirect Checkout__](Redirect-Checkout) is very similar to Simple Checkout, but instead of opening an overlay on your website, the user is directed to a special payment page hosted by Viva Payments. Once the user completes purchase, they are redirected back to a success page of your choice. It involves minimum technical effort from your side and offers the widest variety of payment options. <br />
 
 [Create a payment flow with Redirect Checkout](https://github.com/VivaPayments/API/wiki/Redirect-Checkout).
@@ -100,6 +105,9 @@ Your customers can receive a digital receipt every time they pay.
 
 ## Custom Integration
 ### Native Checkout
+
+![Viva](https://vivapayments.com/wp-content/uploads/2017/05/icon_device3.png)
+
 You can use [__Native Checkout__](Native-Checkout) to power custom products and enable them with the ability to receive payments. Its advantage is that the customer never leaves your website/checkout flow as well as your branding. Using Native Checkout requires programming experience, but anyone with previous exposure to API integration, should find it easy to use.<br />
 
 [Get started with Native Checkout](Native-Checkout)<br />
