@@ -1,0 +1,1 @@
+Please see [__Simple Checkout__](/VivaPayments/API/wiki/Simple-Checkout)
