@@ -15,7 +15,7 @@ with their credit card.
 
 ## STEP 1: Display the button
 
-'Pay With Viva Wallet' only dependency is jQuery. Open up a code editor and copy-paste
+The only dependency for Simple Checkout is jQuery. Open up a code editor and copy-paste
 the code below to see the button rendered instantly, or edit it [directly on JsBin](https://jsbin.com/figaxul/edit?html,output).  
 
 ![image](https://cloud.githubusercontent.com/assets/2462587/6775811/6878b810-d13f-11e4-8e8f-6ae28b44aabb.png)
@@ -23,7 +23,7 @@ the code below to see the button rendered instantly, or edit it [directly on JsB
 ```html
 <html>
     <head>
-        <title>Pay with Viva Wallet</title>
+        <title>Simple Checkout</title>
     </head>
     <body>
       <form id="myform" action="/checkout" method="post">
