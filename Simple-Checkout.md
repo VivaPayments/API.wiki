@@ -1,4 +1,4 @@
-Simple Checkout provides your users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
+Simple Checkout provides users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
 
 ### Key features: 
 
