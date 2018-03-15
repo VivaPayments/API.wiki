@@ -1,21 +1,20 @@
-Simple Checkout provides users with a streamlined, mobile-ready payment experience that is constantly improving. It allows you to integrate in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
+Simple Checkout provides users with a streamlined, mobile-ready payment experience that is constantly improving. It allows for quick integration in as little as a single line of client-side code. As new features are released, we’ll automatically roll them out to your existing integration, so that you’ll always be using our latest technology without needing to change a thing.<br />
 
 ### Key features: 
 
-1. **Ease of integration**: little code is required to start accepting payments
-2. **Mobile first design**: checkout page is responsive and adapts well to all screen sizes.
-3. **No redirection**: Users never have to leave your site. Checkout page is rendered within your
+1. **Ease of integration**: minimal coding is required to start accepting payments
+2. **Mobile first design**: the checkout page is responsive and suitable to all screen sizes.
+3. **No redirection**: Users won't have to leave your site. Checkout page is rendered within your
 own web page.
 4. **Security**: User's input is protected with the use of an ```<iframe>```. Host window scripts have no access
-to the checkout's internals and all card holder data is encrypted with industry standard techniques.
-5. **User friendly**: Simple checkout uses smooth animations for communicating errors to the user. Try pressing
+to the checkout's internals and all cardholder data is encrypted in accordance to industry standards.
+5. **User friendly**: Simple checkout uses smooth animations to communicating errors to the user. Try pressing
 'Pay' button with empty credit card fields ;)
-6. **Pay with Credit card or Viva Wallet**: Users can choose between paying with their Wallet's balance or
-with their credit card.  
+6. **Pay with Credit card or Viva Wallet**: Users can choose to pay using their Wallet's balance or a credit card.  
 
 ## STEP 1: Display the button
 
-The only dependency for Simple Checkout is jQuery. Open up a code editor and copy-paste
+We are going to need jQuery to integrate Simple Checkout. Fire up a code editor and paste
 the code below to see the button rendered instantly, or edit it [directly on JsBin](https://jsbin.com/figaxul/edit?html,output).  
 
 ![image](https://cloud.githubusercontent.com/assets/2462587/6775811/6878b810-d13f-11e4-8e8f-6ae28b44aabb.png)
@@ -41,17 +40,14 @@ the code below to see the button rendered instantly, or edit it [directly on JsB
     </body>
 </html>
 ```
-#### Switch from Demo to Live (Production) Environment
 
-When a user clicks the button the checkout form will be rendered into their browser with no redirection
-occuring. The user may
-select between **two payment methods** : pay using his/her **Viva Wallet** or pay with **credit card** (included stored credit cards).  
+When the user clicks the button, the checkout form is rendered within the browser without redirection. **Two payment methods** are available: pay using **Viva Wallet** or pay with **credit card** (included stored credit cards).  
 
 >Depending on the payment method selected and whether the merchant is enrolled in the Viva Payments
 >Cardholder Authentication Service (3DSecure), the user may be redirected to his/her bank's page to 
 >authenticate (e.g. enter a password, or a SMS code).  
 
-After the user selects the payment method and fills in the necessary fields, ```paymentForm```
+After selecting the payment method and filling in the necessary fields, ```paymentForm```
 is submitted to the url defined in the ```action``` attribute along with ```vivaWalletToken```, a hidden ```<input>``` field. 
 
 The code above __does not create charges__ – it only creates a *charge token*.  
