@@ -160,3 +160,5 @@ with
 ```html
 <script src="https://www.vivapayments.com/web/checkout/js"></script>
 ```
+
+as well as updating your `data-vp-publickey` attribute with your production key.
