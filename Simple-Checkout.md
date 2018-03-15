@@ -41,6 +41,7 @@ the code below to see the button rendered instantly, or edit it [directly on JsB
     </body>
 </html>
 ```
+#### Switch from Demo to Live (Production) Environment
 
 When a user clicks the button the checkout form will be rendered into their browser with no redirection
 occuring. The user may
@@ -142,3 +143,11 @@ That was it! If the call above succeeds, your customer was successfully charged.
 You can retrieve information about the transaction by making an HTTP call to
 [GetTransactions API endpoint](https://github.com/VivaPayments/API/wiki/GetTransactions) using
 the ```TransactionId``` received from the previous HTTP call or with the use of [Webhooks](https://github.com/VivaPayments/API/wiki/Webhooks).
+
+#### Switch from Demo to Live (Production) Environment
+After you've tested and are happy with your integration, do not forget to replace <br/>
+```<script src="https://demo.vivapayments.com/web/checkout/js"></script>```
+</br>
+to
+</br>
+```<script src="https://www.vivapayments.com/web/checkout/js"></script>```
