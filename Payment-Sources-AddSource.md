@@ -1,5 +1,5 @@
 Payment Sources allow you to group your sales into meaningful groups. 
-They can be managed through Web Self Care environment, by logging in with your merchant profile ( _Accept Payments_ > _Payment Sources_ ). <br />
+They can be managed through Web Self Care environment, by logging in with your merchant profile (_Accept Payments_>_Payment Sources_).
 
 In order to add a source through the API you can use the AddSource method.
 
