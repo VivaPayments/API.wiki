@@ -1,5 +1,5 @@
 Payment Sources allow you to group your sales into meaningful groups. 
-They can be managed through Web Self Care environment, by logging in with your merchant profile (Accept Payments > Payment Sources). <br />
+They can be managed through Web Self Care environment, by logging in with your merchant profile ( _Accept Payments_ > _Payment Sources_ ). <br />
 
 In order to add a source through the API you can use the AddSource method.
 
@@ -8,7 +8,7 @@ In order to add a source through the API you can use the AddSource method.
 > POST /api/Sources
 
 <br />
-__Authentication__: Standard API Authentication is used. [__More info__]([API Authentication](https://github.com/VivaPayments/API/wiki/API-Authentication))
+* ** Authentication** : Standard API Authentication is used. [_More info_]([API Authentication][https://github.com/VivaPayments/API/wiki/API-Authentication](API authentication)
 
 <br/>
 __Parameters__
