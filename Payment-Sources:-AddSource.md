@@ -3,7 +3,7 @@ They can be managed through Web Self Care environment, by logging in with your m
 
 In order to add a source through the API you can use the AddSource method.
 
-**Request Information**
+## Request Information
 
 > POST /api/Sources
 
@@ -19,7 +19,7 @@ __Parameters__
 * __PathFail__ ( string ): The relative path url your client will end up to, after a failed transaction
 * __PathSuccess__ ( string ): The relative path url your client will end up to, after a successful transaction
 
-**Response Information**
+## Response Information
 
 Response http status, as usual, indicates the successful source creation or not (status 200 = OK).
 
