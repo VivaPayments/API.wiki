@@ -14,12 +14,12 @@ Not sure yet? [Open a Demo Merchant Account](http://demo.vivapayments.com/en-us/
 
 | Method|How|Requires|
 | :------------- |:-------------| :-----|
-| Website or Blog | Integrate the [Simple](https://github.com/VivaPayments/API/wiki/Simple-Checkout) or [Redirect](https://github.com/VivaPayments/API/wiki/Redirect-Checkout) checkout forms or a [payment button](https://support.vivawallet.com/hc/en-us/articles/200832082-I-have-a-website-blog-which-I-want-to-use-for-selling-my-products-Can-I-accept-payments-without-writing-code-) | Ability to edit website HTML |
-| eCommerce Store      | Install [a shopping cart plugin](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms) for Shopify, Wordpress, Zen Cart, Magento and more.      |   Ability to install plugin|
-| Mobile App | Integrate your iOS or Android app with our [Mobile API](https://github.com/VivaPayments/API/wiki/Mobile-API) | Programming Experience |
-| Payment Notification | Send [payment notifications (email invoices)](https://support.vivawallet.com/hc/en-us/articles/200831662-How-do-payment-notifications-work-) to request payments |    Web browser |
-| Virtual Terminal | Key in payments from your browser with [Virtual Terminal](https://support.vivawallet.com/hc/en-us/articles/201251172-What-is-the-Virtual-Terminal-WEB-POS-) and get paid fast. |    Web browser |
-| Custom Integration | Integrate with our [API](https://github.com/VivaPayments/API/wiki/CreateOrder) or [Native Checkout](https://github.com/VivaPayments/API/wiki/Native-Checkout) form | Programming Experience |
+| Website or Blog | Integrate the [Simple](https://github.com/VivaPayments/API/wiki#simple-checkout) or [Redirect](https://github.com/VivaPayments/API/wiki#redirect-checkout) checkout forms or a [payment button](https://support.vivawallet.com/hc/en-us/articles/200832082-I-have-a-website-blog-which-I-want-to-use-for-selling-my-products-Can-I-accept-payments-without-writing-code-) | Ability to edit website HTML |
+| eCommerce Store      | Install [a shopping cart plugin](https://github.com/VivaPayments/API/wiki#ecommerce-store) for Shopify, Wordpress, Zen Cart, Magento and more.      |   Ability to install plugin|
+| Mobile App | Integrate your iOS or Android app with our [Mobile API](https://github.com/VivaPayments/API/wiki#mobile-checkout--api) | Programming Experience |
+| Payment Notification | Send [payment notifications (email invoices)](https://github.com/VivaPayments/API/wiki#payment-notifications) to request payments |    Web browser |
+| Virtual Terminal | Key in payments from your browser with [Virtual Terminal](https://github.com/VivaPayments/API/wiki#virtual-terminal) and get paid fast. |    Web browser |
+| Custom Integration | Integrate with our [API](https://github.com/VivaPayments/API/wiki#other-functions-supported-via-the-api) or [Native Checkout](https://github.com/VivaPayments/API/wiki#native-checkout) form | Programming Experience |
 
 
 ## Website or Blog
