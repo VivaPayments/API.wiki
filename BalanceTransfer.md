@@ -16,6 +16,17 @@ https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetra
 </td></tr>
 </table>
 
+| Function Name|BalanceTransfer|
+| :------------- |:-------------|
+| Method | HTTP POST| 
+| Authentication | HTTP Authentication<br />(username = MerchantId and password = API key)|  
+| Mobile App | Integrate your iOS or Android app with our [Mobile API](https://github.com/VivaPayments/API/wiki#mobile-checkout--api) | Programming Experience |
+| Payment Notification | Send [payment notifications (email invoices)](https://github.com/VivaPayments/API/wiki#payment-notifications) to request payments |    Web browser |
+| Virtual Terminal | Key in payments from your browser with [Virtual Terminal](https://github.com/VivaPayments/API/wiki#virtual-terminal) and get paid fast. |    Web browser |
+| Custom Integration | Integrate with our [API](https://github.com/VivaPayments/API/wiki#other-functions-supported-via-the-api) or [Native Checkout](https://github.com/VivaPayments/API/wiki#native-checkout) form | Programming Experience |
+
+
+
 <table>
 <tr><th>Parameter</th><th>Description</th><th>Type</th><th>Mandatory</th></tr>
 <tr><td>WalletId</td><td>The WalletId the money originate from</td><td>Long</td><td>Yes</td></tr>
