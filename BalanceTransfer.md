@@ -25,7 +25,7 @@ https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetra
 <tr><td>Description</td><td>A string denoting the reason of transfer. Appears on target person's wallet statement</td><td>String</td><td>No</td></tr>
 </table>
 
-###Sample Request
+## Sample Request
 
 > POST https://demo.vivapayments.com/api/wallets/110357172603/balancetransfer?targetPersonId=792C3376-2C29-4FA2-9952-04202C5CE303
 
@@ -36,7 +36,7 @@ https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetra
 }
 ```
 
-###Sample Response
+## Sample Response
 ```json
 {
   "DebitTransactionId": "eee0beff-7cd7-4b10-afae-e423712d52cb",
