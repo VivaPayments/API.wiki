@@ -21,8 +21,7 @@ https://demo.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetra
 | Method | HTTP POST| 
 | Authentication | HTTP Authentication<br />(username = MerchantId and password = API key)|  
 | URL| https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer?TargetPersonId=<strong>{TargetPersonId}</strong> 
-or
-https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer/<strong>{TargetWalletId}</strong>| Programming Experience |
+or https://www.vivapayments.com/api/wallets/<strong>{WalletId}</strong>/balancetransfer/<strong>{TargetWalletId}</strong>| Programming Experience |
 | Payment Notification | Send [payment notifications (email invoices)](https://github.com/VivaPayments/API/wiki#payment-notifications) to request payments |    Web browser |
 | Virtual Terminal | Key in payments from your browser with [Virtual Terminal](https://github.com/VivaPayments/API/wiki#virtual-terminal) and get paid fast. |    Web browser |
 | Custom Integration | Integrate with our [API](https://github.com/VivaPayments/API/wiki#other-functions-supported-via-the-api) or [Native Checkout](https://github.com/VivaPayments/API/wiki#native-checkout) form | Programming Experience |
