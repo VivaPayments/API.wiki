@@ -8,7 +8,7 @@ In order to add a source through the API you can use the AddSource method.
 > POST /api/Sources
 
 
-**Authentication**: Standard API Authentication is used. [_More info_]([API Authentication][https://github.com/VivaPayments/API/wiki/API-Authentication](API authentication)
+**Authentication**: Standard API Authentication is used. [_More Info_] [https://github.com/VivaPayments/API/wiki/API-Authentication](https://github.com/VivaPayments/API/wiki/API-Authentication)]
 
 
 __Parameters__
