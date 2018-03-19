@@ -117,11 +117,11 @@ The result of the transaction is identified by the **StatusId** parameter. It ca
 The transaction type is identified by the **TransactionTypeId** parameter and its corresponding **name** parameter. They can have one of the following value pairs:
 
         TransactionTypeId	Name			        Description
-        0	                Capture			        A Capture event of a preAuthorized transaction
-        1	                PreAuth			        Authorization hold
-        4	                RefundCard		        Refund transaction
-        5	                ChargeCard		        Card payment transaction*
-        6	                Installments	        A card payment that will be done with installments
+        0	                CardCapture		        A Capture event of a preAuthorized transaction
+        1	                CardPreauth		        Authorization hold
+        4	                CardRefund		        Refund transaction
+        5	                CardCharge		        Card payment transaction*
+        6	                CardChargeInstallments	        A card payment that will be done with installments
         7	                Void			        A payment cancelation
         9	                Wallet Payment		    A Wallet Payment
         11	                Wallet Refund		    A Refund of a Wallet Payment
