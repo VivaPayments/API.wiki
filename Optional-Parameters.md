@@ -49,4 +49,6 @@ _Note_: Even if this option is set and the E-Banking/Phone banking options will 
 * **DisablePayAtHome** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay using the Pay@Home service.    
 _Note_: In order for the Pay@Home tab to be available the `PaymentTimeOut` option should also be at least two working days.
 
+* **DisableWallet** ( _boolean_ ): If this parameter is passed with value `true`, the customer will not have the option to pay using his Viva Wallet. Default value is `false`.
+
 * **DisableExactAmount** ( _boolean_ ): If this parameter is passed with value `true`, the Order can accept any amount, irrespective of the RequestAmount option. It will also allow multiple payments to be performed for the same Payment Order.
