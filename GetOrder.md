@@ -1,6 +1,6 @@
 In order to retrieve information about a specific order, you can use the GetOrder API method.
 
-##Request Information
+## Request Information
 
 > GET /api/Orders/{OrderCode}
 
