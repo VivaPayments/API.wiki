@@ -24,7 +24,7 @@ __Properties__
 * __ExpirationDate__ ( datetime ): The exact date and time the Order expires at
 * __StateId__ ( byte ): The state of the order. Possible values are  0 (Pending), 1 (Expired), 2 (Canceled), 3 (Paid)
 
-##Sample Request
+## Sample Request
 
 > GET /api/Orders/395812172609
 
