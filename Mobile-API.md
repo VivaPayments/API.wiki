@@ -6,7 +6,7 @@ A card payment via Viva Payments' Mobile API consists of the following steps
 4. Payment Execution<br />
 
 
-##Creation of the Payment Order
+## Creation of the Payment Order
 Every payment execution requires a valid 12-digit OrderCode created beforehand. It is a simple __POST__ API Call where you issue a bill for a specific amount. [More info](CreateOrder)
 
 To create an Order through the Mobile API you need to POST required info to action
