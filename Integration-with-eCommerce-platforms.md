@@ -15,7 +15,9 @@ These plugins cover the following platforms/versions:
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magento21_vivawallet/Ced/VivaPayments">Magento 2.1</a><br>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.4">OpenCart 1.4</a><br>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.5">OpenCart 1.5</a><br>
-<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%202.0%20-%202.1%20-%202.2">OpenCart 2 / 2.3</a><br>
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%202.0%20-%202.1%20-%202.2">OpenCart 2 / 2.2</a><br>
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/Opencart%202.3">OpenCart 2.3</a><br>
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/Opencart%203">OpenCart 3</a><br>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/oscommerce/vivawallet">osCommerce 2</a><br>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/prestashop/vivawallet">PrestaShop</a><br>
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/tomatocart/vivawallet">TomatoCart</a><br>
