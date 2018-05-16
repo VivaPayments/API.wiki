@@ -1,6 +1,8 @@
 Shopify is a leading multichannel commerce platform. Merchants can use Shopify to sell on the web, social media, and in-person.
 
-If you own a Shopify store, the following guide will help you integrate it with Viva Payments in order to process, **Visa, Mastercard, Maestro and Viva Wallet** payments.
+If you own a Shopify store, the following guide will help you integrate it with Viva Payments in order to process, Visa, Mastercard, Maestro, American Express*, Diners* and Viva Wallet payments.
+
+_*only available for GR merchants_
 
 ### Prerequisites
 Please send the following email to request a **MerchantId** and a **StoreToken** from Viva Payments: 
