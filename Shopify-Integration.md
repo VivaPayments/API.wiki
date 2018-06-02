@@ -3,21 +3,8 @@ Shopify is a leading multichannel commerce platform. Merchants can use Shopify t
 If you own a Shopify store, the following guide will help you integrate it with Viva Payments in order to process, Visa, Mastercard, Maestro, American Express (🇬🇷 only), Diners (🇬🇷 only) and Viva Wallet payments.
 
 ### Prerequisites
-Please send the following email to request a **MerchantId** and a **StoreToken** from Viva Payments: 
-****
-**To:** merchants@vivawallet.com <br/>
-**Subject:** [Shopify] MerchantID and StoreToken Request <br/>
-**Body:** Hello Viva, I would like to process payments with Viva Payments on my Shopify store. <br/><br/>
-Shopify Store Details:
-* Shopify store name: **YOUR SHOPIFY STORE NAME**
-* Shopify store url: **http://YourShopifyStoreURL** <br/><br/>
 
-Viva Payments Account Details:
-* Merchant Account: **YOUR REGISTRATION OR VAT OR PHONE NUMBER**
-* Environment: **('Demo' to test your demo store / 'Production' to integrate your actual live store)**
-
-Thanks in advance
-****
+You have to request your Shopify integration details by submitting the form at [Viva Wallet - Shopify Request](http://landing.vivawallet.com/shopify)
 
 You will be given back a **MerchantId** and a **StoreToken**. Please keep these details, as they will be needed for the integration below.
 
