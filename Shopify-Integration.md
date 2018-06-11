@@ -6,6 +6,9 @@ Please not that **only Redirect Checkout is supported** for the Shopify integrat
 
 ### Prerequisites
 
+You need to have created either Demo or a Production Viva Wallet Merchant Account.
+[Create a Demo Account](https://demo.vivapayments.com/en-us/signup) or [Create a Production Account](https://members.vivawallet.com/en-us/signup)
+
 You have to request your Shopify integration details by submitting the form at [Viva Wallet - Shopify Request](http://landing.vivawallet.com/shopify)
 
 You will be given back a **MerchantId** and a **StoreToken**. Please keep these details, as they will be needed for the integration below.
