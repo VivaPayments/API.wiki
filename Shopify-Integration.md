@@ -24,6 +24,7 @@ http://www.shopify.com/admin/authorize_gateway/1041324
 5. In the new page, click on "_Add payment gateway_"
 6. In the Viva Wallet details section, add your **MerchantId** and **StoreToken** you have been given.
 7. If you are using a demo store/demo account, click on "Use test mode", otherwise leave it unchecked.
+<br />**Note**: You need to [register on Demo vivawallet site](https://demo.vivapayments.com/en-us/signup) to use the test mode. **Your production account cannot be used for test mode**.
 
 The shopify integration is complete. You may immediately begin receiving payments through Viva Wallet!
 
