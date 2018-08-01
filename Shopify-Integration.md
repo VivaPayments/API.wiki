@@ -1,6 +1,6 @@
 Shopify is a leading multichannel commerce platform. Merchants can use Shopify to sell on the web, social media, and in-person.
 
-If you own a Shopify store, the following guide will help you integrate it with Viva Payments in order to process, Visa, Mastercard, Maestro, American Express (🇬🇷 only), Diners (🇬🇷 only) and Viva Wallet payments.
+If you own a Shopify store, the following guide will help you integrate it with Viva Wallet in order to process, Visa, Mastercard, Maestro, American Express (🇬🇷 only), Diners (🇬🇷 only) and Viva Wallet payments.
 
 Please not that **only Redirect Checkout is supported** for the Shopify integration.
 
@@ -13,7 +13,7 @@ You have to request your Shopify integration details by submitting the form at [
 
 You will be given back a **MerchantId** and a **StoreToken**. Please keep these details, as they will be needed for the integration below.
 
-### Adding Viva Payments to Shopify
+### Adding Viva Wallet to Shopify
 Once you have been given your store token, follow these steps to complete the integration:
 
 1. Log in to your store with administrative rights
@@ -29,6 +29,6 @@ http://www.shopify.com/admin/authorize_gateway/1041324
 The shopify integration is complete. You may immediately begin receiving payments through Viva Wallet!
 
 ### Notes
- - You will see a new Source, with sourcecode **Shopify** on your Viva Payments Account. Please do not delete/modify it, <u>as this may break your Shopify integration</u>.
- - This integration guide uses your API Key, under the hood. In case you want to modify it, please <u>let us know, immediately, that you did</u>. The API Key can be found on Menu > Settings > API Access, of your Viva Payments Account.
+ - You will see a new Source, with sourcecode **Shopify** on your Viva Wallet Account. Please do not delete/modify it, <u>as this may break your Shopify integration</u>.
+ - This integration guide uses your API Key, under the hood. In case you want to modify it, please <u>let us know, immediately, that you did</u>. The API Key can be found on Menu > Settings > API Access, of your Viva Wallet Account.
  - You need to <u>set the currency of your Shopify store to **EUR**, **GBP** or **RON**</u>, no other currencies are currently supported. You can set it in Settings > General > Currency, in your Shopify administration panel. 
