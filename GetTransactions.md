@@ -30,7 +30,7 @@ _Note 3_: _SourceCode_ needs also the _date_ or the _ordercode_ parameter.
 > GET `/api/transactions/b1a3067c-321b-4ec6-bc9d-1778aef2a19d`<br />
 > GET `/api/transactions/?ordercode=175936509216`<br />
 > GET `/api/transactions/?date=2018-08-27`<br />
-> GET `/api/transactions/?clearancedate=2018-08-27`
+> GET `/api/transactions/?clearancedate=2018-08-27`<br />
 > GET `/api/transactions/?sourcecode=Default&date=2018-08-27`<br />
 
 ## Response Information
