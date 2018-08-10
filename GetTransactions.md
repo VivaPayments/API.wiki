@@ -2,7 +2,9 @@ Gettransactions allows you to obtain:
 
 * Details for all transactions for a given Payment Order.  
 
-* A list of all transactions that occurred on a given day.   
+* A list of all transactions that occurred on a given day.
+
+* A list of all transactions for a given Source Code for a specific day.   
 
 ## Request Information  
 ### Action
@@ -16,15 +18,20 @@ Gettransactions allows you to obtain:
 
 * **clearancedate** ( _date_ ): If we want to get all transactions that were cleared on a specific date  
 
-* **ordercode** ( _int64_ ): A valid 12/16 digit Payment Order code  
+* **ordercode** ( _int64_ ): A valid 12/16 digit Payment Order code
 
-The {id} segment is optional
+* **sourcecode** ( _string_ ): The Source Code for which the transaction has been setup  
+
+_Note 1_: The {id} segment is optional.
+_Note 2_: SourceCode is case-sensitive.
+_Note 3_: _SourceCode_ needs also the _date_ or the _ordercode_ parameter.
 
 ### Sample Requests
 > GET `/api/transactions/b1a3067c-321b-4ec6-bc9d-1778aef2a19d`<br />
 > GET `/api/transactions/?ordercode=175936509216`<br />
-> GET `/api/transactions/?date=2012-12-24`<br />
-> GET `/api/transactions/?clearancedate=2012-12-24`
+> GET `/api/transactions/?date=2018-08-27`<br />
+> GET `/api/transactions/?clearancedate=2018-08-27`
+> GET `/api/transactions/?sourcecode=Default&date=2018-08-27`<br />
 
 ## Response Information
 
