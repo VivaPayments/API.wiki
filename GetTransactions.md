@@ -23,7 +23,7 @@ Gettransactions allows you to obtain:
 * **sourcecode** ( _string_ ): The Source Code for which the transaction has been setup  
 
 _Note 1_: The {id} segment is optional.<br/>
-_Note 2_: SourceCode is case-sensitive.<br/>
+_Note 2_: _SourceCode_ is case-sensitive.<br/>
 _Note 3_: _SourceCode_ needs also the _date_ or the _ordercode_ parameter.
 
 ### Sample Requests
