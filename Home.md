@@ -1,4 +1,4 @@
-![Viva](https://www.vivawallet.com/en-eu/wp-content/themes/vivapayments/assets/images/vivawallet-logo.png)
+![Viva](https://landing.vivawallet.com/hs-fs/hubfs/Viva%20Wallet-july-2018-1.png)
 # Welcome to the Viva Wallet API and eCommerce Integrations
 
 Start accepting payments instantly with easy to use checkout pages, eCommerce platforms' plugins and an API for custom integrations.
