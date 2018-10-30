@@ -1,6 +1,6 @@
 Shopify is a leading multichannel commerce platform. Merchants can use Shopify to sell on the web, social media, and in-person.
 
-If you own a Shopify store, the following guide will help you integrate it with Viva Wallet in order to process, Visa, Mastercard, Maestro, American Express (🇬🇷 only), Diners (🇬🇷 only) and Viva Wallet payments.
+If you own a Shopify store, the following guide will help you integrate it with Viva Wallet in order to process Visa, Mastercard, Maestro, American Express (🇬🇷 only), Diners (🇬🇷 only) and Viva Wallet payments.
 
 Please note that **only Redirect Checkout is supported** for the Shopify integration.
 
