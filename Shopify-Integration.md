@@ -7,6 +7,7 @@ Please note that **only Redirect Checkout is supported** for the Shopify integra
 ### Prerequisites
 
 You need to have Viva Wallet Merchant Account for your business.
+
 [![alt text](http://i67.tinypic.com/2hq71vq.jpg "Viva Wallet Sign up form")](https://app.vivawallet.com/register) 
 
 You have to request your Shopify integration details by submitting the form at [Viva Wallet - Shopify Request](http://landing.vivawallet.com/shopify)
@@ -23,12 +24,11 @@ Once you have been given your store token, follow these steps to complete the in
 http://www.shopify.com/admin/authorize_gateway/1041324
 5. In the new page, click on "_Add payment gateway_"
 6. In the Viva Wallet details section, add your **MerchantId** and **StoreToken** you have been given.
-7. If you are using a demo store/demo account, click on "Use test mode", otherwise leave it unchecked.
-<br />**Note**: You need to [register on Demo vivawallet site](https://demo.vivapayments.com/en-us/signup) to use the test mode. **Your production account cannot be used for test mode**.
+7. Make sure the "Use test mode" is unchecked.
 
-The shopify integration is complete. You may immediately begin receiving payments through Viva Wallet!
+The Shopify integration is complete. You may immediately begin receiving payments through Viva Wallet!
 
 ### Notes
  - You will see a new Source, with sourcecode **Shopify** on your Viva Wallet Account. Please do not delete/modify it, <u>as this may break your Shopify integration</u>.
- - This integration guide uses your API Key, under the hood. In case you want to modify it, please <u>let us know, immediately, that you did</u>. The API Key can be found on Menu > Settings > API Access, of your Viva Wallet Account.
+ - This integration guide uses your API Key, under the hood. In case you want to modify it, please <u>let us know, immediately, that you did</u>. The API Key can be found on Settings > API Access, of your Viva Wallet Account.
  - You need to <u>set the currency of your Shopify store to **EUR**, **GBP** or **RON**</u>, no other currencies are currently supported. You can set it in Settings > General > Currency, in your Shopify administration panel. 
