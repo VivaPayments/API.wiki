@@ -1,4 +1,4 @@
-OCT Api call allows you to directly pay an amount to a card. 
+OCT API call allows you to directly pay an amount to a card. 
 It is essentially a typical refund transaction, which allows you, though, to return money to the card, irrespective of the original payment amount.<br />
 <br />
 __Note:__ You need to specifically be granted access to this API call, so please request permission by mailing support@vivapayments.com
@@ -23,11 +23,11 @@ __Note:__ You need to specifically be granted access to this API call, so please
 Please refer also to [CancelTransaction](/VivaPayments/API/wiki/CancelTransaction) method call of the public Api.
 
 
-###Sample Request
+### Sample Request
 
 > DELETE https://demo.vivapayments.com/api/transactions/8b303338-2ab5-4b71-a077-3c0139cd6a8b?amount=150&ServiceId=6
 
-###Sample Response
+### Sample Response
 ```json
 {
   "Amount": -1.5,
