@@ -6,7 +6,7 @@ Start accepting payments instantly with easy to use checkout pages, eCommerce pl
 Below you'll find steps on how your business can start accepting payments with Viva Wallet.
 <br>
 
-[![alt text](http://i67.tinypic.com/2hq71vq.jpg "Viva Wallet Sign up form")](https://members.vivawallet.com/en-us/signup) 
+[![alt text](http://i67.tinypic.com/2hq71vq.jpg "Viva Wallet Sign up form")](https://app.vivawallet.com/register) 
 
 Not sure yet? [Open a Demo Merchant Account](http://demo.vivapayments.com/en-us/signup) instead.
 
