@@ -4,6 +4,9 @@ This method allows you to:
 
 * Make a partial or full refund of a successful payment that has already been cleared.
 
+* **Make sure that you have enabled "Refunds through API from your Viva Wallet Accounts Settings > API Settings" to avoid getting an error**
+
+
 ## Request Information  
 ### Parameters  
 
