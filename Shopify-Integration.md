@@ -29,6 +29,5 @@ http://www.shopify.com/admin/authorize_gateway/1041324
 The Shopify integration is complete. You may immediately begin receiving payments through Viva Wallet!
 
 ### Notes
- - You will see a new Source, with sourcecode **Shopify** on your Viva Wallet Account. Please do not delete/modify it, <u>as this may break your Shopify integration</u>.
  - This integration guide uses your API Key, under the hood. In case you want to modify it, please <u>let us know, immediately, that you did</u>. The API Key can be found on Settings > API Access, of your Viva Wallet Account.
  - You need to <u>set the currency of your Shopify store to **EUR**, **GBP** or **RON**</u>, no other currencies are currently supported. You can set it in Settings > General > Currency, in your Shopify administration panel. 
