@@ -6,7 +6,8 @@ GetWalletInfo gives info about merchants' wallets, including their available and
 > GET /api/Wallets
 
 <br />
-__Authentication__: Standard API Authentication is used. [__More info__](API-Authentication)
+
+**Authentication**: Standard API Authentication is used. [__More info__](API-Authentication)
 
 ## Response Information
 
