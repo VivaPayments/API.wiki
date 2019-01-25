@@ -12,6 +12,10 @@ to the checkout's internals and all cardholder data is encrypted in accordance t
 'Pay' button with empty credit card fields ;)
 6. **Pay with Credit card or Viva Wallet**: Users can choose to pay using their Wallet's balance or a credit card.  
 
+### High level flow overview
+
+![](http://www.vivawallet.com/wp-content/uploads/2019/01/Simple-Checkout-Charge-Flow.png)
+
 ## STEP 1: Display the button
 
 We are going to need jQuery to integrate Simple Checkout. Fire up a code editor and paste
