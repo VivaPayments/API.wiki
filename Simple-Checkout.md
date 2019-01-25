@@ -14,7 +14,7 @@ to the checkout's internals and all cardholder data is encrypted in accordance t
 
 ### High level flow overview
 
-![](http://www.vivawallet.com/wp-content/uploads/2019/01/Simple-Checkout-Charge-Flow.png)
+![](http://www.vivawallet.com/wp-content/uploads/2019/01/Simple-Checkout-Charge-Flow-2.png)
 
 ## STEP 1: Display the button
 
