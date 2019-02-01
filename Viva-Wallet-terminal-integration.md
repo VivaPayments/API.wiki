@@ -38,3 +38,22 @@ Overall the following messages are available.
 * A _txSaleResponse_ originating from the terminal to return the result of a sale transaction.
 * A _txCancelResponse_ originating from the terminal to return the result of a cancel transaction.
 
+## Message structure and format
+
+### txSaleRequest
+
+For a typical sale request the client must provide the following information:
+
+| Information element |  Type  |    Lengh (chars)   | Description                                                                                                                                                                          | Example                            |
+|---------------------|:------:|:------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| msgLength           | String |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                                                             | '0061'                             |
+| sessionId           | String |          4         | A unique number to control integrity of session sequence                                                                                                                             | '002690'                           |
+| msgType             | String |          3         | '200'                                                                                                                                                                                | '200'                              |
+| msgCode             | String |          2         | '00'                                                                                                                                                                                 | '00'                               |
+| uniqueTxnId         | String |         32         | A unique transaction ID transmitted to the host for storage with the transaction. Note: This value will be provided in the MerchantTrns field provided in the,sales export response. | '12345678901234567890123456789012' |
+| amount              | String | variable  up to 13 | Amount always including 2 decimal digits following the decimal point. A dot must always be used as a decimal point.                                                                  | '123.00'                           |
+| msgOpt              | String |          4         | '0000'                                                                                                                                                                               | '0000'                             |
+| Reserved            | String |          5         | Empty                                                                                                                                                                                | ''                                 |
+| Reserved            | String |          6         | Empty                                                                                                                                                                                | ''                                 |
+| Reserved            | String |          8         | Empty                                                                                                                                                                                | ''                                 |
+| Reserved            | String |          6         | Empty                                                                                                                                                                                | ''                                 |
