@@ -46,7 +46,7 @@ For a typical sale request the client must provide the following information:
 
 | Field |  Type  |    Lengh (chars)   | Description                                                                                                                                                                          | Example                            |
 |---------------------|:------:|:------------------:|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| _msgLength_           | String |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                                                             | '0061'                             |
+| _msgLength_           | String |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                                                             | '0063'                             |
 | _sessionId_           | String |          4         | A unique number to control integrity of session sequence                                                                                                                             | '002690'                           |
 | _msgType_             | String |          3         | '200'                                                                                                                                                                                | '200'                              |
 | _msgCode_             | String |          2         | '00'                                                                                                                                                                                 | '00'                               |
@@ -60,7 +60,7 @@ For a typical sale request the client must provide the following information:
 
 The above information elements must be joined into one single string using '|' as a separator. i.e.
 
-> '0061|002690|200|00|12345678901234567890123456789012|123.50|0000||||'
+> '0063|002690|200|00|12345678901234567890123456789012|123.50|0000||||'
 
 If the resulting string gets appropriately transmitted to the terminal, the terminal will respond with a txResponse message. 
 
@@ -79,5 +79,35 @@ For a typical cancel request the client must provide the following information:
 | msgType             | String |          3         | '200'                                                                                                                                                                                                                                                                                                                             | '200'                              |
 | msgCode             | String |          2         | '04'                                                                                                                                                                                                                                                                                                                              | '04'                               |
 | uniqueTxnId         | String |         32         | A unique transaction ID transmitted to the host for storage with the transaction. **Note:** This value will be provided in the _MerchantTrns_ field provided in the,sales export response.                                                                                                                                              | '12345678901234567890123456789012' |
+| amount              | String | variable  up to 13 | Amount always including 2 decimal digits following the decimal point. A dot must always be used as a decimal point.                                                                                                                                                                                                               | '123.00'                           |
+| refNum              | String |          6         | The STAN number of the transaction to be cancelled. Note: if the STAN value is uknown the application may provide the value '000000'. In that case, after card presentment, the terminal will provide a list of the last 3 transactions made with the presented card, allowing the user to select the transaction to be canceled. | '826987'                           |
+
+The above information elements must be joined into one single string using '|' as a separator. i.e.
+
+> '0061|002690|200|04|12345678901234567890123456789012|123.00|826987'
+
+If the resulting string gets appropriately transmitted to the terminal, the terminal will respond with a _txResponse_ message. 
+
+**Notes:**
+1. _msgLength_ indicates the length of the message starting from the first separator. Since msgLength has always a length of 4, the value stored in msgLength is the total message length minus 4.
+2. _uniqueTxnId_ must be exactly 32 characters, so padding (even with space characters) is required.
+
+### _txReady_
+
+After receiving a _txSaleRequest_ or a _txCancelRequest_ message, the terminal will respond with a _txReady_ message to indicate readiness for card presentment.
+
+The response will look as follows:
+
+> '0014|810|00|000032'
+
+The contents of the message are described below:
+
+| Information element |  Type  |    Lengh (chars)   | Description                                                                                                                                                                                                                                                                                                                       | Example                            |
+|---------------------|:------:|:------------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
+| msgLength           | String |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                                                                                                                                                                                                          | '0061'                             |
+| sessionId           | String |          4         | A unique number to control integrity of session sequence                                                                                                                                                                                                                                                                          | '002690'                           |
+| msgType             | String |          3         | '200'                                                                                                                                                                                                                                                                                                                             | '200'                              |
+| msgCode             | String |          2         | '04'                                                                                                                                                                                                                                                                                                                              | '04'                               |
+| uniqueTxnId         | String |         32         | A unique transaction ID transmitted to the host for storage with the transaction. Note: This value will be provided in the MerchantTrns field provided in the,sales export response.                                                                                                                                              | '12345678901234567890123456789012' |
 | amount              | String | variable  up to 13 | Amount always including 2 decimal digits following the decimal point. A dot must always be used as a decimal point.                                                                                                                                                                                                               | '123.00'                           |
 | refNum              | String |          6         | The STAN number of the transaction to be cancelled. Note: if the STAN value is uknown the application may provide the value '000000'. In that case, after card presentment, the terminal will provide a list of the last 3 transactions made with the presented card, allowing the user to select the transaction to be canceled. | '826987'                           |
