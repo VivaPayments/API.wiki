@@ -74,13 +74,13 @@ For a typical cancel request the client must provide the following information:
 
 | Field               |  Type  |    Lengh (chars)   | Description                                                                                                                                                                                                                                                                                                                       | Example                            |
 |---------------------|:------:|:------------------:|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| _msgLength_           | String |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                                                                                                                                                                                                          | '0061'                             |
-| _sessionId_           | String |          4         | A unique number to control integrity of session sequence                                                                                                                                                                                                                                                                          | '002690'                           |
-| _msgType_             | String |          3         | '200'                                                                                                                                                                                                                                                                                                                             | '200'                              |
-| _msgCode_             | String |          2         | '04'                                                                                                                                                                                                                                                                                                                              | '04'                               |
-| _uniqueTxnId_         | String |         32         | A unique transaction ID transmitted to the host for storage with the transaction. **Note:** This value will be provided in the _MerchantTrns_ field provided in the,sales export response.                                                                                                                                              | '12345678901234567890123456789012' |
-| _amount_              | String | variable  up to 13 | Amount always including 2 decimal digits following the decimal point. A dot must always be used as a decimal point.                                                                                                                                                                                                               | '123.00'                           |
-| _refNum_              | String |          6         | The STAN number of the transaction to be cancelled. Note: if the STAN value is uknown the application may provide the value '000000'. In that case, after card presentment, the terminal will provide a list of the last 3 transactions made with the presented card, allowing the user to select the transaction to be canceled. | '826987'                           |
+| _msgLength_         | String |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                                                                                                                                                                                                          | '0061'                             |
+| _sessionId_         | String |          4         | A unique number to control integrity of session sequence                                                                                                                                                                                                                                                                          | '002690'                           |
+| _msgType_           | String |          3         | '200'                                                                                                                                                                                                                                                                                                                             | '200'                              |
+| _msgCode_           | String |          2         | '04'                                                                                                                                                                                                                                                                                                                              | '04'                               |
+| _uniqueTxnId_       | String |         32         | A unique transaction ID transmitted to the host for storage with the transaction. **Note:** This value will be provided in the _MerchantTrns_ field provided in the,sales export response.                                                                                                                                              | '12345678901234567890123456789012' |
+| _amount_            | String | variable  up to 13 | Amount always including 2 decimal digits following the decimal point. A dot must always be used as a decimal point.                                                                                                                                                                                                               | '123.00'                           |
+| _refNum_            | String |          6         | The STAN number of the transaction to be cancelled. Note: if the STAN value is uknown the application may provide the value '000000'. In that case, after card presentment, the terminal will provide a list of the last 3 transactions made with the presented card, allowing the user to select the transaction to be canceled. | '826987'                           |
 
 The above information elements must be joined into one single string using '|' as a separator. i.e.
 
@@ -104,10 +104,10 @@ The contents of the message are described below:
 
 | Field               | Lengh (chars) | Description                                                                                                                            | Example  |
 |---------------------|:-------------:|----------------------------------------------------------------------------------------------------------------------------------------|----------|
-| _msgLength_           |       4       | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                               | '0014'   |
-| _msgType_             |       3       | '810'                                                                                                                                  | '810'    |
-| _msgCode_             |       2       | '00'                                                                                                                                   | '00'     |
-| _seqTxnNum_           |       6       | A 6 digit number padded with leading zeros indicating the serial number of the transaction (or the count of transactions made so far). | '000032' |
+| _msgLength_         |       4       | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                               | '0014'   |
+| _msgType_           |       3       | '810'                                                                                                                                  | '810'    |
+| _msgCode_           |       2       | '00'                                                                                                                                   | '00'     |
+| _seqTxnNum_         |       6       | A 6 digit number padded with leading zeros indicating the serial number of the transaction (or the count of transactions made so far). | '000032' |
 
 ### _txSaleResponse_
 
@@ -119,8 +119,8 @@ A _txSaleResponse_ for an approved transaction looks as follows:
 
 The table below summarises the contents of the response.
 
-| Field                       |    Lengh (chars)   | Description                                                                                                                                 | Example                     |
-|-----------------------------|:------------------:|---------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
+| Field                         |    Lengh (chars)   | Description                                                                                                                                 | Example                     |
+|-------------------------------|:------------------:|---------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
 | _msgLength_                   |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                    | '0129'                      |
 | _seqTxnId_                    |          6         | A 6 digit number matching the value sent in _seqTnxNum_,field of the preceding _txReady_ message.                                           | '000032'                    |
 | _msgTypeResp_                 |          3         | '210'                                                                                                                                       | '210'                       |
@@ -212,4 +212,42 @@ The table below summarises the failure reasons that can be provided by the termi
 |   10199   | Empty                                            |
 |   10200   | Unmapped                                         |
 |     *     | Any other                                        |
+
+### _txCancelResponse_
+
+After executing a Cancel transaction the terminal responds with a _txCancelResponse_ to indicate if the transaction has been approved or not.
+
+A _txCancelResponse_ for a successful cancel transaction looks as follows:
+
+> '0073|000050|210|04|00||MASTERCARD|537535******1339|856749|000000|    16016684'
+
+The table below summarises the contents of the response.
+
+| Field                         |    Lengh (chars)   | Description                                                                                                                                 | Example                     |
+|-------------------------------|:------------------:|---------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------|
+| _msgLength_                   |          4         | A 4 digit number padded with leading zeros indicating message length minus 4 (including any separators).                                    | '0073'                      |
+| _seqTxnId_                    |          6         | A 6 digit number matching the value sent in _seqTnxNum_,field of the preceding _txReady_ message.                                           | '000050'                    |
+| _msgTypeResp_                 |          3         | '210'                                                                                                                                       | '210'                       |
+| _msgCodeResp_                 |          2         | '00'                                                                                                                                        | '04'                        |
+| _respCodeResp_                |          2         | Approval status. '00' indicates approval. All other values indicate failure. See failure code table below.                                  | '00'                        |
+| _respMessageResp_             | variable  up to 60 | Empty                                                                                                                                       | ''                          |
+| _cardTypeResp_                |      variable      | A string indicating the card type.                                                                                                          | 'MASTERCARD'                |
+| _accNumberResp_               |      variable      | A string indicating the card number. Note that only the 6 first and the 4 last digits are provided. All other digits are masked with stars. | '537535******9999'          |
+| _refNumResp_                  |          6         | A 6-digit number indicating the transaction's STAN number.                                                                                  | '856749'                    |
+| _authCodeResp_                |          6         | '000000' (No authorisation code available)                                                                                                  | '000000'                    |
+| _eftTidResp_                  |          12        | A 12 character string indicating the terminal's TID number, padded with spaces if required.                                                 | '    16016684'              |
+
+It is expected that certain transactions will fail for various reasons. A txSaleResponse for a failed transaction looks as follows:
+
+> '0081|000058|210|04|51|Declined|MASTERCARD|537534******0126|063768|000000|    16000059'
+
+The structure of the message is the same as in the case of an approved transaction. 
+
+Differences are limited to two specific fields.
+
+* _respCodeResp_ field where a response code is returned indicating the reason the transaction failed. The table of values provided in txSaleResponse provides typical response codes that may be returned.
+* _respMessageResp_ where a string is returned providing a textual description of the reason.
+
+Obviously _authCodeResp_ contain zeros since there is no STAN code available, nor an authorisation code.
+
 
