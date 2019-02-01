@@ -1,4 +1,5 @@
-Minimise customer serving times by integrating your cash register or ordering application with your Viva Wallet terminal. Integration allows an application to initiate transactions on a Viva Wallet terminal and get informed on the result.
+Minimise customer serving times by integrating your cash register or ordering application with your Viva Wallet terminal. 
+Integration allows an application to initiate transactions on a Viva Wallet terminal and get informed on the result.
 
 # How it works
 Viva Wallet terminals can receive requests for initiating transactions from any device connected to the same local wired or wireless IP network.
