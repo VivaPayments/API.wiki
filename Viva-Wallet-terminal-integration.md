@@ -22,6 +22,7 @@ When the gets enabled the terminal displays on screen the IP address and the lis
 
 # Transaction flow
 
+![](https://www.vivawallet.com/wp-content/uploads/2019/02/image2019-2-1_13-28-44.png)
 
 # Messages
 
@@ -36,3 +37,4 @@ Overall the following messages are available.
 * A _txReady_ originating from the terminal to indicate that the terminal is ready for card presentment.
 * A _txSaleResponse_ originating from the terminal to return the result of a sale transaction.
 * A _txCancelResponse_ originating from the terminal to return the result of a cancel transaction.
+
