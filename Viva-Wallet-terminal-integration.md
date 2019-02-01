@@ -12,17 +12,10 @@ Messages exchanged between the application and the terminal take the form of sim
 # Requirements & limitations
 Assuming that the terminal is active on a specific merchant, the following requirements apply:
 
-* Terminal model:
+* Terminal models supported - Any D200, S800 or S900 Prolin terminal with a software version 4.13 or later. Any A80 or A920 Android terminal with a software version 1.6.0 or later.
 
-Prolin terminals: Any D200, S800 or S900 terminal with a software version 4.13 or later.
-Android terminals: Any A80 or A920 terminal with a software version 1.6.0 or later.
+* The merchant account must be configured for ERP/ECR support - Check the settings menu of the terminal. If ERP/ECR setting is present the account is appropriately configured. If not, get in touch with our customer service to configure the account. 
 
-* The merchant account must be configured for ERP/ECR support 
+* The ERP/ECR support must be enabled on the terminal - Navigate to terminal menu called Settings to enable the ERP/ECR setting. Note that the default port where the terminal listens for client requests is 8080. The ERP/ECR support setting allows you to configure another port.
 
-Check the settings menu of the terminal. If ERP/ECR setting is present the account is appropriately configured. If not, get in touch with our customer service to configure the account. 
-
-
-* The ERP/ECR support must be enabled on the terminal
-
-Navigate to terminal menu called Settings to enable the ERP/ECR setting. Note that the default port where the terminal listens for client requests is 8080. The ERP/ECR support setting allows you to configure another port.
-Upon feature enablement the terminal displays the IP address and the port number to the user. Note that we strongly advise to configure the terminal with a static IP address, to make sure that the client application will always be able to connect to the terminal. For this reason, together with the IP address and the port number a warning is displayed if DHCP is enabled.
+When the gets enabled the terminal displays on screen the IP address and the listening port number. We strongly advise to configure the terminal with a static IP address, to ensure that the client application will always be able to connect to the terminal. For this reason, together with the IP address and the port number a warning is displayed if DHCP is enabled.
