@@ -57,3 +57,13 @@ For a typical sale request the client must provide the following information:
 | _Reserved_            | String |          6         | Empty                                                                                                                                                                                | ''                                 |
 | _Reserved_            | String |          8         | Empty                                                                                                                                                                                | ''                                 |
 | _Reserved_            | String |          6         | Empty                                                                                                                                                                                | ''                                 |
+
+The above information elements must be joined into one single string using '|' as a separator. i.e.
+
+'0061|002690|200|00|123456789012345678901234567890 |0.50|0000||||'
+
+If the resulting string gets appropriately transmitted to the terminal, the terminal will respond with a txResponse message. 
+
+**Notes:**
+1. _msgLength_ indicates the length of the message starting from the first separator. Since msgLength has always a length of 4, the value stored in msgLength is the total message length minus 4.
+2. _uniqueTxnId_ must be exactly 32 characters, so padding (even with space characters) is required.
