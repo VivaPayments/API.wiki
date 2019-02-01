@@ -13,6 +13,7 @@ Messages exchanged between the application and the terminal take the form of sim
 Assuming that the terminal is active on a specific merchant, the following requirements apply:
 
 * Terminal model:
+
 Prolin terminals: Any D200, S800 or S900 terminal with a software version 4.13 or later.
 Android terminals: Any A80 or A920 terminal with a software version 1.6.0 or later.
 
