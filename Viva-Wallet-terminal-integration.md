@@ -9,7 +9,7 @@ Communication with the terminal is done through a simple TCP/IP connection, so t
 
 Messages exchanged between the application and the terminal take the form of simple strings containing information elements separated by a simple separator character.
 
-#Requirements & limitations
+# Requirements & limitations
 Assuming that the terminal is active on a specific merchant, the following requirements apply:
 
 * Terminal model:
