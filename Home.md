@@ -12,6 +12,8 @@ Not sure yet? [Open a Demo Merchant Account](http://demo.vivapayments.com/en-us/
 
 ### There are multiple ways to accept payments with Viva Wallet
 
+Accept payments online:
+
 | Method|How|Requires|
 | :------------- |:-------------| :-----|
 | Website or Blog | Integrate the [Simple](https://github.com/VivaPayments/API/wiki#simple-checkout) or [Redirect](https://github.com/VivaPayments/API/wiki#redirect-checkout) checkout forms or a [payment button](https://support.vivawallet.com/hc/en-us/articles/200832082-I-have-a-website-blog-which-I-want-to-use-for-selling-my-products-Can-I-accept-payments-without-writing-code-) | Ability to edit website HTML |
