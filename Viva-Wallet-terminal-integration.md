@@ -22,7 +22,7 @@ When the ERP/ECR support gets enabled, the terminal displays on screen the IP ad
 
 # Transaction flow
 
-![](https://www.vivawallet.com/wp-content/uploads/2019/02/image2019-2-1_13-28-44.png)
+![](https://www.vivawallet.com/wp-content/uploads/2019/02/VivaWalletIntegration-TransactionFlow.png)
 
 # Messages
 
@@ -249,5 +249,4 @@ Differences are limited to two specific fields.
 * _respMessageResp_ where a string is returned providing a textual description of the reason.
 
 Obviously _authCodeResp_ contain zeros since there is no STAN code available, nor an authorisation code.
-
 
