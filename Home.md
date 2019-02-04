@@ -1,7 +1,7 @@
 ![Viva](https://landing.vivawallet.com/hs-fs/hubfs/Viva%20Wallet-july-2018-1.png)
 # Welcome to the Viva Wallet API and eCommerce Integrations
 
-Start accepting payments instantly with easy to use checkout pages, eCommerce platforms' plugins and an API for custom integrations.
+Start accepting payments instantly with easy to use checkout pages, plugins for the most popular eCommerce platforms and tools for custom integrations including APIs and protocols.
 
 Below you'll find steps on how your business can start accepting payments with Viva Wallet.
 <br>
