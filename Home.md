@@ -8,7 +8,7 @@ Below you'll find steps on how your business can start accepting payments with V
 
 [![alt text](http://i67.tinypic.com/2hq71vq.jpg "Viva Wallet Sign up form")](https://app.vivawallet.com/register) 
 
-Not sure yet? [Open a Demo Merchant Account](http://demo.vivapayments.com/en-us/signup) instead.
+Not sure yet? [Open a Demo Merchant Account](https://demo.vivapayments.com/en-us/signup) instead.
 
 ### There are multiple ways to accept payments with Viva Wallet
 
@@ -30,7 +30,7 @@ Adding Viva Wallet to your website only requires basic HTML editing abilities. I
 
 ### Simple Checkout
 
-![Viva](https://vivapayments.com/wp-content/uploads/2017/05/icon_device1.png)
+![Viva](https://www.vivawallet.com/wp-content/uploads/2018/07/Simple_Checkout.png)
 
 The [__Simple Checkout__](/VivaPayments/API/wiki/Simple-Checkout) is the simplest way to add payments to your website. A payment button on your page opens a payment overlay. Once payment has been received by the user, they can close the overlay and return to the page.<br />
 
@@ -38,13 +38,13 @@ The [__Simple Checkout__](/VivaPayments/API/wiki/Simple-Checkout) is the simples
 
 ### Redirect Checkout
 
-![Viva](https://vivapayments.com/wp-content/uploads/2017/05/icon_device2.png)
+![Viva](https://www.vivawallet.com/wp-content/uploads/2018/07/redirect.png)
 
 The [__Redirect Checkout__](Redirect-Checkout) is very similar to Simple Checkout, but instead of opening an overlay on your website, the user is directed to a special payment page hosted by Viva Wallet. Once the user completes purchase, they are redirected back to a success page of your choice. It involves minimum technical effort from your side and offers the widest variety of payment options. <br />
 
 [Create a payment flow with Redirect Checkout](https://github.com/VivaPayments/API/wiki/Redirect-Checkout).
 
-### Payment button
+### Payment button - available only in GR
 If you own a website or blog, you can integrate Viva Wallet without writing any code, simply by creating and adding a ["Pay Now" button](https://support.vivawallet.com/hc/en-us/articles/200832082-I-have-a-website-blog-which-I-want-to-use-for-selling-my-products-Can-I-accept-payments-without-writing-code-).
 
 To create your own buttons you need to sign in to your account and follow the path:
@@ -55,6 +55,8 @@ Then you may enter the information requested in order to automatically create th
 
 ## eCommerce Store
 Plugins can be installed in popular shopping cart services to enable payments. Once you install a plugin, payments will be enabled in your checkout flow.
+
+![Viva](http://www.vivawallet.com/wp-content/uploads/2019/02/Screenshot-2019-02-05-at-15.27.05.png)
 
 We support plugins for many popular shopping cart systems:
 
@@ -92,6 +94,8 @@ Payment Notifications enable you to request payment for a specific amount from a
 
 Create a Payment Notification with the amount, the recipient's (payee's) email and a description.
 
+![Viva](http://www.vivawallet.com/wp-content/uploads/2019/02/Screenshot-2019-02-05-at-15.25.00.png)
+
 1. The user receives the payment notification in their email inbox
 2. Clicking to pay brings them to a Viva Wallet payment page.
 3. After they complete the payment, that's it! -- you're both notified.
@@ -99,6 +103,9 @@ Create a Payment Notification with the amount, the recipient's (payee's) email a
 [Create a Payment Notification](https://support.vivawallet.com/hc/en-us/articles/200831662-How-do-payment-notifications-work-)
 
 ## Virtual Terminal
+
+![Viva](http://www.vivawallet.com/wp-content/uploads/2019/02/Screenshot-2019-02-05-at-15.07.07.png)
+
 It’s as easy as you expect—enter your customer’s credit or debit card information, click Charge, and that’s it. You get your funds as fast as the next business day.
 
 Your customers can receive a digital receipt every time they pay. 
@@ -108,7 +115,7 @@ Your customers can receive a digital receipt every time they pay.
 ## Custom Integration
 ### Native Checkout
 
-![Viva](https://vivapayments.com/wp-content/uploads/2017/05/icon_device3.png)
+![Viva](https://www.vivawallet.com/wp-content/uploads/2018/07/Native.png)
 
 You can use [__Native Checkout__](Native-Checkout) to power custom products and enable them with the ability to receive payments. Its advantage is that the customer never leaves your website/checkout flow as well as your branding. Using Native Checkout requires programming experience, but anyone with previous exposure to API integration, should find it easy to use.<br />
 
@@ -127,7 +134,7 @@ The core idea is that you never get your hands on the sensitive card data of you
 Lets first get familiarized with the work environments. 
 
 ##### Demo Environment
-* http://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. 
+* https://demo.vivapayments.com - The demo work environment can be used for all your development/demonstration requirements. No actual payments are made from this environment. 
 * A successful transaction can be simulated (in the demo environment only), with the **demo card number** `4111 1111 1111 1111` with any **future expiration date** and `111` for the **CVV2**. All other card numbers will result in a failed transaction. You can create demo accounts from [here](http://demo.vivapayments.com), all that is required is a mobile phone number. 
 * Minimum transaction amount is <strong>0.30 EUR</strong>
 
