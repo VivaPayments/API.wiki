@@ -103,12 +103,12 @@ POST https://demo.vivapayments.com/api/transactions
 A successful Payment Execution call results in a response 200 along with an object of the following type
 
     {
-     	public string StatusId;
-     	public Guid TransactionId;
-     	public int RemainingRefunds;
-     	public int ErrorCode;
-     	public string ErrorText;
-     	public DateTime TimeStamp;
+     	string StatusId;
+     	Guid TransactionId;
+     	int RemainingRefunds;
+     	int ErrorCode;
+     	string ErrorText;
+     	DateTime TimeStamp;
     }
 
 If the call is not successful, you will receive a different status response (e.g. 400, 403) along with a full description of the error as a ReasonPhrase.
