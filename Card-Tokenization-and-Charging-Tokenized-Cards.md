@@ -114,3 +114,7 @@ A successful Payment Execution call results in a response 200 along with an obje
 If the call is not successful, you will receive a different status response (e.g. 400, 403) along with a full description of the error as a ReasonPhrase.
 
 Response status 200 indicates only a successful call to Viva Wallet API. To check the actual outcome of the transaction (whether the customer's card was charged or not) you need to check property ErrorCode.
+
+## Migrating your Recurring Payments implementation to Card Tokenization implementation
+
+You can use our [Get Transactions API](https://github.com/VivaPayments/API/wiki/GetTransactions) for getting card tokens, which you can trade for charge tokens and follow the above flows.
