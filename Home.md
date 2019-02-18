@@ -70,7 +70,7 @@ We support plugins for many popular shopping cart systems:
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/joomla/joomshopping_viva">JoomShopping</a>, 
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/k2store/k2store-viva-payment">K2Store</a>, 
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magvivawallet">Magento 1</a>, 
-<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magento2_vivawallet/Ced/VivaPayments">Magento 2.1</a>, 
+<a href="https://github.com/VivaPayments/API/tree/master/Plugins/magento/magento2_vivawallet/Ced/VivaPayments">Magento 2.1 - 2.2</a>, 
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.4">OpenCart 1.4</a>, 
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%201.5">OpenCart 1.5</a>, 
 <a href="https://github.com/VivaPayments/API/tree/master/Plugins/opencart/OpenCart%202.0%20-%202.1%20-%202.2">OpenCart 2 / 2.3</a>, 
