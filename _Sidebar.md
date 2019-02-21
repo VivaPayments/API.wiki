@@ -11,6 +11,7 @@ eCommerce Plugins
 
 API
 * [API Authentication](https://github.com/VivaPayments/API/wiki/API-Authentication)
+
 Payments API
 * [Create Order](https://github.com/VivaPayments/API/wiki/CreateOrder)
 * [Optional Parameters](https://github.com/VivaPayments/API/wiki/Optional-Parameters)
