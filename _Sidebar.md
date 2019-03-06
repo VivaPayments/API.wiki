@@ -1,6 +1,6 @@
 [Getting started - Home](https://github.com/VivaPayments/API/wiki/)
 Online Checkouts
-* [Simple Checkout](https://github.com/VivaPayments/API/wiki/)
+* [Simple Checkout](https://github.com/VivaPayments/API/wiki/Simple-Checkout)
 * [Redirect Checkout](https://github.com/VivaPayments/API/wiki/Redirect-Checkout)
 * [Native Checkout](https://github.com/VivaPayments/API/wiki/Native-Checkout)
 * [Native Checkout v2 (with 3DS support) Beta](https://github.com/VivaPayments/API/wiki/Native-Checkout-v2-(with-3DS-support)-Beta)
@@ -32,7 +32,6 @@ Viva Wallet Account API
 * [Get Wallet Info](https://github.com/VivaPayments/API/wiki/GetWalletInfo)
 * [Balance Transfer](https://github.com/VivaPayments/API/wiki/BalanceTransfer)
 * [Webhooks](https://github.com/VivaPayments/API/wiki/Webhooks)
-
 
 
 
