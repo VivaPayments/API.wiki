@@ -1,4 +1,3 @@
-[Getting started - Home](https://github.com/VivaPayments/API/wiki/)
 Online Checkouts
 * [Simple Checkout](https://github.com/VivaPayments/API/wiki/Simple-Checkout)
 * [Redirect Checkout](https://github.com/VivaPayments/API/wiki/Redirect-Checkout)
