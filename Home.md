@@ -10,4 +10,4 @@ Example code for integrating Viva Wallet with your e-commerce site is still avai
 
 ## Technical support
 
-You can post your questions to our online community for developers via the [issues](/VivaPayments/API/issues) page as normal.
+You can post your questions to our online community for developers via the [Issues](/VivaPayments/API/issues) page as normal.
