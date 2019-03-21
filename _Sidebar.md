@@ -5,8 +5,11 @@ Online checkouts
 * [Native Checkout v2.0 3DS (beta)](https://developer.vivapayments.com/checkouts/native-checkout-v2)
 
 E-commerce plugins
-* [Shopify plugin](https://developer.vivapayments.com/e-commerce-plugins/shopify)
-* [20 more platform plugins](https://github.com/VivaPayments/API/wiki/Integration-with-eCommerce-platforms)
+* [Shopify](https://developer.vivapayments.com/e-commerce-plugins/shopify)
+* [WooCommerce](https://developer.vivapayments.com/e-commerce-plugins/woocommerce)
+* [Magento 2.1-2.2](https://developer.vivapayments.com/e-commerce-plugins/magento2.1-2.2)
+* [CS-Cart 4](https://developer.vivapayments.com/e-commerce-plugins/cscart4)
+* [All](https://developer.vivapayments.com/e-commerce-plugins)
 
 API
 * [Authentication](https://developer.vivapayments.com/authentication-methods)
