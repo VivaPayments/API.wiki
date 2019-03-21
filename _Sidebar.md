@@ -1,5 +1,5 @@
 Online Checkouts
-* [Simple Checkout](https://github.com/VivaPayments/API/wiki/Simple-Checkout)
+* [Simple Checkout](https://developer.vivapayments.com/checkouts/simple-checkout)
 * [Redirect Checkout](https://github.com/VivaPayments/API/wiki/Redirect-Checkout)
 * [Native Checkout](https://github.com/VivaPayments/API/wiki/Native-Checkout)
 * [Native Checkout v2 (with 3DS support) Beta](https://github.com/VivaPayments/API/wiki/Native-Checkout-v2-(with-3DS-support)-Beta)
