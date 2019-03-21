@@ -1,6 +1,6 @@
 ![Viva Wallet logo](https://landing.vivawallet.com/hs-fs/hubfs/Viva%20Wallet-july-2018-1.png)
 
-# Please note
+# Announcement
 
 **The Viva Payments wiki has been deprecated and content moved to [developer.vivapayments.com](https://developer.vivapayments.com). There you will find updated help content on how to integrate your website, application, blog, or e-commerce store with Viva Wallet.**
 
