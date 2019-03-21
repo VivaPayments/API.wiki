@@ -1,4 +1,4 @@
-![Viva Wallet logo](https://landing.vivawallet.com/hs-fs/hubfs/Viva%20Wallet-july-2018-1.png)
+![Viva Wallet logo](https://img.photobucket.com/albums/v46/matt_gourd/VivaWallet.png)
 
 # Announcement!
 
