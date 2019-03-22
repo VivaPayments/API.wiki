@@ -6,7 +6,7 @@
 
 ## Code samples
 
-Example code for integrating Viva Wallet with your e-commerce site is still available on our [public GitHub page](https://github.com/VivaPayments/API).
+Sample code for integrating Viva Wallet with your e-commerce site is still available on our [public GitHub page](https://github.com/VivaPayments/API).
 
 ## Technical support
 
