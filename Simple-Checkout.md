@@ -1,1 +1,1 @@
-The Viva Payments wiki has been deprecated and content moved to the new Viva Wallet Developer Portal. You can now find a guide to Simple Checkout at [developer.vivapayments.com/checkouts/simple-checkout](https://developer.vivapayments.com/checkouts/simple-checkout).
+The Viva Payments wiki has been deprecated and content moved to the Viva Wallet Developer Portal. View the [Simple Checkout](https://developer.vivapayments.com/checkouts/simple-checkout) page on the new platform.
