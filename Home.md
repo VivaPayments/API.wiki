@@ -1,4 +1,4 @@
-![Viva Wallet logo](https://img.photobucket.com/albums/v46/matt_gourd/VivaWallet.png)
+![Viva Wallet logo](https://developer.vivawallet.com/images/vivawalletlogo.png)
 
 # Announcement!
 
