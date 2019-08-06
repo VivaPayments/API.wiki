@@ -1,4 +1,4 @@
-![Viva Wallet logo](https://developer.vivawallet.com/images/vivawalletlogo.png =250x)
+<img src="https://developer.vivawallet.com/images/vivawalletlogo.png" width ="300px"/>
 
 # Announcement!
 
