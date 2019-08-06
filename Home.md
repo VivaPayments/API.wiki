@@ -1,4 +1,4 @@
-<img src="https://developer.vivawallet.com/images/vivawalletlogo.png" width ="300px"/>
+<img src="https://developer.vivawallet.com/images/vivawalletlogo.png" width ="500px"/>
 
 # Announcement!
 
