@@ -11,9 +11,8 @@ E-commerce plugins
 * [All](https://developer.vivapayments.com/e-commerce-plugins)
 
 API
-* [Authentication](https://developer.vivapayments.com/authentication-methods)
 * [Payments API](https://developer.vivapayments.com/api-reference-guide/payment-api)
-* [Account API](https://developer.vivapayments.com/api-reference-guide/account-api)
 * [Webhooks](https://developer.vivapayments.com/api-reference-guide/payment-api/webhooks)
+* [Account API (beta)](https://developer.vivapayments.com/api-reference-guide/account-api)
 
 
