@@ -2,7 +2,7 @@
 
 # Announcement!
 
-**The Viva Payments wiki has been deprecated and content moved to the new [Viva Wallet Developer Portal](https://developer.vivapayments.com). There you'll find updated help content on how to integrate your website, application, blog, or e-commerce store with Viva Wallet.**
+**The Viva Payments wiki has been deprecated and content moved to the [Viva Wallet Developer Portal](https://developer.vivapayments.com). There you'll find updated help content on how to integrate your website, application, blog, or e-commerce store with Viva Wallet.**
 
 ## Code samples
 
