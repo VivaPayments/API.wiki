@@ -1,8 +1,7 @@
 Online checkouts
 * [Simple Checkout](https://developer.vivapayments.com/online-checkouts/simple-checkout)
 * [Redirect Checkout](https://developer.vivapayments.com/online-checkouts/redirect-checkout)
-* [Native Checkout v1.0](https://developer.vivapayments.com/online-checkouts/native-checkout-v1)
-* [Native Checkout v2.0 3DS (beta)](https://developer.vivapayments.com/online-checkouts/native-checkout-v2)
+* [Native Checkout v2 3DS](https://developer.vivapayments.com/online-checkouts/native-checkout-v2)
 
 E-commerce plugins
 * [Shopify](https://developer.vivapayments.com/e-commerce-plugins/shopify)
