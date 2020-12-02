@@ -11,7 +11,8 @@ E-commerce plugins
 * [All](https://developer.vivapayments.com/e-commerce-plugins)
 
 API
-* [Payments API](https://developer.vivapayments.com/api-reference-guide/payment-api)
-* [Webhooks](https://developer.vivapayments.com/api-reference-guide/payment-api/webhooks)
+* [Web API integration](https://developer.vivawallet.com/web-api-integration/payment-api/)
+* [Webhooks](https://developer.vivawallet.com/web-api-integration/webhooks)
+* [POS API integration](https://developer.vivawallet.com/web-api-integration/payment-api/)
 
 
